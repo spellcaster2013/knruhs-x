@@ -447,6 +447,8 @@ def ctx(p, cfg):
     th = themes.theme(uni)
     name, tagline, handle = themes.brand(uni, cfg)
     notis = bool(cfg.get("notis"))
+    if notis:
+        handle = ""  # NOTIS posts carry no Telegram link (slides and captions)
     ty = p.get("type") or "circular"
     kicker, emoji, ty_tag = TYPES.get(ty, ("NOTICE", "📌", ""))
     is_list = ty != "result" and bool(LIST_RX.search(p.get("title") or ""))
@@ -761,9 +763,7 @@ def _final_block(d, c, p, y):
         size = 112
         paste(d, notis_icon(size, full=False), MX, y)
         tx = MX + size + 30
-        paste(d, notis_word(48), tx, y + 8)
-        if c["handle"]:
-            d.text((tx + 2, y + 68), f"Alerts: {c['handle']}", font=font("semi", 30), fill=th["muted"])
+        paste(d, notis_word(52), tx, y + (size - 52) // 2)
         y += size
     elif c["handle"]:
         y += 36
