@@ -1,5 +1,51 @@
 [
   {
+    "title": "MD(Ayurveda) CQ Phase 1 MRC List 2026-27",
+    "summary": "Note: MRC - Meritorious Reserved Candidate.",
+    "points": [],
+    "stream": "ayush",
+    "type": "admission",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "296351a6_740.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://drntr.uhsap.in/index/notification/20261130111603740.pdf",
+      "published": "2026-11-30T11:16:03+05:30",
+      "confidence": 0.9,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-11-30T11:33:26+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/296351a6_740.pdf"
+    }
+  },
+  {
+    "title": "MD(Homoeo) CQ Phase 1 MRC List 2026-27",
+    "summary": "Note: MRC - Meritorious Reserved Candidate.",
+    "points": [],
+    "stream": "ayush",
+    "type": "admission",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "d6c515e7_757.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://drntr.uhsap.in/index/notification/20261130111603757.pdf",
+      "published": "2026-11-30T11:16:03+05:30",
+      "confidence": 1.0,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-11-30T11:33:24+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/d6c515e7_757.pdf"
+    }
+  },
+  {
     "title": "MD(Homoeo) Phase-I College wise allotments 2026-27",
     "summary": "List released. Open the PDF and search for your name or roll number.",
     "points": [],

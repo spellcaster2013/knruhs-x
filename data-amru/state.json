@@ -532,6 +532,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.78, \"deadline\": 0, \"detected_at\": \"2026-11-28T18:06:09+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"a335218970\", \"points\": [], \"posted\": {\"app\": \"2026-11-28T18:06:09+05:30\"}, \"published_at\": \"2026-11-28T18:06:09+05:30\", \"published_day\": \"28 Nov 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/11/final-seat-allocation-of-MD-MS-DNB-2nd-round-Counselling-2026-merged.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"Final seat allocation of MD MS DNB 2nd round Counselling 2026 merged\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-11-28T18:06:09+05:30"
+  },
+  "e3750d4bab": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-11-30T11:37:24+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.62, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"e3750d4bab\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/11/Merged-final-1st-round-seat-allocation-for-md-ms-ayu.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"Merged final 1st round seat allocation for md ms ayu\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-11-30T11:37:24+05:30"
   }
  },
  "auto": {
@@ -543,7 +556,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796018844.229888
+  ],
   "target_since": {
    "app": 1795589839.0614133
   },

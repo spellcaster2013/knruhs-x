@@ -454,6 +454,32 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.72, \"deadline\": 0, \"detected_at\": \"2026-11-30T09:50:04+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"1e322319fa\", \"points\": [], \"posted\": {\"app\": \"2026-11-30T09:50:04+05:30\"}, \"published_at\": \"2026-11-30T09:50:04+05:30\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-11/301126rlambbs.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"(RLA) result gazette of bachelor of medicine and bachelor of surgery (1ST PROF.) (annual)exam. AUG.-2026\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-11-30T09:50:04+05:30"
+  },
+  "ff9ec87b1d": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-11-30T11:36:01+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"ff9ec87b1d\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-11/301126rechecking.PDF\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Report of rechecking GNM Final Year, July-2026\", \"title\": \"Report of rechecking GNM Final Year, July-2026\", \"type\": \"circular\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-11-30T11:36:01+05:30"
+  },
+  "7ce6ff4b49": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-11-30T11:36:01+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.9, \"deadline\": 1796020200000, \"detected_at\": \"2026-11-30T11:36:00+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"7ce6ff4b49\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-11/301126meritlistcet.PDF\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"MPT-Round-3 Provisional Merit List cum Allotment of seats of the Candidates who have applied for admission to CET-2026 exam based Courses 2026-27\", \"type\": \"counselling\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-11-30T11:36:01+05:30"
   }
  },
  "auto": {
@@ -465,7 +491,10 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796018761.854636,
+   1796018761.8566275
+  ],
   "target_since": {
    "app": 1795588683.4377007
   },

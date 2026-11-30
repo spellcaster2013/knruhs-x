@@ -779,6 +779,32 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1796189400000, \"detected_at\": \"2026-11-28T20:18:47+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"6e96e88b1e\", \"points\": [], \"posted\": {\"app\": \"2026-11-28T20:18:49+05:30\"}, \"published_at\": \"2026-11-28T20:18:49+05:30\", \"published_day\": \"28 Nov 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261128201108150.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"MD(Ayurveda) Phase-I College wise allotments 2026-27\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-11-28T20:18:49+05:30"
+  },
+  "73aac072bb": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-11-30T11:33:26+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.9, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"73aac072bb\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261130111603740.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Note: MRC - Meritorious Reserved Candidate.\", \"title\": \"MD(Ayurveda) CQ Phase 1 MRC List 2026-27\", \"type\": \"admission\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-11-30T11:33:26+05:30"
+  },
+  "8280d20339": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-11-30T11:33:26+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-11-30T11:33:24+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"8280d20339\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261130111603757.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Note: MRC - Meritorious Reserved Candidate.\", \"title\": \"MD(Homoeo) CQ Phase 1 MRC List 2026-27\", \"type\": \"admission\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-11-30T11:33:26+05:30"
   }
  },
  "auto": {
@@ -790,7 +816,10 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796018606.8139222,
+   1796018606.816725
+  ],
   "target_since": {
    "app": 1795534573.20719
   },
