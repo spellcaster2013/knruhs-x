@@ -758,13 +758,8 @@ def _final_block(d, c, p, y):
     d.rounded_rectangle([MX, y, W - MX, y + bh], radius=22, fill=th["card"], outline=th["line"], width=2)
     draw_lines(d, MX + 32, y + 26, lines, f, th["text"], 1.3)
     y += bh
-    if c.get("notis") and _asset("notis_icon.png") is not None:
-        y += 34
-        size = 112
-        paste(d, notis_icon(size, full=False), MX, y)
-        tx = MX + size + 30
-        paste(d, notis_word(52), tx, y + (size - 52) // 2)
-        y += size
+    if c.get("notis"):
+        pass  # the NOTIS logo is already in the header: one logo per slide
     elif c["handle"]:
         y += 36
         bell(d, MX, y - 4, 50, th["accent"], th["bg"], th["text"])
