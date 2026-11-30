@@ -556,7 +556,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"139fa499c1\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/11/Schedule-MBBS-1st-Phase-Supplementray-1.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Schedule for MBBS 1st Phase Batch 2025-26/ Previous Supplementary Examination December 2026\", \"title\": \"Schedule for MBBS 1st Phase Batch 2025-26/ Previous Supplementary Examination December 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-11-30T16:51:51+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"139fa499c1\", \"points\": [], \"posted\": {\"app\": \"2026-11-30T16:51:51+05:30\"}, \"published_at\": \"2026-11-30T16:51:51+05:30\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/11/Schedule-MBBS-1st-Phase-Supplementray-1.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Schedule for MBBS 1st Phase Batch 2025-26/ Previous Supplementary Examination December 2026\", \"title\": \"Schedule for MBBS 1st Phase Batch 2025-26/ Previous Supplementary Examination December 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-11-30T16:51:51+05:30"
   },
   "021b0563ea": {
@@ -569,7 +569,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-11-30T16:51:49+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"021b0563ea\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/11/Schedule-MBBS-3rd-Phase-part-1-Supplementary-1.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Schedule for MBBS 3rd Phase Part I Batch 2023-24/ Previous Supplementary Examination December 2026\", \"title\": \"Schedule for MBBS 3rd Phase Part I Batch 2023-24/ Previous Supplementary Examination December 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-11-30T16:51:49+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"021b0563ea\", \"points\": [], \"posted\": {\"app\": \"2026-11-30T16:51:51+05:30\"}, \"published_at\": \"2026-11-30T16:51:51+05:30\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/11/Schedule-MBBS-3rd-Phase-part-1-Supplementary-1.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Schedule for MBBS 3rd Phase Part I Batch 2023-24/ Previous Supplementary Examination December 2026\", \"title\": \"Schedule for MBBS 3rd Phase Part I Batch 2023-24/ Previous Supplementary Examination December 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-11-30T16:51:51+05:30"
   },
   "b53e1f0912": {
@@ -582,8 +582,21 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-11-30T16:51:47+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"b53e1f0912\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/11/Datesheet-of-MBBS-3rd-Phase-part-1-Supplementray.-1.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Datesheet for MBBS 3rd Phase Part I Batch 2023-24/ Previous Supplementary Examination December 2026\", \"title\": \"Datesheet for MBBS 3rd Phase Part I Batch 2023-24/ Previous Supplementary Examination December 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-11-30T16:51:47+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"b53e1f0912\", \"points\": [], \"posted\": {\"app\": \"2026-11-30T16:51:51+05:30\"}, \"published_at\": \"2026-11-30T16:51:51+05:30\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/11/Datesheet-of-MBBS-3rd-Phase-part-1-Supplementray.-1.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Datesheet for MBBS 3rd Phase Part I Batch 2023-24/ Previous Supplementary Examination December 2026\", \"title\": \"Datesheet for MBBS 3rd Phase Part I Batch 2023-24/ Previous Supplementary Examination December 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-11-30T16:51:51+05:30"
+  },
+  "7eef1b8fea": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-11-30T17:06:58+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"7eef1b8fea\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/11/Datesheet-of-MBBS-1st-phase-Supplementary-1.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Datesheet for MBBS 1st Phase Batch 2025-26/ Previous Supplementary Examination December 2026\", \"title\": \"Datesheet for MBBS 1st Phase Batch 2025-26/ Previous Supplementary Examination December 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-11-30T17:06:58+05:30"
   }
  },
  "auto": {
@@ -598,7 +611,8 @@
   "log": [
    1796037711.643374,
    1796037711.6456494,
-   1796037711.648017
+   1796037711.648017,
+   1796038618.2349594
   ],
   "target_since": {
    "app": 1795589839.0614133
