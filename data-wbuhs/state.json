@@ -322,8 +322,21 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1796358600000, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"3315cbef5e\", \"points\": [\"If all the relevant documents are not in order or if there is any falsification then registration number will not be provided and registration\\u2026\", \"All concerned are requested to refer to the \\\"I Need Help Section\\\" available online on the same page, before proceeding with the form fill-up /\\u2026\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/11/Notice-regarding-registration-portal-opening-for-PGDDRM-2024.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Simultaneously, college approval can be done by the college authorities. Mere payment of registration processing fee does not entitle a student to have registration with WBUHS.\", \"title\": \"Notice Regarding Registration Portal Opening for PGDDRM 2024\", \"type\": \"admission\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1796358600000, \"detected_at\": \"2026-11-30T14:34:09+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"3315cbef5e\", \"points\": [\"If all the relevant documents are not in order or if there is any falsification then registration number will not be provided and registration\\u2026\", \"All concerned are requested to refer to the \\\"I Need Help Section\\\" available online on the same page, before proceeding with the form fill-up /\\u2026\"], \"posted\": {\"app\": \"2026-11-30T14:34:09+05:30\"}, \"published_at\": \"2026-11-30T14:34:09+05:30\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/11/Notice-regarding-registration-portal-opening-for-PGDDRM-2024.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Simultaneously, college approval can be done by the college authorities. Mere payment of registration processing fee does not entitle a student to have registration with WBUHS.\", \"title\": \"Notice Regarding Registration Portal Opening for PGDDRM 2024\", \"type\": \"admission\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-11-30T14:34:09+05:30"
+  },
+  "a536b25571": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-11-30T14:49:22+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1798691400000, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"a536b25571\", \"points\": [\"If all the relevant documents are not in order or if there is any falsification then registration number will not be provided and registration\\u2026\", \"All concerned are requested to refer to the \\\"I Need Help Section\\\" available online on the same page, before proceeding with the form fill-up /\\u2026\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/11/Notice-regarding-opening-of-registration-portal-for-Pharm-D-MPharm-2026.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Simultaneously, college approval can be done by the college authorities. Mere payment of registration processing fee does not entitle a student to have registration with WBUHS.\", \"title\": \"Notice Regarding Opening of Registration Portal for PharmD & MPharm 2026\", \"type\": \"admission\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-11-30T14:49:22+05:30"
   }
  },
  "auto": {
@@ -339,7 +352,8 @@
    1796028606.4056594,
    1796028606.4070687,
    1796028606.4086726,
-   1796029449.2402215
+   1796029449.2402215,
+   1796030362.3669255
   ],
   "target_since": {
    "app": 1795586684.093776
