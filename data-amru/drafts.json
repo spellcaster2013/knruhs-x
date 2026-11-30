@@ -1,5 +1,80 @@
 [
   {
+    "title": "Schedule for MBBS 1st Phase Batch 2025-26/ Previous Supplementary Examination December 2026",
+    "summary": "Schedule for MBBS 1st Phase Batch 2025-26/ Previous Supplementary Examination December 2026",
+    "points": [],
+    "stream": "mbbs",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "ec0e9f8c_Schedule_MBBS_1st_Phase_Supplementray_1.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://amruhp.ac.in/wp-content/uploads/2026/11/Schedule-MBBS-1st-Phase-Supplementray-1.pdf",
+      "published": "2026-11-30T16:43:25+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-11-30T16:51:51+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/ec0e9f8c_Schedule_MBBS_1st_Phase_Supplementray_1.pdf"
+    }
+  },
+  {
+    "title": "Schedule for MBBS 3rd Phase Part I Batch 2023-24/ Previous Supplementary Examination December 2026",
+    "summary": "Schedule for MBBS 3rd Phase Part I Batch 2023-24/ Previous Supplementary Examination December 2026",
+    "points": [],
+    "stream": "mbbs",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "ddc0ef25_Schedule_MBBS_3rd_Phase_part_1_Supplementary_1.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://amruhp.ac.in/wp-content/uploads/2026/11/Schedule-MBBS-3rd-Phase-part-1-Supplementary-1.pdf",
+      "published": "2026-11-30T16:43:24+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-11-30T16:51:49+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/ddc0ef25_Schedule_MBBS_3rd_Phase_part_1_Supplementary_1.pdf"
+    }
+  },
+  {
+    "title": "Datesheet for MBBS 3rd Phase Part I Batch 2023-24/ Previous Supplementary Examination December 2026",
+    "summary": "Datesheet for MBBS 3rd Phase Part I Batch 2023-24/ Previous Supplementary Examination December 2026",
+    "points": [],
+    "stream": "mbbs",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "4b3dd0d3_Datesheet_of_MBBS_3rd_Phase_part_1_Supplementray._1.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://amruhp.ac.in/wp-content/uploads/2026/11/Datesheet-of-MBBS-3rd-Phase-part-1-Supplementray.-1.pdf",
+      "published": "2026-11-30T16:43:22+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-11-30T16:51:47+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/4b3dd0d3_Datesheet_of_MBBS_3rd_Phase_part_1_Supplementray._1.pdf"
+    }
+  },
+  {
     "title": "Merged final 1st round seat allocation for md ms ayu",
     "summary": "List released. Open the PDF and search for your name or roll number.",
     "points": [],
