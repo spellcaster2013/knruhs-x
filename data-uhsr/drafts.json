@@ -1,5 +1,53 @@
 [
   {
+    "title": "List of provisionally eligible candidates after sucessfully verification of documents for admission to MD/MS/DNB/Diploma courses in Round-2 on 28.11.2",
+    "summary": "Medical College, Israna Panipat MD - General Medicine UR IP - Page 2 of 8 S. MD - Radio Diagnosis UR - 70 PGM260170 2666105925 3 HARPREET SAINI SATPAL SINGH 52458 398 World College of Med Sci.& Res, Jhajjar MS - Obstetrics & Gynecology UR - 71 PGM260855 2666115533 5 ASHLEY SINGLA SANJIV KUMAR…",
+    "points": [],
+    "stream": "mdms",
+    "type": "counselling",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "91a774eb_301126listeligiblemdms.pdf",
+    "pages": 8,
+    "meta": {
+      "source_url": "https://uhsr.ac.in/sites/default/files/2026-11/301126listeligiblemdms.pdf",
+      "published": "2026-11-30T09:15:55+05:30",
+      "confidence": 0.75,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-11-30T09:23:06+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/91a774eb_301126listeligiblemdms.pdf"
+    }
+  },
+  {
+    "title": "Regular classes of paramedical course admission session 26-27 will be started from 01.12.26",
+    "summary": "Regular classes of paramedical course admission session 26-27 will be started from 01.12.26",
+    "points": [],
+    "stream": "allied",
+    "type": "admission",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "1d5039a5_301126regularclassparamedical.pdf",
+    "pages": 3,
+    "meta": {
+      "source_url": "https://uhsr.ac.in/sites/default/files/2026-11/301126regularclassparamedical.pdf",
+      "published": "2026-11-30T09:16:59+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-11-30T09:23:04+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/1d5039a5_301126regularclassparamedical.pdf"
+    }
+  },
+  {
     "title": "List of Provisionally eligible candidates after successful verification of documents for admission to MDS courses on 27.11.2026(Stray Round) for the a",
     "summary": "No Application Id NEET Roll No Candidate Name Father's Name NEET Rank NEET Score Stray Round Allocated College Stray Round Allocated Course Stray Round Allocated Category Stray Round Converted Category 1 PGD260112 2655104228 SVETLANA SINGH SANJAY THAKUR 6906 447 Sudha Rustagi Dental College,…",
     "points": [],
