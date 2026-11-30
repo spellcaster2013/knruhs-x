@@ -337,6 +337,45 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1798691400000, \"detected_at\": \"2026-11-30T14:49:22+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"a536b25571\", \"points\": [\"If all the relevant documents are not in order or if there is any falsification then registration number will not be provided and registration\\u2026\", \"All concerned are requested to refer to the \\\"I Need Help Section\\\" available online on the same page, before proceeding with the form fill-up /\\u2026\"], \"posted\": {\"app\": \"2026-11-30T14:49:22+05:30\"}, \"published_at\": \"2026-11-30T14:49:22+05:30\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/11/Notice-regarding-opening-of-registration-portal-for-Pharm-D-MPharm-2026.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Simultaneously, college approval can be done by the college authorities. Mere payment of registration processing fee does not entitle a student to have registration with WBUHS.\", \"title\": \"Notice Regarding Opening of Registration Portal for PharmD & MPharm 2026\", \"type\": \"admission\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-11-30T14:49:22+05:30"
+  },
+  "b53118a967": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-11-30T16:19:48+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"b53118a967\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/11/Schedule-of-M.Sc-P.O.-Part-I-December-2026-January-2027-Examination.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Schedule of M.Sc (P.O.) Part- I December, 2026 \\u2013 January, 2027 Examination\", \"title\": \"Schedule of M.Sc (P.O.) Part- I December, 2026 \\u2013 January, 2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-11-30T16:19:48+05:30"
+  },
+  "4885bdf8a5": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-11-30T16:19:48+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-11-30T16:19:40+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"4885bdf8a5\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/11/Schedule-of-MPH-2nd-Semester-Dec-2026-Exam.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Schedule of MPH 2nd Semester December, 2026 Examination\", \"title\": \"Schedule of MPH 2nd Semester December, 2026 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-11-30T16:19:48+05:30"
+  },
+  "19f17b858c": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-11-30T16:19:48+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-11-30T16:19:34+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"19f17b858c\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/11/Schedule-of-PGDDRM-Dec-2026-Jan-2027-Exam.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Schedule of PGDDRM December, 2026 \\u2013 January, 2027 Examination\", \"title\": \"Schedule of PGDDRM December, 2026 \\u2013 January, 2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-11-30T16:19:48+05:30"
   }
  },
  "auto": {
@@ -348,7 +387,11 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796035788.4329023,
+   1796035788.4345567,
+   1796035788.436231
+  ],
   "target_since": {
    "app": 1795586684.093776
   },
