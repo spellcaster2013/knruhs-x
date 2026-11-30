@@ -1,5 +1,90 @@
 [
   {
+    "title": "Corrigendum",
+    "summary": "O G/WB UHS/2 0 2 6/1 7 I 6 CORRIGENDUM In reference to the tender no WBUHS/ADMINAIIT10212026-2027 2026_HFW_5082772_1) the corrigendum is hereby issued as per approval WBUHS. a) Reply of Queries: Queries Response 1 Section B, Clause I (repeated in Section H, Clause 4) permits a proprietorship…",
+    "points": [
+      "As sub-contracting and consortium are not permitted (Section D, Clause 30), the bidder alone must possess and deploy this technology,…",
+      "Section B, Clause 7 requires an average annual turnover of not less than Rs. 10.00 crore per year for FY 2022-23,2023-24 and2024-25, but does not…",
+      "Turnover earned from other activities, such as election webcasting, event security, general surveillance or system integration, does not…",
+      "Section B does not prescribe any minimum manpower strength for the bidder."
+    ],
+    "stream": "general",
+    "type": "exam",
+    "urgent": true,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "8583120f_Corrigendum.pdf",
+    "pages": 5,
+    "meta": {
+      "source_url": "https://wbuhs.ac.in/wp-content/uploads/2026/11/Corrigendum.pdf",
+      "published": "2026-11-06T17:49:37+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "stream-unsure"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-11-30T14:20:06+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/8583120f_Corrigendum.pdf"
+    }
+  },
+  {
+    "title": "Notice Regarding Opening of Registration Portal for MBBS 2026 & BDS 2026",
+    "summary": "Simultaneously, college approval can be done by the college authorities. Those who are unable to complete the online registration during the above mentioned time for them the portal will be available till 28/02/2027 -11:59 PM with Applicable late fee.",
+    "points": [
+      "Mere payment of registration processing fee does not entitle a student to have registration with WBUHS.",
+      "If all the relevant documents are not in order or if there is any falsification then registration number will not be provided and registration…",
+      "All concerned are requested to refer to the \"I Need Help Section\" available online on the same page, before proceeding with the form fill-up /…"
+    ],
+    "stream": "bds",
+    "type": "admission",
+    "urgent": false,
+    "early": 0,
+    "deadline": 1798691400000,
+    "ref": "",
+    "pdf": "07cb4ada_Notice_Regarding_Opening_of_Registration_Portal_for_MBBS_2026_BDS_2026.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://wbuhs.ac.in/wp-content/uploads/2026/11/Notice-Regarding-Opening-of-Registration-Portal-for-MBBS-2026-BDS-2026.pdf",
+      "published": "2026-11-30T14:08:37+05:30",
+      "confidence": 0.9,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-11-30T14:19:40+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/07cb4ada_Notice_Regarding_Opening_of_Registration_Portal_for_MBBS_2026_BDS_2026.pdf"
+    }
+  },
+  {
+    "title": "Notice regarding Yearly renewal of various academic courses under the WBUHS",
+    "summary": "In this regard, the following procedure shall be followed by all concerned colleges: 1. The respective colleges shall submit physically the final approval of sanctioned intake capacity issued by the concerned Apex Regulatory Body to the University for each academic year. 2.",
+    "points": [
+      "Only after such modification of the sanctioned intake capacity by the University, the respective colleges shall be permitted to deposit the…",
+      "All concerned colleges are hereby directed to strictly comply with the above procedure and ensure submission of the requisite documents within the…"
+    ],
+    "stream": "general",
+    "type": "circular",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "c2158dfc_Notice_regarding_Yearly_renewal_of_various_academic_courses_under_the_WBUHS.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://wbuhs.ac.in/wp-content/uploads/2026/11/Notice-regarding-Yearly-renewal-of-various-academic-courses-under-the-WBUHS.pdf",
+      "published": "2026-11-30T14:14:08+05:30",
+      "confidence": 0.0,
+      "flags": [
+        "stream-unsure"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-11-30T14:19:35+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/c2158dfc_Notice_regarding_Yearly_renewal_of_various_academic_courses_under_the_WBUHS.pdf"
+    }
+  },
+  {
     "title": "Schedule of 1st BHMS (CBDC) December-January, 2026-2027 Theoretical Examination",
     "summary": "Schedule of 1st BHMS (CBDC) December-January, 2026-2027 Theoretical Examination",
     "points": [],

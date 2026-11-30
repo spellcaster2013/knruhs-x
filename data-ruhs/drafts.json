@@ -1,5 +1,31 @@
 [
   {
+    "title": "Ordinance 80 Amendment Notification 1 of 2026 Dated 30.11.2026",
+    "summary": "Ordinance 80 Amendment Notification 1 of 2026 Dated 30.11.2026",
+    "points": [],
+    "stream": "general",
+    "type": "circular",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://old.ruhsraj.org/cms/uploads/2026/11/Ordinance%2080%20Notification%202026_30.11.2026_with%20annexures%20sd.pdf",
+      "published": "2026-11-01T12:00:00+05:30",
+      "confidence": 0.0,
+      "flags": [
+        "stream-unsure",
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-11-30T14:19:05+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
     "title": "Notification for MO-2026 Exam date Dated 25-11-2026",
     "summary": "Notification for MO-2026 Exam date Dated 25-11-2026",
     "points": [],
