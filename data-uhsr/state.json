@@ -441,6 +441,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-11-30T09:23:04+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"28fa242feb\", \"points\": [], \"posted\": {\"app\": \"2026-11-30T09:23:06+05:30\"}, \"published_at\": \"2026-11-30T09:23:06+05:30\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-11/301126regularclassparamedical.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Regular classes of paramedical course admission session 26-27 will be started from 01.12.26\", \"title\": \"Regular classes of paramedical course admission session 26-27 will be started from 01.12.26\", \"type\": \"admission\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-11-30T09:23:06+05:30"
+  },
+  "1e322319fa": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-11-30T09:50:04+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.72, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"1e322319fa\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-11/301126rlambbs.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"(RLA) result gazette of bachelor of medicine and bachelor of surgery (1ST PROF.) (annual)exam. AUG.-2026\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-11-30T09:50:04+05:30"
   }
  },
  "auto": {
@@ -454,7 +467,8 @@
   ],
   "log": [
    1796010786.9814806,
-   1796010786.9834523
+   1796010786.9834523,
+   1796012404.489074
   ],
   "target_since": {
    "app": 1795588683.4377007
