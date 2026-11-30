@@ -209,6 +209,66 @@ def bell(d, x, y, size, ring, body, dotc):
     d.ellipse([x + 42 * s, y + 10 * s, x + 54 * s, y + 22 * s], fill=dotc)
 
 
+_ASSETS = {}
+
+
+def _asset(name):
+    if name not in _ASSETS:
+        try:
+            _ASSETS[name] = Image.open(os.path.join(HERE, "brand", name)).convert("RGBA")
+        except Exception:
+            _ASSETS[name] = None
+    return _ASSETS[name]
+
+
+def _rounded(im, radius):
+    m = Image.new("L", im.size, 0)
+    ImageDraw.Draw(m).rounded_rectangle([0, 0, im.size[0] - 1, im.size[1] - 1], radius=radius, fill=255)
+    out = im.copy()
+    out.putalpha(ImageChops.multiply(out.getchannel("A"), m))
+    return out
+
+
+def notis_icon(size, full=True):
+    """The Notis app icon as a rounded tile. full: the store icon (with the NOTIS word); else the paper bundle only,
+    on the icon's own gradient (readable at small sizes)."""
+    if full:
+        ic = _asset("notis_icon.png")
+        if ic is None:
+            return None
+        return _rounded(ic.resize((size, size), Image.LANCZOS), int(size * 0.22))
+    mark = _asset("notis_mark.png")
+    if mark is None:
+        return None
+    k = 4  # draw big, scale down
+    S = size * k
+    tile = Image.new("RGBA", (S, S))
+    td = ImageDraw.Draw(tile)
+    a, b = (1, 195, 213), (1, 29, 99)  # the icon's own corners: cyan top-left, navy bottom-right
+    for i in range(2 * S):
+        td.line([(i, 0), (0, i)], fill=themes.mix(a, b, i / (2 * S - 1)) + (255,), width=2)
+    mh = int(S * 0.86)
+    mw = int(mark.width * mh / mark.height)
+    m = mark.resize((mw, mh), Image.LANCZOS)
+    tile.alpha_composite(m, ((S - mw) // 2, (S - mh) // 2 + int(S * 0.02)))
+    small = tile.resize((size, size), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=1.2, percent=60, threshold=2))
+    return _rounded(small, int(size * 0.24))
+
+
+def notis_word(height):
+    """The NOTIS lettering from the logo (white, with its yellow page-corner), `height` px tall."""
+    w = _asset("notis_word.png")
+    if w is None:
+        return None
+    return w.resize((max(1, int(w.width * height / w.height)), height), Image.LANCZOS)
+
+
+def paste(d, im, x, y):
+    """Put an RGBA picture on the layer an ImageDraw is drawing on."""
+    if im is not None:
+        d._image.alpha_composite(im, (int(x), int(y)))
+
+
 def magnifier(d, x, y, size, col, width=5):
     r = size * 0.36
     d.ellipse([x, y, x + 2 * r, y + 2 * r], outline=col, width=width)
@@ -386,6 +446,7 @@ def ctx(p, cfg):
     uni = (cfg.get("university") or "knruhs").lower()
     th = themes.theme(uni)
     name, tagline, handle = themes.brand(uni, cfg)
+    notis = bool(cfg.get("notis"))
     ty = p.get("type") or "circular"
     kicker, emoji, ty_tag = TYPES.get(ty, ("NOTICE", "📌", ""))
     is_list = ty != "result" and bool(LIST_RX.search(p.get("title") or ""))
@@ -418,7 +479,7 @@ def ctx(p, cfg):
     src = p.get("source_url") or ""
     dom = urlparse(src).netloc.lower()
     dom = dom[4:] if dom.startswith("www.") else dom
-    return dict(uni=uni, th=th, brand=name, tagline=tagline, handle=handle, kicker=kicker, emoji=emoji, ty_tag=ty_tag,
+    return dict(uni=uni, th=th, brand=name, tagline=tagline, handle=handle, notis=notis, kicker=kicker, emoji=emoji, ty_tag=ty_tag,
                 headline=hl, deadline=fmt_dt(dl) if dl else "", urgent=urgent, regno=search_line, summary=summary, points=pts,
                 published_day=p.get("published_day") or "",
                 domain=dom, stream=STREAMS.get(p.get("stream")), disclaimer=f"Unofficial alert, not from {th['disc_from']}. Verify on the official PDF.")
@@ -487,11 +548,20 @@ def place(c, block_h):
 def header(d, c):
     th = c["th"]
     y = 150
-    bell(d, MX, y - 6, 58, th["accent"], th["bg"], th["text"])
-    fb = font("bold", 30)
-    d.text((MX + 74, y + 4 if not c["tagline"] else y - 6), c["brand"], font=fb, fill=th["text"])
-    if c["tagline"]:
-        d.text((MX + 74, y + 30), c["tagline"], font=font("regular", 22), fill=th["muted"])
+    word = notis_word(40) if c.get("notis") else None
+    if word is not None:
+        # NOTIS: the app's icon, its NOTIS lettering beside it, the page name below the lettering
+        size = 88  # top edge stays inside the square a grid crop keeps (SAFE_TOP)
+        paste(d, notis_icon(size, full=False), MX, y - 10)
+        tx = MX + size + 22
+        paste(d, word, tx, y - 4)
+        d.text((tx + 2, y + 42), c["brand"], font=font("semi", 26), fill=th["text"])
+    else:
+        bell(d, MX, y - 6, 58, th["accent"], th["bg"], th["text"])
+        fb = font("bold", 30)
+        d.text((MX + 74, y + 4 if not c["tagline"] else y - 6), c["brand"], font=fb, fill=th["text"])
+        if c["tagline"]:
+            d.text((MX + 74, y + 30), c["tagline"], font=font("regular", 22), fill=th["muted"])
     f = font("bold", 22)
     label = "UNOFFICIAL"
     w = int(d.textlength(label, font=f)) + 36
@@ -686,7 +756,16 @@ def _final_block(d, c, p, y):
     d.rounded_rectangle([MX, y, W - MX, y + bh], radius=22, fill=th["card"], outline=th["line"], width=2)
     draw_lines(d, MX + 32, y + 26, lines, f, th["text"], 1.3)
     y += bh
-    if c["handle"]:
+    if c.get("notis") and _asset("notis_icon.png") is not None:
+        y += 34
+        size = 112
+        paste(d, notis_icon(size, full=False), MX, y)
+        tx = MX + size + 30
+        paste(d, notis_word(48), tx, y + 8)
+        if c["handle"]:
+            d.text((tx + 2, y + 68), f"Alerts: {c['handle']}", font=font("semi", 30), fill=th["muted"])
+        y += size
+    elif c["handle"]:
         y += 36
         bell(d, MX, y - 4, 50, th["accent"], th["bg"], th["text"])
         d.text((MX + 66, y + 2), f"Alerts: {c['handle']}", font=font("bold", 36), fill=th["text"])
@@ -806,9 +885,12 @@ def captions(p, cfg):
         body.append(f"🔍 {c['regno']}")
     tags = hashtags(c, p)
 
+    by = " by NOTIS" if c.get("notis") else ""
     ig = [f"{emoji} {hl}"] + body + ["📄 Official PDF on the last slides."]
     if c["handle"]:
-        ig.append(f"🔔 Alerts: {c['handle']}")
+        ig.append(f"🔔 Alerts{by}: {c['handle']}")
+    elif by:
+        ig.append("🔔 Alerts" + by)
     ig += ["", c["disclaimer"], " ".join(tags)]
     instagram = _join(ig)
     if len(instagram) > 2150:
@@ -818,7 +900,9 @@ def captions(p, cfg):
     if src:
         fb.append(f"📄 Official PDF: {src}")
     if link:
-        fb.append(f"🔔 Alerts: {link}")
+        fb.append(f"🔔 Alerts{by}: {link}")
+    elif by:
+        fb.append("🔔 Alerts" + by)
     fb += ["", c["disclaimer"], " ".join(c["th"]["tags"])]
     facebook = _join(fb)
 
@@ -846,6 +930,8 @@ def captions(p, cfg):
         tg.append(f"🔍 {c['regno']}")
     if src:
         tg.append(f'📄 <a href="{esc(src)}">Official PDF</a>')
+    if by:
+        tg.append("🔔 Alerts" + by)
     tg.append(f"<i>{esc(c['disclaimer'])}</i>")
     telegram = _join(tg)
     if len(telegram) > 1000:  # photo captions are limited to 1024 chars; the full text goes as a separate message
@@ -878,7 +964,7 @@ def build_pack(draft, cfg, out_root, force=False):
         "published_day": fmt_day(datetime.fromisoformat(m["published"])) if m.get("published") else "",
     }
     uni = (cfg.get("university") or "knruhs").lower()
-    sig = hashlib.sha1(json.dumps(["v5", p, cfg.get("brand_name"), cfg.get("handle"), cfg.get("brand_tagline"), uni],
+    sig = hashlib.sha1(json.dumps(["v6", p, cfg.get("brand_name"), cfg.get("handle"), cfg.get("brand_tagline"), uni, bool(cfg.get("notis"))],
                                   sort_keys=True, default=str).encode()).hexdigest()[:12]
     if cfg.get("no_slides"):  # a university that only goes to the app: no pictures, no captions, nothing to render
         return dict(p, sig=sig, slides=[], captions={}, flags=m.get("flags", []), confidence=m.get("confidence"))

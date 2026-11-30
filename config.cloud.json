@@ -29,6 +29,7 @@
     "tagline": "",
     "handle": "t.me/knruhsx"
   },
+  "notis": true,
   "cloud": {
     "delay_minutes": 3,
     "max_per_hour": 10

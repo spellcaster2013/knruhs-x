@@ -23,7 +23,7 @@ def hx(s):
 # light     : light background (dark text)
 THEMES = {
     "knruhs": dict(short="KNRUHS", tags=["#KNRUHS", "#Telangana"], brand="KNRUHS Updates", handle="t.me/knruhsx",
-                   bg="#0E4F5C", accent="#E9B44C", text="#FFFFFF", motif="thoranam", motif_alpha=45),
+                   bg="#0B3C5D", accent="#E9B44C", text="#FFFFFF", motif="thoranam", motif_alpha=45),  # deep navy (was teal #0E4F5C: read faded)
     "ntruhs": dict(short="Dr. NTR UHS", tags=["#NTRUHS", "#AndhraPradesh"], brand="NTRUHS Updates",
                    bg="#8F3518", accent="#F3DDB3", text="#FFFFFF", motif="stupa", motif_alpha=50),
     "rguhs": dict(short="RGUHS", tags=["#RGUHS", "#Karnataka"], brand="RGUHS Updates",
