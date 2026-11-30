@@ -2642,45 +2642,175 @@
   },
   "22e7fa0d03": {
    "status": "new",
-   "posted": {},
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      448,
+      449,
+      450
+     ],
+     "at": "2026-11-30T18:52:14+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122109423405554374",
+     "at": "2026-11-30T18:52:21+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18198032353405723",
+     "at": "2026-11-30T18:52:50+05:30",
+     "by": "auto"
+    }
+   },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-11-30T18:33:26+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"22e7fa0d03\", \"points\": [], \"posted\": {}, \"published_at\": \"\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-SECOND-MBBS-EXAMINATIONS-SEPTEMBER-2026-2023-24-BATCH-REFERRED-CANDIDATES.pdf\", \"status\": \"pending\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Examinations results of second MBBS examinations september 2026 2023 24 batch referred candidates\", \"type\": \"result\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
-   "admin_alerted": true
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-11-30T18:33:26+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"22e7fa0d03\", \"points\": [], \"posted\": {\"facebook\": \"2026-11-30T18:52:21+05:30\", \"instagram\": \"2026-11-30T18:52:50+05:30\", \"telegram\": \"2026-11-30T18:52:14+05:30\"}, \"published_at\": \"2026-11-30T18:52:14+05:30\", \"published_day\": \"30 Nov 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/22e7fa0d03/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/22e7fa0d03/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/22e7fa0d03/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-SECOND-MBBS-EXAMINATIONS-SEPTEMBER-2026-2023-24-BATCH-REFERRED-CANDIDATES.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Examinations results of second MBBS examinations september 2026 2023 24 batch referred candidates\", \"type\": \"result\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-11-30T18:52:53+05:30"
   },
   "fe951235de": {
    "status": "new",
-   "posted": {},
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      443,
+      444,
+      445,
+      446,
+      447
+     ],
+     "at": "2026-11-30T18:51:20+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122109422787554374",
+     "at": "2026-11-30T18:51:29+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18143481895618082",
+     "at": "2026-11-30T18:52:10+05:30",
+     "by": "auto"
+    }
+   },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-11-30T18:33:22+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"fe951235de\", \"points\": [], \"posted\": {}, \"published_at\": \"\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-SECOND-MBBS-EXAMINATIONS-SEPTEMBER-2026-2023-24-BATCH-BACKLOG-CANDIDATES.pdf\", \"status\": \"pending\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Examinations results of second MBBS examinations september 2026 2023 24 batch backlog candidates\", \"type\": \"result\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
-   "admin_alerted": true
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-11-30T18:33:22+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"fe951235de\", \"points\": [], \"posted\": {\"facebook\": \"2026-11-30T18:51:29+05:30\", \"instagram\": \"2026-11-30T18:52:10+05:30\", \"telegram\": \"2026-11-30T18:51:20+05:30\"}, \"published_at\": \"2026-11-30T18:51:20+05:30\", \"published_day\": \"30 Nov 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/fe951235de/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/fe951235de/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/fe951235de/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/fe951235de/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/fe951235de/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-SECOND-MBBS-EXAMINATIONS-SEPTEMBER-2026-2023-24-BATCH-BACKLOG-CANDIDATES.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Examinations results of second MBBS examinations september 2026 2023 24 batch backlog candidates\", \"type\": \"result\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-11-30T18:52:53+05:30"
   },
   "84691a64b0": {
    "status": "new",
-   "posted": {},
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      440,
+      441,
+      442
+     ],
+     "at": "2026-11-30T18:50:40+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122109422241554374",
+     "at": "2026-11-30T18:50:47+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18099397253680627",
+     "at": "2026-11-30T18:51:15+05:30",
+     "by": "auto"
+    }
+   },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-11-30T18:33:19+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"84691a64b0\", \"points\": [], \"posted\": {}, \"published_at\": \"\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-SECOND-MBBS-EXAMINATIONS-SEPTEMBER-2026-2021-22-AND-2022-23-BATCHES-REFERRED-CANDIDATES.pdf\", \"status\": \"pending\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Examinations results of second MBBS examinations september 2026 2021 22 and 2022 23 batches referred candidates\", \"type\": \"result\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
-   "admin_alerted": true
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-11-30T18:33:19+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"84691a64b0\", \"points\": [], \"posted\": {\"facebook\": \"2026-11-30T18:50:47+05:30\", \"instagram\": \"2026-11-30T18:51:15+05:30\", \"telegram\": \"2026-11-30T18:50:40+05:30\"}, \"published_at\": \"2026-11-30T18:50:40+05:30\", \"published_day\": \"30 Nov 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/84691a64b0/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/84691a64b0/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/84691a64b0/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-SECOND-MBBS-EXAMINATIONS-SEPTEMBER-2026-2021-22-AND-2022-23-BATCHES-REFERRED-CANDIDATES.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Examinations results of second MBBS examinations september 2026 2021 22 and 2022 23 batches referred candidates\", \"type\": \"result\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-11-30T18:52:53+05:30"
   },
   "f476965b4d": {
    "status": "new",
-   "posted": {},
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      435,
+      436,
+      437,
+      438,
+      439
+     ],
+     "at": "2026-11-30T18:49:44+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122109421677554374",
+     "at": "2026-11-30T18:49:54+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18112719071002341",
+     "at": "2026-11-30T18:50:37+05:30",
+     "by": "auto"
+    }
+   },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-11-30T18:33:16+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"f476965b4d\", \"points\": [], \"posted\": {}, \"published_at\": \"\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-SECOND-MBBS-EXAMINATIONS-SEPTEMBER-2026-2021-22-AND-2022-23-BATCHES-BACKLOG-CANDIDATES.pdf\", \"status\": \"pending\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Examinations results of second MBBS examinations september 2026 2021 22 and 2022 23 batches backlog candidates\", \"type\": \"result\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
-   "admin_alerted": true
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-11-30T18:33:16+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"f476965b4d\", \"points\": [], \"posted\": {\"facebook\": \"2026-11-30T18:49:54+05:30\", \"instagram\": \"2026-11-30T18:50:37+05:30\", \"telegram\": \"2026-11-30T18:49:44+05:30\"}, \"published_at\": \"2026-11-30T18:49:44+05:30\", \"published_day\": \"30 Nov 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f476965b4d/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f476965b4d/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f476965b4d/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f476965b4d/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f476965b4d/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-SECOND-MBBS-EXAMINATIONS-SEPTEMBER-2026-2021-22-AND-2022-23-BATCHES-BACKLOG-CANDIDATES.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Examinations results of second MBBS examinations september 2026 2021 22 and 2022 23 batches backlog candidates\", \"type\": \"result\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-11-30T18:52:53+05:30"
   },
   "22c2c8a32a": {
    "status": "new",
-   "posted": {},
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      432,
+      433,
+      434
+     ],
+     "at": "2026-11-30T18:49:03+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122109420945554374",
+     "at": "2026-11-30T18:49:10+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18157307845467103",
+     "at": "2026-11-30T18:49:39+05:30",
+     "by": "auto"
+    }
+   },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-11-30T18:33:13+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"22c2c8a32a\", \"points\": [], \"posted\": {}, \"published_at\": \"\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-SECOND-MBBS-EXAMINATIONS-SEPTEMBER-2026-2019-20-AND-2020-21-BATCHES-BACKLOG-CANDIDATES.pdf\", \"status\": \"pending\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Examinations results of second MBBS examinations september 2026 2019 20 and 2020 21 batches backlog candidates\", \"type\": \"result\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
-   "admin_alerted": true
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-11-30T18:33:13+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"22c2c8a32a\", \"points\": [], \"posted\": {\"facebook\": \"2026-11-30T18:49:10+05:30\", \"instagram\": \"2026-11-30T18:49:39+05:30\", \"telegram\": \"2026-11-30T18:49:03+05:30\"}, \"published_at\": \"2026-11-30T18:49:03+05:30\", \"published_day\": \"30 Nov 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/22c2c8a32a/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/22c2c8a32a/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/22c2c8a32a/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-SECOND-MBBS-EXAMINATIONS-SEPTEMBER-2026-2019-20-AND-2020-21-BATCHES-BACKLOG-CANDIDATES.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Examinations results of second MBBS examinations september 2026 2019 20 and 2020 21 batches backlog candidates\", \"type\": \"result\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-11-30T18:52:53+05:30"
   },
   "ecba885783": {
    "status": "new",
-   "posted": {},
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      429,
+      430,
+      431
+     ],
+     "at": "2026-11-30T18:48:22+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122109420507554374",
+     "at": "2026-11-30T18:48:30+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "17895317862653396",
+     "at": "2026-11-30T18:49:00+05:30",
+     "by": "auto"
+    }
+   },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-11-30T18:33:09+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"ecba885783\", \"points\": [], \"posted\": {}, \"published_at\": \"\", \"published_day\": \"30 Nov 2026\", \"slides\": [], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-SECOND-MBBS-OLD-REGULATIONS-EXAMINATIONS-SEPTEMBER-2026-BACKLOG-CANDIDATES.pdf\", \"status\": \"pending\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Examinations results of second MBBS old regulations examinations september 2026 backlog candidates\", \"type\": \"result\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
-   "admin_alerted": true
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-11-30T18:33:09+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"ecba885783\", \"points\": [], \"posted\": {\"facebook\": \"2026-11-30T18:48:30+05:30\", \"instagram\": \"2026-11-30T18:49:00+05:30\", \"telegram\": \"2026-11-30T18:48:22+05:30\"}, \"published_at\": \"2026-11-30T18:48:22+05:30\", \"published_day\": \"30 Nov 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ecba885783/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ecba885783/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ecba885783/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-SECOND-MBBS-OLD-REGULATIONS-EXAMINATIONS-SEPTEMBER-2026-BACKLOG-CANDIDATES.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Examinations results of second MBBS old regulations examinations september 2026 backlog candidates\", \"type\": \"result\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-11-30T18:52:53+05:30"
   }
  },
  "auto": {
@@ -2694,7 +2824,14 @@
    "facebook",
    "instagram"
   ],
-  "log": [],
+  "log": [
+   1796044698.3125095,
+   1796044740.0574698,
+   1796044779.4677572,
+   1796044837.186525,
+   1796044875.388164,
+   1796044930.4257722
+  ],
   "all": true,
   "target_since": {
    "telegram": 0,
