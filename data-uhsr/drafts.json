@@ -1,5 +1,28 @@
 [
   {
+    "title": "Contact details of the concerned officer/official who is dealing with the PG admission process for Admission to MD/MS/DNB/Diploma Courses for session ",
+    "summary": "Contact details of the concerned officer/official who is dealing with the PG admission process for Admission to MD/MS/DNB/Diploma Courses for session ",
+    "points": [],
+    "stream": "mdms",
+    "type": "admission",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "60cc8010_contact_details_of_colleges_and_hospitals.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://uhsr.ac.in/sites/default/files/2026-11/contact-details-of-colleges-and-hospitals.pdf",
+      "published": "2026-11-30T12:40:57+05:30",
+      "confidence": 1.0,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-11-30T12:50:06+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/60cc8010_contact_details_of_colleges_and_hospitals.pdf"
+    }
+  },
+  {
     "title": "Report of rechecking GNM Final Year, July-2026",
     "summary": "Report of rechecking GNM Final Year, July-2026",
     "points": [],
