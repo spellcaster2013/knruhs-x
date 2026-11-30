@@ -294,6 +294,32 @@ def main():
         alert_owner(cfg, f"NEW NOTICE ({why})\n{pk['title']}\n\n{pk.get('summary') or ''}\n\nOriginal: {pk['source_url']}\n\nPublish: /post {pk['id']}\nDrop: /skip {pk['id']}")
         st["alerted"] = True
     if mode == "auto" and not paused:
+        # Drop window inside this run: notices found now are shown in the admin app (and the admin is alerted) at
+        # once, then the run waits out the window and posts them itself, instead of leaving them for the next run.
+        # The admin's Drop / Hold is still re-read just before each post (d.precheck).
+        due = []
+        for pk in d.packs():
+            st = d.item_state(pk["id"])
+            if st["status"] != "new" or st["posted"] or st.get("errors") or not d.eligible(pk):
+                continue
+            try:
+                det = bot.datetime.fromisoformat(pk["detected_at"]).timestamp()
+            except Exception:
+                continue
+            if det >= a.get("since", 0) and 0 <= time.time() - det < a["delay_minutes"] * 60:
+                due.append(det + a["delay_minutes"] * 60)
+        if due:
+            if fb:
+                try:
+                    fb.push(d, d.outbox, {"mode": mode, "paused": paused, "last_error": d.last_error or "",
+                                          "channels": {k: bool(v) for k, v in conf.items()}, "notices_total": len(d.drafts())},
+                            auto_minutes=a["delay_minutes"])
+                except Exception as ex:
+                    bot.log("firebase: early sync failed:", type(ex).__name__, str(ex)[:200])
+            wait = min(max(due) - time.time() + 5, a["delay_minutes"] * 60 + 5)
+            if wait > 0:
+                bot.log(f"waiting {int(wait)} s (Drop window) before posting {len(due)} new notice(s)")
+                time.sleep(wait)
         before = {pk["id"] for pk in d.packs() if d.item_state(pk["id"])["posted"]}
         d.auto_tick()
         for pk in d.packs():

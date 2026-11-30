@@ -30,7 +30,8 @@
     "handle": "t.me/knruhsx"
   },
   "cloud": {
-    "delay_minutes": 10
+    "delay_minutes": 3,
+    "max_per_hour": 10
   },
   "meta": {
     "page_id": "1513327875190364",

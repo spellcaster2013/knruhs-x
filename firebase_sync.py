@@ -281,7 +281,7 @@ class FirebaseSync:
         if r.status_code >= 300:
             raise RuntimeError(f"push failed: HTTP {r.status_code} {r.text[:200]}")
 
-    def push(self, desk, outbox, bot_info):
+    def push(self, desk, outbox, bot_info, auto_minutes=None):
         if not self.ok:
             return
         packs = sorted(desk.packs(), key=lambda p: p.get("detected_at", ""), reverse=True)
@@ -337,7 +337,9 @@ class FirebaseSync:
                             self.log("firebase:", e)
             elif status == "pending" and not st.get("admin_alerted") and not first_sync:
                 try:
-                    self._send_push(pk, "'admin' in topics", "New notice waiting for you", pk["title"], kind="admin")
+                    head = (f"New notice: posts in {auto_minutes} min unless you press Drop" if auto_minutes and desk.eligible(pk)
+                            else "New notice waiting for you")
+                    self._send_push(pk, "'admin' in topics", head, pk["title"], kind="admin")
                 except Exception as e:
                     self.log("firebase:", e)
                 st["admin_alerted"] = True
