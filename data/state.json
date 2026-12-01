@@ -2864,6 +2864,166 @@
    "fs_sig": "{\"confidence\": 0.93, \"deadline\": 1796553000000, \"detected_at\": \"2026-12-01T15:17:51+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"63c712cdea\", \"points\": [\"Candidates are informed that if they discontinue the course after 04.00 P.M on 06.12.2026 onwards, penalty clause will be applicable with payment\\u2026\", \"All the Principals of Medical Colleges are hereby informed that they can relieve any candidate who wants to discontinue from the course from\\u2026\", \"The Principals are further informed to upload the details of discontinued candidates on admission portal by 04.30 PM on 06.12.2026.\", \"The seats vacated by the candidates shall be filled in Mop-up phase of counseling.\"], \"posted\": {\"facebook\": \"2026-12-01T15:21:07+05:30\", \"instagram\": \"2026-12-01T15:21:44+05:30\", \"telegram\": \"2026-12-01T15:20:59+05:30\"}, \"published_at\": \"2026-12-01T15:20:59+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/63c712cdea/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/63c712cdea/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/63c712cdea/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/63c712cdea/slide-4.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MEDICAL-PG-DEGREE-DIPLOMA-ADMISSIONS-UNDER-COMPETENT-AUTHORITY-QUOTA-FOR-THE-AY-2026-27-NOTIFICATION-FOR-FREE-EXIT.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"The candidates are permitted to discontinue from the course on application to the Principal for discontinuation from the course. However, the candidates are informed that they will not be eligible for further rounds of Competent Authority Quota counseling for PG Medical courses once they\\u2026\", \"title\": \"Medical PG degree diploma admissions under competent authority quota for the AY 2026-27 - notification for free exit\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "admin_alerted": true,
    "pushed": "2026-12-01T15:21:44+05:30"
+  },
+  "4b666c484c": {
+   "status": "dismissed",
+   "posted": {},
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-01T16:47:53+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"4b666c484c\", \"points\": [], \"posted\": {}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AYUSH-FIRST-PHASE-WEB-SIGNED_removed.pdf\", \"status\": \"dismissed\", \"stream\": \"ayush\", \"summary\": \"Pg-ayush-first-phase-web-signed removed\", \"title\": \"Pg-ayush-first-phase-web-signed removed\", \"type\": \"circular\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true
+  },
+  "3235b7162d": {
+   "status": "dismissed",
+   "posted": {},
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.25, \"deadline\": 0, \"detected_at\": \"2026-12-01T16:47:51+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"3235b7162d\", \"points\": [], \"posted\": {}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-AYURVEDA-FML.pdf\", \"status\": \"dismissed\", \"stream\": \"mdms\", \"summary\": \"MD ayurveda fml\", \"title\": \"MD ayurveda fml\", \"type\": \"circular\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true
+  },
+  "35987589a7": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      478,
+      479,
+      480
+     ],
+     "at": "2026-12-01T16:54:17+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122109931917554374",
+     "at": "2026-12-01T16:54:26+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18655506412020325",
+     "at": "2026-12-01T16:54:52+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.82, \"deadline\": 0, \"detected_at\": \"2026-12-01T16:47:49+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"35987589a7\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-01T16:54:26+05:30\", \"instagram\": \"2026-12-01T16:54:52+05:30\", \"telegram\": \"2026-12-01T16:54:17+05:30\"}, \"published_at\": \"2026-12-01T16:54:17+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/35987589a7/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/35987589a7/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/35987589a7/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-AYURVEDA-NOT-ELIGIBLE-FINAL.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"MD ayurveda course admissions under competent authority quota for the academic year 2026-27- not eligible list of the candidates after grievances\", \"title\": \"MD ayurveda course admissions under competent authority quota for the academic year 2026-27- not eligible list of the candidates after grievances\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-01T16:54:55+05:30"
+  },
+  "84780045eb": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      474,
+      475,
+      476,
+      477
+     ],
+     "at": "2026-12-01T16:53:35+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122109931113554374",
+     "at": "2026-12-01T16:53:43+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18104588396067862",
+     "at": "2026-12-01T16:54:16+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-01T16:47:47+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"84780045eb\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-01T16:53:43+05:30\", \"instagram\": \"2026-12-01T16:54:16+05:30\", \"telegram\": \"2026-12-01T16:53:35+05:30\"}, \"published_at\": \"2026-12-01T16:53:35+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/84780045eb/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/84780045eb/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/84780045eb/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/84780045eb/slide-4.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-HOMOEO-FML.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"MD homoeopathy course admissions under competent authority quota for the academic year 2026-27- final merit list\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-01T16:54:55+05:30"
+  },
+  "79a08c395c": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      470,
+      471,
+      472,
+      473
+     ],
+     "at": "2026-12-01T16:52:47+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122109930441554374",
+     "at": "2026-12-01T16:52:56+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18090261359311509",
+     "at": "2026-12-01T16:53:33+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.69, \"deadline\": 0, \"detected_at\": \"2026-12-01T16:47:45+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"79a08c395c\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-01T16:52:56+05:30\", \"instagram\": \"2026-12-01T16:53:33+05:30\", \"telegram\": \"2026-12-01T16:52:47+05:30\"}, \"published_at\": \"2026-12-01T16:52:47+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/79a08c395c/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/79a08c395c/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/79a08c395c/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/79a08c395c/slide-4.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-UNANI-FML.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"MD unani course admissions under competent authority quota for the academic year 2026-27- final merit list\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-01T16:54:55+05:30"
+  },
+  "a142ce74b9": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      465,
+      466,
+      467,
+      468,
+      469
+     ],
+     "at": "2026-12-01T16:51:56+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122109929601554374",
+     "at": "2026-12-01T16:52:04+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18132829432854295",
+     "at": "2026-12-01T16:52:45+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-01T16:47:43+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"a142ce74b9\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-01T16:52:04+05:30\", \"instagram\": \"2026-12-01T16:52:45+05:30\", \"telegram\": \"2026-12-01T16:51:56+05:30\"}, \"published_at\": \"2026-12-01T16:51:56+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a142ce74b9/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a142ce74b9/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a142ce74b9/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a142ce74b9/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a142ce74b9/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-NOTIFICATION-FOR-THIRD-BNYS-PART-I-REGULAR-EXAMINATIONS-JANUARY-2027.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Notification for third BNYS part-i regular examinations - january 2027\", \"title\": \"Notification for third BNYS part-i regular examinations - january 2027\", \"type\": \"exam\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-01T16:54:55+05:30"
+  },
+  "529ab5fc1b": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      460,
+      461,
+      462,
+      463,
+      464
+     ],
+     "at": "2026-12-01T16:51:01+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122109928875554374",
+     "at": "2026-12-01T16:51:10+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18417712252084075",
+     "at": "2026-12-01T16:51:53+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-01T16:47:41+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"529ab5fc1b\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-01T16:51:10+05:30\", \"instagram\": \"2026-12-01T16:51:53+05:30\", \"telegram\": \"2026-12-01T16:51:01+05:30\"}, \"published_at\": \"2026-12-01T16:51:01+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/529ab5fc1b/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/529ab5fc1b/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/529ab5fc1b/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/529ab5fc1b/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/529ab5fc1b/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-NOTIFICATION-FOR-THIRD-BNYS-PART-II-SUPPLEMENTARY-EXAMINATIONS-JANUARY-2027.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Notification for third BNYS part-ii supplementary examinations - january 2027\", \"title\": \"Notification for third BNYS part-ii supplementary examinations - january 2027\", \"type\": \"exam\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-01T16:54:55+05:30"
   }
  },
  "auto": {
@@ -2877,7 +3037,15 @@
    "facebook",
    "instagram"
   ],
-  "log": [],
+  "log": [
+   1796124058.0170026,
+   1796124113.7360752,
+   1796124165.4090426,
+   1796124213.5259297,
+   1796124256.1434355,
+   1796124292.3309197,
+   1796124292.6800265
+  ],
   "all": true,
   "target_since": {
    "telegram": 0,
