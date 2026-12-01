@@ -920,7 +920,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"6bb053b4a8\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261201121344060.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"BDS- MQ 2026-27 Annexure-I List of Eligible candidates for refund of Security Deposit\", \"type\": \"admission\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-01T12:18:35+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"6bb053b4a8\", \"points\": [], \"posted\": {\"app\": \"2026-12-01T12:18:35+05:30\"}, \"published_at\": \"2026-12-01T12:18:35+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261201121344060.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"BDS- MQ 2026-27 Annexure-I List of Eligible candidates for refund of Security Deposit\", \"type\": \"admission\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-01T12:18:35+05:30"
   },
   "080454b2c5": {
@@ -933,7 +933,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-01T12:18:31+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"080454b2c5\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261201121344077.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"BDS- MQ 2026-27 Annexure-II List of NOT Eligible candidates for refund of Security Deposit\", \"title\": \"BDS- MQ 2026-27 Annexure-II List of NOT Eligible candidates for refund of Security Deposit\", \"type\": \"admission\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-01T12:18:31+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"080454b2c5\", \"points\": [], \"posted\": {\"app\": \"2026-12-01T12:18:35+05:30\"}, \"published_at\": \"2026-12-01T12:18:35+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261201121344077.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"BDS- MQ 2026-27 Annexure-II List of NOT Eligible candidates for refund of Security Deposit\", \"title\": \"BDS- MQ 2026-27 Annexure-II List of NOT Eligible candidates for refund of Security Deposit\", \"type\": \"admission\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-01T12:18:35+05:30"
   },
   "5710bee94c": {
@@ -946,7 +946,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.74, \"deadline\": 0, \"detected_at\": \"2026-12-01T12:18:29+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"5710bee94c\", \"points\": [\"Candidates are advised to watch the Website for updates.\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261201121348403.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"After completion of counselling for admission into BDS Course, 2026-27 for Management Quota seats, the status of eligible candidates towards refund of Security Amount of Rs. 1,00,000/- each and not eligible candidates are enclosed as Annexure-I & II for information. The refund process was\\u2026\", \"title\": \"BDS-MQ- Notice regarding Refund of Security Deposit 1 lakh\", \"type\": \"admission\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.74, \"deadline\": 0, \"detected_at\": \"2026-12-01T12:18:29+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"5710bee94c\", \"points\": [\"Candidates are advised to watch the Website for updates.\"], \"posted\": {\"app\": \"2026-12-01T12:18:35+05:30\"}, \"published_at\": \"2026-12-01T12:18:35+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261201121348403.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"After completion of counselling for admission into BDS Course, 2026-27 for Management Quota seats, the status of eligible candidates towards refund of Security Amount of Rs. 1,00,000/- each and not eligible candidates are enclosed as Annexure-I & II for information. The refund process was\\u2026\", \"title\": \"BDS-MQ- Notice regarding Refund of Security Deposit 1 lakh\", \"type\": \"admission\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-01T12:18:35+05:30"
   }
  },
