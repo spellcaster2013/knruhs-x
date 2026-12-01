@@ -95,6 +95,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.0, \"deadline\": 0, \"detected_at\": \"2026-11-24T21:26:53+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\"], \"id\": \"0bc4688135\", \"points\": [\"The objections and suggestions be sent only on the above e-mail ID and the objections/ suggestions received in any other means i.e physical or\\u2026\"], \"posted\": {}, \"published_at\": \"\", \"published_day\": \"22 Nov 2026\", \"slides\": [], \"source_url\": \"https://nmc.org.in/whats-new/download/1890\", \"status\": \"dismissed\", \"stream\": \"general\", \"summary\": \"Regulations, 2021 notified in Extraordinary Gazette of India Part-III Section 4 vide [PART III\\u2014SEC.4] [F. ADVT.- III/4/Exty./446/2021-22] dated 18.11.2021 namely:- 1. (i) These regulations may be called the National Medical Commission (Foreign Medical Graduate Licentiate) (Amendment)\\u2026\", \"title\": \"Draft of National Medical Commission (Foreign Medical Graduate Licentiate) (Amendment) Regulations 2026 Gazette Notification dated 17.11.2026\", \"type\": \"circular\", \"university\": \"national\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "before-app"
+  },
+  "ddf5797ce6": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-01T18:21:42+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\"], \"id\": \"ddf5797ce6\", \"points\": [\"U- 15024/2/2026-UGMEB(E-8390537) 01-12-2026 CIRCULAR Subject: Allocation of Compulsory Rotating Medical Internship (CRMI) Slots for Foreign\\u2026\", \"Which was circulated vide circular dated 10.03.2026 (link- https://nmc.org.in/whats-new/download/955). 2.\", \"In light of the foregoing, all State Medical Councils (SMCs)/ Directorates of Medical Education (DMEs) are hereby requested to initiate and\\u2026\", \"The allotment process shall be carried out strictly ln accordance with the applicable Rules, Regulations, Public Notices, and Circulars issued\\u2026\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://nmc.org.in/whats-new/download/1892\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"U-15024/2/2026-UGMEB (e-8390537) \\u092d\\u093e\\u0930\\u0924\\u092d\\u093e\\u0930\\u0924 \\u0938\\u0930\\u0915\\u093e\\u0930\\u0938\\u0930\\u0915\\u093e\\u0930 /Government of India \\u0930\\u093e\\u0007\\b\\u0940\\u092f\\u0930\\u093e\\u0007\\b\\u0940\\u092f \\u0906\\u092f\\u0941 \\u0935\\u000f\\u093e\\u0928\\u0906\\u092f\\u0941 \\u0935\\u000f\\u093e\\u0928 \\u0906\\u092f\\u094b\\u0917\\u0906\\u092f\\u094b\\u0917 / National Medical Commission (O/o Secretary) Sector-8, Dwarka New Delhi-110077 01-12-2026 Office Memorandum To i.\", \"title\": \"Allocation of Compulsory Rotatory Medical Internship (CRMI) Slots for Foreign Medical Graduates (FMGs)\", \"type\": \"counselling\", \"university\": \"national\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-01T18:21:42+05:30"
   }
  },
  "auto": {
@@ -106,7 +119,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796129502.6920364
+  ],
   "target_since": {
    "app": 1795535767.1764092
   },
