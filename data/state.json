@@ -2835,6 +2835,35 @@
    "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-11-30T18:33:09+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"ecba885783\", \"points\": [], \"posted\": {\"facebook\": \"2026-11-30T18:48:30+05:30\", \"instagram\": \"2026-11-30T18:49:00+05:30\", \"telegram\": \"2026-11-30T18:48:22+05:30\"}, \"published_at\": \"2026-11-30T18:48:22+05:30\", \"published_day\": \"30 Nov 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ecba885783/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ecba885783/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ecba885783/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-SECOND-MBBS-OLD-REGULATIONS-EXAMINATIONS-SEPTEMBER-2026-BACKLOG-CANDIDATES.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Examinations results of second MBBS old regulations examinations september 2026 backlog candidates\", \"type\": \"result\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "admin_alerted": true,
    "pushed": "2026-11-30T18:52:53+05:30"
+  },
+  "63c712cdea": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      456,
+      457,
+      458,
+      459
+     ],
+     "at": "2026-12-01T15:20:59+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122109891897554374",
+     "at": "2026-12-01T15:21:07+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "17929808364435434",
+     "at": "2026-12-01T15:21:44+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.93, \"deadline\": 1796553000000, \"detected_at\": \"2026-12-01T15:17:51+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"63c712cdea\", \"points\": [\"Candidates are informed that if they discontinue the course after 04.00 P.M on 06.12.2026 onwards, penalty clause will be applicable with payment\\u2026\", \"All the Principals of Medical Colleges are hereby informed that they can relieve any candidate who wants to discontinue from the course from\\u2026\", \"The Principals are further informed to upload the details of discontinued candidates on admission portal by 04.30 PM on 06.12.2026.\", \"The seats vacated by the candidates shall be filled in Mop-up phase of counseling.\"], \"posted\": {\"facebook\": \"2026-12-01T15:21:07+05:30\", \"instagram\": \"\", \"telegram\": \"2026-12-01T15:20:59+05:30\"}, \"published_at\": \"2026-12-01T15:20:59+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/63c712cdea/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/63c712cdea/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/63c712cdea/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/63c712cdea/slide-4.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MEDICAL-PG-DEGREE-DIPLOMA-ADMISSIONS-UNDER-COMPETENT-AUTHORITY-QUOTA-FOR-THE-AY-2026-27-NOTIFICATION-FOR-FREE-EXIT.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"The candidates are permitted to discontinue from the course on application to the Principal for discontinuation from the course. However, the candidates are informed that they will not be eligible for further rounds of Competent Authority Quota counseling for PG Medical courses once they\\u2026\", \"title\": \"Medical PG degree diploma admissions under competent authority quota for the AY 2026-27 - notification for free exit\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2026-12-01T15:21:44+05:30"
   }
  },
  "auto": {
@@ -2848,7 +2877,9 @@
    "facebook",
    "instagram"
   ],
-  "log": [],
+  "log": [
+   1796118656.0165088
+  ],
   "all": true,
   "target_since": {
    "telegram": 0,
