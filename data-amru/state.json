@@ -634,7 +634,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"a304d39586\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/DMMCH-schedule-2026.pdf\", \"status\": \"published\", \"stream\": \"ss\", \"summary\": \"Schedule for DM&M.Ch. (Batch 2023-24/ Previous) Final Examination December 2026\", \"title\": \"Schedule for DM&M.Ch. (Batch 2023-24/ Previous) Final Examination December 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-01T16:22:20+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"a304d39586\", \"points\": [], \"posted\": {\"app\": \"2026-12-01T16:22:20+05:30\"}, \"published_at\": \"2026-12-01T16:22:20+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/DMMCH-schedule-2026.pdf\", \"status\": \"published\", \"stream\": \"ss\", \"summary\": \"Schedule for DM&M.Ch. (Batch 2023-24/ Previous) Final Examination December 2026\", \"title\": \"Schedule for DM&M.Ch. (Batch 2023-24/ Previous) Final Examination December 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-01T16:22:20+05:30"
   },
   "b8df6d8244": {
@@ -647,7 +647,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-01T16:22:18+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"b8df6d8244\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Datesheet-DMMCH-2026.pdf\", \"status\": \"published\", \"stream\": \"ss\", \"summary\": \"Datesheet for DM & M.Ch. (Batch 2023-24/ Previous) Final Examination December 2026\", \"title\": \"Datesheet for DM & M.Ch. (Batch 2023-24/ Previous) Final Examination December 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-01T16:22:18+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"b8df6d8244\", \"points\": [], \"posted\": {\"app\": \"2026-12-01T16:22:20+05:30\"}, \"published_at\": \"2026-12-01T16:22:20+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Datesheet-DMMCH-2026.pdf\", \"status\": \"published\", \"stream\": \"ss\", \"summary\": \"Datesheet for DM & M.Ch. (Batch 2023-24/ Previous) Final Examination December 2026\", \"title\": \"Datesheet for DM & M.Ch. (Batch 2023-24/ Previous) Final Examination December 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-01T16:22:20+05:30"
   },
   "8203eef7d3": {
@@ -660,7 +660,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-01T16:22:17+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"8203eef7d3\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/MDMS-Schedule-2026.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Schedule for MD/MS (Batch 2023-24/ Previous) Supplementary Examination December 2026\", \"title\": \"Schedule for MD/MS (Batch 2023-24/ Previous) Supplementary Examination December 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-01T16:22:17+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"8203eef7d3\", \"points\": [], \"posted\": {\"app\": \"2026-12-01T16:22:20+05:30\"}, \"published_at\": \"2026-12-01T16:22:20+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/MDMS-Schedule-2026.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Schedule for MD/MS (Batch 2023-24/ Previous) Supplementary Examination December 2026\", \"title\": \"Schedule for MD/MS (Batch 2023-24/ Previous) Supplementary Examination December 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-01T16:22:20+05:30"
   },
   "74bae62724": {
@@ -673,7 +673,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-01T16:22:15+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"74bae62724\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/MD-MS-Datesheet-2026.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Datesheet for MD/MS (Batch 2023-24/ Previous) Supplementary Examination December 2026\", \"title\": \"Datesheet for MD/MS (Batch 2023-24/ Previous) Supplementary Examination December 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-01T16:22:15+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"74bae62724\", \"points\": [], \"posted\": {\"app\": \"2026-12-01T16:22:20+05:30\"}, \"published_at\": \"2026-12-01T16:22:20+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/MD-MS-Datesheet-2026.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Datesheet for MD/MS (Batch 2023-24/ Previous) Supplementary Examination December 2026\", \"title\": \"Datesheet for MD/MS (Batch 2023-24/ Previous) Supplementary Examination December 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-01T16:22:20+05:30"
   }
  },
