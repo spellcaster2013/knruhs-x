@@ -1,5 +1,55 @@
 [
   {
+    "title": "Fee Notification & Time-Table Conduct of Supplementary Examinations for MBBS Phase II (CBME) During December-2026",
+    "summary": "Fee Notification & Time-Table Conduct of Supplementary Examinations for MBBS Phase II (CBME) During December-2026",
+    "points": [],
+    "stream": "mbbs",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "3e08f16f_1796018448571_894048467.pdf",
+    "pages": 4,
+    "meta": {
+      "source_url": "https://rguhs.ac.in/uploads/notifications/1796018448571-894048467.pdf",
+      "published": "2026-11-30T11:30:48+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-01T13:18:10+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/3e08f16f_1796018448571_894048467.pdf"
+    }
+  },
+  {
+    "title": "1796109848190 287513123",
+    "summary": "Hands-on experience in Full-Stack Web Development using .NET C#, ASP.NET Core MVC, React JS, and TypeScript. 2. Strong experience in MS SQL Server, including database design, stored procedures, query development, and performance optimization. 3.",
+    "points": [
+      "Digitally signed by ARJUN 5 ODEYAR Date: 26-11-2026 t@btrar"
+    ],
+    "stream": "mdms",
+    "type": "circular",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "2c71eab4_1796109848190_287513123.pdf",
+    "pages": 3,
+    "meta": {
+      "source_url": "https://rguhs.ac.in/uploads/notifications/1796109848190-287513123.pdf",
+      "published": "2026-12-01T12:54:08+05:30",
+      "confidence": 0.5,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-01T13:18:08+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/2c71eab4_1796109848190_287513123.pdf"
+    }
+  },
+  {
     "title": "Revised list of Examination Centres and Attached Colleges for Nursing Examinations of December 2026",
     "summary": "Revised List of Theory Examination Centre for Pharm.D, UG & PG Nursing after rectification of deficiency of Audio enabled cameras. Examination DEC/JAN - 2026-27 26-11-2026 CENTRE NAME & ADDRESSSl.",
     "points": [
