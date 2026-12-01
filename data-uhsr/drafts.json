@@ -1,5 +1,74 @@
 [
   {
+    "title": "List of provisionally eligible candidates after sucessfully verification of documents for admission to MD/MS/DNB/Diploma courses in Round-2 on 30.11.2",
+    "summary": "Medical College, Israna Panipat MD - General Medicine Mgmt - 7 PGM261259 2666116913 9 LATIKA VISHNOI PRADEEP VISHNOI 21791 469 World College of Med Sci.& Res, Jhajjar MD - Radio Diagnosis Mgmt - 8 PGM260172 2666114894 8 NITIN GOYAL SOHAN LAL 27370 454 N.C. Medical College, Israna Panipat MD -…",
+    "points": [],
+    "stream": "mdms",
+    "type": "counselling",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "af2e79d6_011226pdf011226.pdf",
+    "pages": 9,
+    "meta": {
+      "source_url": "https://uhsr.ac.in/sites/default/files/2026-12/011226pdf011226.pdf",
+      "published": "2026-12-01T09:13:30+05:30",
+      "confidence": 0.72,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-01T09:20:31+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/af2e79d6_011226pdf011226.pdf"
+    }
+  },
+  {
+    "title": "(revised) result gazette of B.SC. nursing vi semester (annual) EXAM. JAN.-2026",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "nursing",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "7addf2c0_011226bscnsg6sem.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://uhsr.ac.in/sites/default/files/2026-12/011226bscnsg6sem.pdf",
+      "published": "2026-12-01T09:14:27+05:30",
+      "confidence": 0.72,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-01T09:20:29+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/7addf2c0_011226bscnsg6sem.pdf"
+    }
+  },
+  {
+    "title": "Result gazette of B.SC. nursing viii semester (supplementary) EXAM. AUG.-2026",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "nursing",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "d396ab80_0112267sembscnsg.pdf",
+    "pages": 33,
+    "meta": {
+      "source_url": "https://uhsr.ac.in/sites/default/files/2026-12/0112267sembscnsg.pdf",
+      "published": "2026-12-01T09:15:16+05:30",
+      "confidence": 0.71,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-01T09:20:27+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/d396ab80_0112267sembscnsg.pdf"
+    }
+  },
+  {
     "title": "MPT - Round-3 Provisional Allotment of seats (after redressal of grievances) who have applied for admission to CET-2026 exam based Courses 2026-27",
     "summary": "List released. Open the PDF and search for your name or roll number.",
     "points": [],
