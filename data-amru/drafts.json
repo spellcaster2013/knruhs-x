@@ -1,5 +1,31 @@
 [
   {
+    "title": "Result Notification of M.Sc Final Year University Annual Examination Held in the month of September,2026 (Batch 2024) [Date of result -01-12-2026]",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "general",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "e1893de7_M.Sc_Final_Year_Annual_Examination_Result.pdf",
+    "pages": 4,
+    "meta": {
+      "source_url": "https://amruhp.ac.in/wp-content/uploads/2026/12/M.Sc-Final-Year-Annual-Examination-Result.pdf",
+      "published": "2026-12-01T15:39:19+05:30",
+      "confidence": 0.34,
+      "flags": [
+        "stream-unsure",
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-01T15:51:30+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/e1893de7_M.Sc_Final_Year_Annual_Examination_Result.pdf"
+    }
+  },
+  {
     "title": "Notice PM",
     "summary": "Nursing Counselling 2026 It is information to all concerned that the Stray Vacancy Round of Counselling in physical mode for admission to Post Basic B.Sc. Nursing(N) and M.Sc Nursing Prospectus-2026, are advised to participate in the counselling with all original documents.",
     "points": [
