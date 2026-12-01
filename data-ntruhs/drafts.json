@@ -1,5 +1,76 @@
 [
   {
+    "title": "BDS- MQ 2026-27 Annexure-I List of Eligible candidates for refund of Security Deposit",
+    "summary": "List released. Open the PDF and search for your name or roll number.",
+    "points": [],
+    "stream": "bds",
+    "type": "admission",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "ba81382c_060.pdf",
+    "pages": 8,
+    "meta": {
+      "source_url": "https://drntr.uhsap.in/index/notification/20261201121344060.pdf",
+      "published": "2026-12-01T12:13:44+05:30",
+      "confidence": 1.0,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-01T12:18:35+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/ba81382c_060.pdf"
+    }
+  },
+  {
+    "title": "BDS- MQ 2026-27 Annexure-II List of NOT Eligible candidates for refund of Security Deposit",
+    "summary": "BDS- MQ 2026-27 Annexure-II List of NOT Eligible candidates for refund of Security Deposit",
+    "points": [],
+    "stream": "bds",
+    "type": "admission",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "9020263c_077.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://drntr.uhsap.in/index/notification/20261201121344077.pdf",
+      "published": "2026-12-01T12:13:44+05:30",
+      "confidence": 1.0,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-01T12:18:31+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/9020263c_077.pdf"
+    }
+  },
+  {
+    "title": "BDS-MQ- Notice regarding Refund of Security Deposit 1 lakh",
+    "summary": "After completion of counselling for admission into BDS Course, 2026-27 for Management Quota seats, the status of eligible candidates towards refund of Security Amount of Rs. 1,00,000/- each and not eligible candidates are enclosed as Annexure-I & II for information. The refund process was…",
+    "points": [
+      "Candidates are advised to watch the Website for updates."
+    ],
+    "stream": "bds",
+    "type": "admission",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "1dcd8789_403.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://drntr.uhsap.in/index/notification/20261201121348403.pdf",
+      "published": "2026-12-01T12:13:48+05:30",
+      "confidence": 0.74,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-01T12:18:29+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/1dcd8789_403.pdf"
+    }
+  },
+  {
     "title": "MBBS-MQ- Notice regarding Refund of Security Deposit 3 lakhs",
     "summary": "After completion of counselling for admission into MBBS Course, 2026-27 for Management Quota seats, the status of eligible candidates towards refund of Security Amount of Rs. 3,00,000/- each and not eligible candidates are enclosed as Annexure-I & II for information. The refund process was…",
     "points": [
