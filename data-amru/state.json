@@ -675,6 +675,45 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-01T16:22:15+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"74bae62724\", \"points\": [], \"posted\": {\"app\": \"2026-12-01T16:22:20+05:30\"}, \"published_at\": \"2026-12-01T16:22:20+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/MD-MS-Datesheet-2026.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Datesheet for MD/MS (Batch 2023-24/ Previous) Supplementary Examination December 2026\", \"title\": \"Datesheet for MD/MS (Batch 2023-24/ Previous) Supplementary Examination December 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-01T16:22:20+05:30"
+  },
+  "7f887b7bdf": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-01T16:58:56+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"7f887b7bdf\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Provisional-Seat-Vacancy-for-Stray-Vacancy-Round-2026.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Kullu (H.P)- 175126 - Post Basic B.Sc Nursing 17 2 13 1 12 0 0 0 0 03 Awasthi Institute of Nursing, ward No. 9. Solan.174101 - Post Basic B.Sc Nursing 15 05 HIMCAPES College of Nursing, VPO.\", \"title\": \"Provisional Seat Vacancy for Stray Vacancy Round 2026\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-01T16:58:56+05:30"
+  },
+  "5fe49d6ded": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-01T16:58:56+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1797013740000, \"detected_at\": \"2026-12-01T16:58:54+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"5fe49d6ded\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Schedule-for-MD-MS-DNB-3rd-round-Counselling-2026.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"AMRU/(COE)-Admission- 129/2026-27(MD/MS/DNB) - 7753 Dated: 01.12.2026 Copy forwarded to the following for information: 1. The Director, Medical Education & Research, H.\", \"title\": \"Schedule for MD MS DNB 3rd round Counselling 2026\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-01T16:58:56+05:30"
+  },
+  "7e762e5e25": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-01T16:58:56+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-01T16:58:53+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"7e762e5e25\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Provisional-Seat-Vacancy-for-M.Sc-Nursing-Stray-Round-counselling-2026.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Nursing College, IGMC, Shimla, 171001 - M.Sc Medical Surgical Nursing 1 1 1 1 0 0 2 05 Shimla Nursing College, Shimla-171006 - M.Sc Medical Surgical Nursing 0 0 0 06 Guru Dronacharya College of Nursing, Yol Cantt, Tehsil Dharamshala Distt. Kangra (H.P) -176052 - M.Sc Medical Surgical Nursing 10\\u2026\", \"title\": \"Provisional Seat Vacancy for M.Sc Nursing Stray Round counselling 2026\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-01T16:58:56+05:30"
   }
  },
  "auto": {
@@ -687,11 +726,13 @@
    "app"
   ],
   "log": [
-   1796120490.052811,
    1796122340.2791626,
    1796122340.2818277,
    1796122340.284444,
-   1796122340.2870948
+   1796122340.2870948,
+   1796124536.665709,
+   1796124536.6677568,
+   1796124536.6698322
   ],
   "target_since": {
    "app": 1795589839.0614133
