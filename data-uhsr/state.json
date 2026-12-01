@@ -517,7 +517,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.72, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"670b514e30\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/011226pdf011226.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Medical College, Israna Panipat MD - General Medicine Mgmt - 7 PGM261259 2666116913 9 LATIKA VISHNOI PRADEEP VISHNOI 21791 469 World College of Med Sci.& Res, Jhajjar MD - Radio Diagnosis Mgmt - 8 PGM260172 2666114894 8 NITIN GOYAL SOHAN LAL 27370 454 N.C. Medical College, Israna Panipat MD -\\u2026\", \"title\": \"List of provisionally eligible candidates after sucessfully verification of documents for admission to MD/MS/DNB/Diploma courses in Round-2 on 30.11.2\", \"type\": \"counselling\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.72, \"deadline\": 0, \"detected_at\": \"2026-12-01T09:20:31+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"670b514e30\", \"points\": [], \"posted\": {\"app\": \"2026-12-01T09:20:31+05:30\"}, \"published_at\": \"2026-12-01T09:20:31+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/011226pdf011226.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Medical College, Israna Panipat MD - General Medicine Mgmt - 7 PGM261259 2666116913 9 LATIKA VISHNOI PRADEEP VISHNOI 21791 469 World College of Med Sci.& Res, Jhajjar MD - Radio Diagnosis Mgmt - 8 PGM260172 2666114894 8 NITIN GOYAL SOHAN LAL 27370 454 N.C. Medical College, Israna Panipat MD -\\u2026\", \"title\": \"List of provisionally eligible candidates after sucessfully verification of documents for admission to MD/MS/DNB/Diploma courses in Round-2 on 30.11.2\", \"type\": \"counselling\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-01T09:20:31+05:30"
   },
   "598880ee55": {
@@ -530,7 +530,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.72, \"deadline\": 0, \"detected_at\": \"2026-12-01T09:20:29+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"598880ee55\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/011226bscnsg6sem.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"(revised) result gazette of B.SC. nursing vi semester (annual) EXAM. JAN.-2026\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.72, \"deadline\": 0, \"detected_at\": \"2026-12-01T09:20:29+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"598880ee55\", \"points\": [], \"posted\": {\"app\": \"2026-12-01T09:20:31+05:30\"}, \"published_at\": \"2026-12-01T09:20:31+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/011226bscnsg6sem.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"(revised) result gazette of B.SC. nursing vi semester (annual) EXAM. JAN.-2026\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-01T09:20:31+05:30"
   },
   "cb33470c90": {
@@ -543,7 +543,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.71, \"deadline\": 0, \"detected_at\": \"2026-12-01T09:20:27+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"cb33470c90\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/0112267sembscnsg.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result gazette of B.SC. nursing viii semester (supplementary) EXAM. AUG.-2026\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.71, \"deadline\": 0, \"detected_at\": \"2026-12-01T09:20:27+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"cb33470c90\", \"points\": [], \"posted\": {\"app\": \"2026-12-01T09:20:31+05:30\"}, \"published_at\": \"2026-12-01T09:20:31+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/0112267sembscnsg.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result gazette of B.SC. nursing viii semester (supplementary) EXAM. AUG.-2026\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-01T09:20:31+05:30"
   }
  },
