@@ -181,6 +181,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.0, \"deadline\": 0, \"detected_at\": \"2026-11-30T14:19:05+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"link-only\"], \"id\": \"bdd8d2e3cb\", \"points\": [], \"posted\": {\"app\": \"2026-11-30T14:19:05+05:30\"}, \"published_at\": \"2026-11-30T14:19:05+05:30\", \"published_day\": \"1 Nov 2026\", \"slides\": [], \"source_url\": \"https://old.ruhsraj.org/cms/uploads/2026/11/Ordinance%2080%20Notification%202026_30.11.2026_with%20annexures%20sd.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Ordinance 80 Amendment Notification 1 of 2026 Dated 30.11.2026\", \"title\": \"Ordinance 80 Amendment Notification 1 of 2026 Dated 30.11.2026\", \"type\": \"circular\", \"university\": \"ruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-11-30T14:19:05+05:30"
+  },
+  "5ff1adfd29": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-02T15:35:06+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.34, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"5ff1adfd29\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://old.ruhsraj.org/cms/uploads/2026/12/Information_for_Enrolment_form_filling_Session_2026_27_for_B_Ph_M_pharma_B.Sc_nursing_BPT_and_Paramedical_24586_02_12_2026_0001_7002.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Information for Enrolment form filling Session 2026-27- for B-Ph M pharma B.Sc nursing BPT and Paramedical 24586 02-12-2026\", \"title\": \"Information for Enrolment form filling Session 2026-27- for B-Ph M pharma B.Sc nursing BPT and Paramedical 24586 02-12-2026\", \"type\": \"circular\", \"university\": \"ruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-02T15:35:06+05:30"
   }
  },
  "auto": {
@@ -192,7 +205,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796205906.9327872
+  ],
   "target_since": {
    "app": 1795585631.6630006
   },
