@@ -714,6 +714,32 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-01T16:58:53+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"7e762e5e25\", \"points\": [], \"posted\": {\"app\": \"2026-12-01T16:58:56+05:30\"}, \"published_at\": \"2026-12-01T16:58:56+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Provisional-Seat-Vacancy-for-M.Sc-Nursing-Stray-Round-counselling-2026.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Nursing College, IGMC, Shimla, 171001 - M.Sc Medical Surgical Nursing 1 1 1 1 0 0 2 05 Shimla Nursing College, Shimla-171006 - M.Sc Medical Surgical Nursing 0 0 0 06 Guru Dronacharya College of Nursing, Yol Cantt, Tehsil Dharamshala Distt. Kangra (H.P) -176052 - M.Sc Medical Surgical Nursing 10\\u2026\", \"title\": \"Provisional Seat Vacancy for M.Sc Nursing Stray Round counselling 2026\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-01T16:58:56+05:30"
+  },
+  "8c8fa1cd04": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-02T16:52:34+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"8c8fa1cd04\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Crrigendum-7th-semester_0001.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Corrigendum to the Result Notification No. AMRU/COE/Exam/B.Sc. Nursing/2021-(25)-5327 \\u2013 B.Sc. Nursing 7th Semester Supplementary Examination Held in J\", \"type\": \"result\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-02T16:52:34+05:30"
+  },
+  "034f850082": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-02T16:52:34+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-02T16:52:32+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"034f850082\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Xerox-Scan_02122026160808.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Postponement of B.Sc. Paramedical (MLT) Examination Form Submission and Examination Schedule 2026\", \"title\": \"Postponement of B.Sc. Paramedical (MLT) Examination Form Submission and Examination Schedule 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-02T16:52:34+05:30"
   }
  },
  "auto": {
@@ -725,7 +751,10 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796210554.572868,
+   1796210554.5757937
+  ],
   "target_since": {
    "app": 1795589839.0614133
   },
