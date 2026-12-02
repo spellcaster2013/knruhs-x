@@ -1,5 +1,105 @@
 [
   {
+    "title": "Post Basic Diploma in Oncology Nursing Final Exam result, ND-25 session",
+    "summary": "Post Basic Diploma in Oncology Nursing Final Exam result, ND-25 session",
+    "points": [],
+    "stream": "nursing",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5047",
+      "published": "2026-12-02T12:00:00+05:30",
+      "confidence": 0.75,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-02T16:26:14+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
+    "title": "DAOTT 1st Semester result, ND-25 session",
+    "summary": "DAOTT 1st Semester result, ND-25 session",
+    "points": [],
+    "stream": "allied",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5046",
+      "published": "2026-12-02T12:00:00+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-02T16:26:14+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
+    "title": "MBBS 1st Prof result, MJ-26 session (notification 2)",
+    "summary": "MBBS 1st Prof result, MJ-26 session (notification 2)",
+    "points": [],
+    "stream": "mbbs",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5044",
+      "published": "2026-12-02T12:00:00+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-02T16:26:14+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
+    "title": "Bachelor in Anaesthesia and Operation Theatre Technology 1st Semester result, ND-25 session (notification 2)",
+    "summary": "Bachelor in Anaesthesia and Operation Theatre Technology 1st Semester result, ND-25 session (notification 2)",
+    "points": [],
+    "stream": "allied",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5045",
+      "published": "2026-11-25T12:00:00+05:30",
+      "confidence": 0.75,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-02T16:26:14+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
     "title": "PG Medical Final Year result, ND-26 session (notification 2)",
     "summary": "PG Medical Final Year result, ND-26 session (notification 2)",
     "points": [],
