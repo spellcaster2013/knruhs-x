@@ -177,6 +177,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-01T13:18:08+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"62f203b717\", \"points\": [\"Digitally signed by ARJUN 5 ODEYAR Date: 26-11-2026 t@btrar\"], \"posted\": {\"app\": \"2026-12-01T13:18:10+05:30\"}, \"published_at\": \"2026-12-01T13:18:10+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://rguhs.ac.in/uploads/notifications/1796109848190-287513123.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Hands-on experience in Full-Stack Web Development using .NET C#, ASP.NET Core MVC, React JS, and TypeScript. 2. Strong experience in MS SQL Server, including database design, stored procedures, query development, and performance optimization. 3.\", \"title\": \"1796109848190 287513123\", \"type\": \"circular\", \"university\": \"rguhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-01T13:18:10+05:30"
+  },
+  "8da0b50cb2": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-02T15:49:18+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"8da0b50cb2\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://rguhs.ac.in/uploads/notifications/1796197965029-222655484.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Fee Notification & Time-Table Conduct of Basic B Sc Nursing 7th & 8th Semester (RS6 Scheme) Examinations During December-2026\", \"title\": \"Fee Notification & Time-Table Conduct of Basic B Sc Nursing 7th & 8th Semester (RS6 Scheme) Examinations During December-2026\", \"type\": \"exam\", \"university\": \"rguhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-02T15:49:18+05:30"
   }
  },
  "auto": {
@@ -188,7 +201,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796206758.264829
+  ],
   "target_since": {
    "app": 1795550743.5431905
   },
