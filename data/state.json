@@ -3201,6 +3201,63 @@
    "fs_sig": "{\"confidence\": 0.57, \"deadline\": 0, \"detected_at\": \"2026-12-02T11:18:20+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"2ff880297c\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-02T11:21:41+05:30\", \"instagram\": \"2026-12-02T11:22:32+05:30\", \"telegram\": \"2026-12-02T11:21:28+05:30\"}, \"published_at\": \"2026-12-02T11:21:28+05:30\", \"published_day\": \"2 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/2ff880297c/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/2ff880297c/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/2ff880297c/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/2ff880297c/slide-4.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PMT-MD-UNANI-2026-27-dec-1-1.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"MOALIJAT, ILMUL QABALAT-WA-AMRAZ-E-NISWAN, ILMUL ADVIA AND TAHAFFUZI-WA-SAMAJI TIB- 2 seats in each subject (8 seats) MD UNANI EWS QUOTA SEATS DISTRIBUTION 2026-27 Course Sanctioned EWS seats MOALIJAT 2 ILMUL QABALAT-WA-AMRAZ-E-NISWAN 2 ILMUL ADVIA 2 TAHAFFUZI-WA-SAMAJI TIB 2 Out of 9 seats\\u2026\", \"title\": \"MD unani course admissions under competent authority quota for the academic year 2026-27- seat matrix\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "admin_alerted": true,
    "pushed": "2026-12-02T11:22:33+05:30"
+  },
+  "c38ecf9f39": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      511,
+      512,
+      513,
+      514
+     ],
+     "at": "2026-12-02T13:07:28+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122110345659554374",
+     "at": "2026-12-02T13:07:39+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18350038594249251",
+     "at": "2026-12-02T13:08:24+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1796274000000, \"detected_at\": \"2026-12-02T13:03:28+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"c38ecf9f39\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-02T13:07:39+05:30\", \"instagram\": \"\", \"telegram\": \"2026-12-02T13:07:28+05:30\"}, \"published_at\": \"2026-12-02T13:07:28+05:30\", \"published_day\": \"2 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c38ecf9f39/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c38ecf9f39/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c38ecf9f39/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c38ecf9f39/slide-4.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/AHS-BPT-AND-MLT-PWD-NOTIFICATION-2026-27.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"List of PWD candidates is enclosed.\", \"title\": \"Admissions into BPT, BSC MLS and BSC AHS courses under competent authority quota for the academic year 2026-27 - pwd notification\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2026-12-02T13:08:24+05:30"
+  },
+  "c84f11523a": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      508,
+      509,
+      510
+     ],
+     "at": "2026-12-02T13:06:36+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122110344819554374",
+     "at": "2026-12-02T13:06:45+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18646877350019654",
+     "at": "2026-12-02T13:07:25+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-02T13:03:27+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"c84f11523a\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-02T13:06:45+05:30\", \"instagram\": \"2026-12-02T13:07:25+05:30\", \"telegram\": \"2026-12-02T13:06:36+05:30\"}, \"published_at\": \"2026-12-02T13:06:36+05:30\", \"published_day\": \"2 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c84f11523a/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c84f11523a/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c84f11523a/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/AHS-BPT-AND-MLT-PWD-CANDIDATES-LIST-2026-27.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"Admissions into BPT, BSC MLS and BSC AHS courses under competent authority quota for the academic year 2026-27 - list of candidates applied under pwd\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-02T13:08:24+05:30"
   }
  },
  "auto": {
@@ -3214,7 +3271,10 @@
    "facebook",
    "instagram"
   ],
-  "log": [],
+  "log": [
+   1796196993.028305,
+   1796197045.424513
+  ],
   "all": true,
   "target_since": {
    "telegram": 0,

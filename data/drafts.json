@@ -1,5 +1,51 @@
 [
   {
+    "title": "Admissions into BPT, BSC MLS and BSC AHS courses under competent authority quota for the academic year 2026-27 - pwd notification",
+    "summary": "List of PWD candidates is enclosed.",
+    "points": [],
+    "stream": "allied",
+    "type": "admission",
+    "urgent": true,
+    "early": 0,
+    "deadline": 1796274000000,
+    "ref": "",
+    "pdf": "aa25c4b4_AHS_BPT_and_MLT_pwd_notification_2026_27.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/AHS-BPT-AND-MLT-PWD-NOTIFICATION-2026-27.pdf",
+      "published": "2026-12-02T12:57:30+05:30",
+      "confidence": 1.0,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-02T13:03:28+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/aa25c4b4_AHS_BPT_and_MLT_pwd_notification_2026_27.pdf"
+    }
+  },
+  {
+    "title": "Admissions into BPT, BSC MLS and BSC AHS courses under competent authority quota for the academic year 2026-27 - list of candidates applied under pwd ",
+    "summary": "List released. Open the PDF and search for your name or roll number.",
+    "points": [],
+    "stream": "allied",
+    "type": "admission",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "7c814b40_AHS_BPT_and_MLT_pwd_candidates_list_2026_27.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/AHS-BPT-AND-MLT-PWD-CANDIDATES-LIST-2026-27.pdf",
+      "published": "2026-12-02T12:59:08+05:30",
+      "confidence": 1.0,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-02T13:03:27+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/7c814b40_AHS_BPT_and_MLT_pwd_candidates_list_2026_27.pdf"
+    }
+  },
+  {
     "title": "MD unani course admissions under competent authority quota for the academic year 2026-27- seat matrix",
     "summary": "MOALIJAT, ILMUL QABALAT-WA-AMRAZ-E-NISWAN, ILMUL ADVIA AND TAHAFFUZI-WA-SAMAJI TIB- 2 seats in each subject (8 seats) MD UNANI EWS QUOTA SEATS DISTRIBUTION 2026-27 Course Sanctioned EWS seats MOALIJAT 2 ILMUL QABALAT-WA-AMRAZ-E-NISWAN 2 ILMUL ADVIA 2 TAHAFFUZI-WA-SAMAJI TIB 2 Out of 9 seats…",
     "points": [],
