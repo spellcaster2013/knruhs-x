@@ -415,6 +415,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-01T16:35:40+05:30\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"e35ffd2797\", \"points\": [], \"posted\": {\"app\": \"2026-12-01T16:35:40+05:30\"}, \"published_at\": \"2026-12-01T16:35:40+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5042\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"PG Medical Final Year result, ND-26 session\", \"title\": \"PG Medical Final Year result, ND-26 session\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-01T16:35:40+05:30"
+  },
+  "12ace91281": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-02T16:05:46+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"12ace91281\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5043\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"PG Medical Final Year result, ND-26 session (notification 2)\", \"title\": \"PG Medical Final Year result, ND-26 session (notification 2)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-02T16:05:46+05:30"
   }
  },
  "auto": {
@@ -426,7 +439,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796207746.9764209
+  ],
   "target_since": {
    "app": 1795588135.1644757
   },

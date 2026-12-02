@@ -188,7 +188,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"8da0b50cb2\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://rguhs.ac.in/uploads/notifications/1796197965029-222655484.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Fee Notification & Time-Table Conduct of Basic B Sc Nursing 7th & 8th Semester (RS6 Scheme) Examinations During December-2026\", \"title\": \"Fee Notification & Time-Table Conduct of Basic B Sc Nursing 7th & 8th Semester (RS6 Scheme) Examinations During December-2026\", \"type\": \"exam\", \"university\": \"rguhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-02T15:49:18+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"8da0b50cb2\", \"points\": [], \"posted\": {\"app\": \"2026-12-02T15:49:18+05:30\"}, \"published_at\": \"2026-12-02T15:49:18+05:30\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://rguhs.ac.in/uploads/notifications/1796197965029-222655484.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Fee Notification & Time-Table Conduct of Basic B Sc Nursing 7th & 8th Semester (RS6 Scheme) Examinations During December-2026\", \"title\": \"Fee Notification & Time-Table Conduct of Basic B Sc Nursing 7th & 8th Semester (RS6 Scheme) Examinations During December-2026\", \"type\": \"exam\", \"university\": \"rguhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-02T15:49:18+05:30"
   }
  },
