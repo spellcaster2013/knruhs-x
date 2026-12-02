@@ -725,7 +725,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"8c8fa1cd04\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Crrigendum-7th-semester_0001.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Corrigendum to the Result Notification No. AMRU/COE/Exam/B.Sc. Nursing/2021-(25)-5327 \\u2013 B.Sc. Nursing 7th Semester Supplementary Examination Held in J\", \"type\": \"result\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-02T16:52:34+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"8c8fa1cd04\", \"points\": [], \"posted\": {\"app\": \"2026-12-02T16:52:34+05:30\"}, \"published_at\": \"2026-12-02T16:52:34+05:30\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Crrigendum-7th-semester_0001.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Corrigendum to the Result Notification No. AMRU/COE/Exam/B.Sc. Nursing/2021-(25)-5327 \\u2013 B.Sc. Nursing 7th Semester Supplementary Examination Held in J\", \"type\": \"result\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-02T16:52:34+05:30"
   },
   "034f850082": {
@@ -738,8 +738,21 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-02T16:52:32+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"034f850082\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Xerox-Scan_02122026160808.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Postponement of B.Sc. Paramedical (MLT) Examination Form Submission and Examination Schedule 2026\", \"title\": \"Postponement of B.Sc. Paramedical (MLT) Examination Form Submission and Examination Schedule 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-02T16:52:32+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"034f850082\", \"points\": [], \"posted\": {\"app\": \"2026-12-02T16:52:34+05:30\"}, \"published_at\": \"2026-12-02T16:52:34+05:30\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Xerox-Scan_02122026160808.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Postponement of B.Sc. Paramedical (MLT) Examination Form Submission and Examination Schedule 2026\", \"title\": \"Postponement of B.Sc. Paramedical (MLT) Examination Form Submission and Examination Schedule 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-02T16:52:34+05:30"
+  },
+  "923d5dd325": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-02T17:07:24+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.73, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"923d5dd325\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/BDS-1st-year-Result-02-12-2026.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result Notification of BDS 1st Year University Annual & Supplementary Examination held in the Month of August, 2026 [Date of Result: 02-12-2026]\", \"type\": \"result\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-02T17:07:24+05:30"
   }
  },
  "auto": {
@@ -753,7 +766,8 @@
   ],
   "log": [
    1796210554.572868,
-   1796210554.5757937
+   1796210554.5757937,
+   1796211444.5975103
   ],
   "target_since": {
    "app": 1795589839.0614133
