@@ -1,5 +1,55 @@
 [
   {
+    "title": "MBBS 2 Year Supplementary Exam December 2026 Time Table",
+    "summary": "MBBS 2 Year Supplementary Exam December 2026 Time Table",
+    "points": [],
+    "stream": "mbbs",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "915757d3_1796216995_oG4CrLKv.pdf",
+    "pages": 2,
+    "meta": {
+      "source_url": "https://results.ddumhsaucg.ac.in/storage/files/timetable/1796216995_oG4CrLKv.pdf",
+      "published": "2026-12-02T18:39:55+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-02T18:50:59+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/915757d3_1796216995_oG4CrLKv.pdf"
+    }
+  },
+  {
+    "title": "BSc. Nursing 1st & 2nd Semester Exam December 2026 Time Table",
+    "summary": "BSc. Nursing 1st & 2nd Semester Exam December 2026 Time Table",
+    "points": [],
+    "stream": "nursing",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "f49db7bd_1796217091_AYsAlVxF.pdf",
+    "pages": 2,
+    "meta": {
+      "source_url": "https://results.ddumhsaucg.ac.in/storage/files/timetable/1796217091_AYsAlVxF.pdf",
+      "published": "2026-12-02T18:41:31+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-02T18:50:57+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/f49db7bd_1796217091_AYsAlVxF.pdf"
+    }
+  },
+  {
     "title": "List of Students Not Eligible for Revaluation M.B.B.S. 1st Year Exam. Aug-2026",
     "summary": "M.B.B.S. - 1st Year EXAM August -2O2 (REVALUATION) S.NO ROLL NO REMARK 1 26011253 NOT ELIGIBLE 2 26012010 NOT ELIGIBLE 3 26010929 NOT ELIGIBLE 4 26011973 NOT ELIGIBLE 5 26012008 NOT ELIGIBLE",
     "points": [],
