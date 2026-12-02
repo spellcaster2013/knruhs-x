@@ -335,7 +335,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"01724bb059\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1796211642_E2REWUic.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"M.B.B.S. - 1st Year EXAM August -2O2 (REVALUATION) S.NO ROLL NO REMARK 1 26011253 NOT ELIGIBLE 2 26012010 NOT ELIGIBLE 3 26010929 NOT ELIGIBLE 4 26011973 NOT ELIGIBLE 5 26012008 NOT ELIGIBLE\", \"title\": \"List of Students Not Eligible for Revaluation M.B.B.S. 1st Year Exam. Aug-2026\", \"type\": \"exam\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-02T17:20:52+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"01724bb059\", \"points\": [], \"posted\": {\"app\": \"2026-12-02T17:20:52+05:30\"}, \"published_at\": \"2026-12-02T17:20:52+05:30\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1796211642_E2REWUic.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"M.B.B.S. - 1st Year EXAM August -2O2 (REVALUATION) S.NO ROLL NO REMARK 1 26011253 NOT ELIGIBLE 2 26012010 NOT ELIGIBLE 3 26010929 NOT ELIGIBLE 4 26011973 NOT ELIGIBLE 5 26012008 NOT ELIGIBLE\", \"title\": \"List of Students Not Eligible for Revaluation M.B.B.S. 1st Year Exam. Aug-2026\", \"type\": \"exam\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-02T17:20:52+05:30"
   }
  },
