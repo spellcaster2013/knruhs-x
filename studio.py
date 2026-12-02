@@ -928,6 +928,8 @@ def captions(p, cfg):
     if by:
         tg.append("🔔 Alerts" + by)
     tg.append(f"<i>{esc(c['disclaimer'])}</i>")
+    if c["th"].get("brand_tag"):
+        tg.append(c["th"]["brand_tag"])
     telegram = _join(tg)
     if len(telegram) > 1000:  # photo captions are limited to 1024 chars; the full text goes as a separate message
         telegram_caption = "\n".join(telegram.split("\n")[:2])
@@ -959,7 +961,7 @@ def build_pack(draft, cfg, out_root, force=False):
         "published_day": fmt_day(datetime.fromisoformat(m["published"])) if m.get("published") else "",
     }
     uni = (cfg.get("university") or "knruhs").lower()
-    sig = hashlib.sha1(json.dumps(["v6", p, cfg.get("brand_name"), cfg.get("handle"), cfg.get("brand_tagline"), uni, bool(cfg.get("notis"))],
+    sig = hashlib.sha1(json.dumps(["v7", p, cfg.get("brand_name"), cfg.get("handle"), cfg.get("brand_tagline"), uni, bool(cfg.get("notis"))],
                                   sort_keys=True, default=str).encode()).hexdigest()[:12]
     if cfg.get("no_slides"):  # a university that only goes to the app: no pictures, no captions, nothing to render
         return dict(p, sig=sig, slides=[], captions={}, flags=m.get("flags", []), confidence=m.get("confidence"))

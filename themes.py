@@ -22,7 +22,7 @@ def hx(s):
 # brand     : default page name; handle "" = no handle / Telegram line anywhere
 # light     : light background (dark text)
 THEMES = {
-    "knruhs": dict(short="KNRUHS", tags=["#KNRUHS", "#Telangana"], brand="KNRUHS Updates", handle="t.me/knruhsx",
+    "knruhs": dict(short="KNRUHS", brand_tag="#knruhsupdates", tags=["#KNRUHS", "#Telangana"], brand="KNRUHS Updates", handle="t.me/knruhsx",
                    bg="#0B3C5D", accent="#E9B44C", text="#FFFFFF", motif="thoranam", motif_alpha=45),  # deep navy (was teal #0E4F5C: read faded)
     "ntruhs": dict(short="Dr. NTR UHS", tags=["#NTRUHS", "#AndhraPradesh"], brand="NTRUHS Updates",
                    bg="#8F3518", accent="#F3DDB3", text="#FFFFFF", motif="stupa", motif_alpha=50),
@@ -82,6 +82,8 @@ def theme(uni):
     uni = (uni or "knruhs").lower()
     raw = dict(THEMES.get(uni) or dict(THEMES["knruhs"], short=uni.upper(), tags=["#" + uni.upper()], brand=uni.upper() + " Updates", handle=""))
     t = dict(raw, id=uni)
+    if t.get("brand_tag"):  # the page's own hashtag goes on every post description, first
+        t["tags"] = [t["brand_tag"]] + [x for x in t["tags"] if x.lower() != t["brand_tag"].lower()]
     t.setdefault("light", False)
     t.setdefault("handle", "")
     t.setdefault("disc_from", t["short"])
