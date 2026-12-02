@@ -751,8 +751,21 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.73, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"923d5dd325\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/BDS-1st-year-Result-02-12-2026.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result Notification of BDS 1st Year University Annual & Supplementary Examination held in the Month of August, 2026 [Date of Result: 02-12-2026]\", \"type\": \"result\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.73, \"deadline\": 0, \"detected_at\": \"2026-12-02T17:07:24+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"923d5dd325\", \"points\": [], \"posted\": {\"app\": \"2026-12-02T17:07:24+05:30\"}, \"published_at\": \"2026-12-02T17:07:24+05:30\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/BDS-1st-year-Result-02-12-2026.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result Notification of BDS 1st Year University Annual & Supplementary Examination held in the Month of August, 2026 [Date of Result: 02-12-2026]\", \"type\": \"result\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-02T17:07:24+05:30"
+  },
+  "d59905a135": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-02T17:22:10+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.97, \"deadline\": 1796495340000, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"d59905a135\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Schedule-for-MD-MS-Ayu.-2ND-round-Counselling-2026.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"AMRU/(COE)-Admission-135/2026-27(MS/MS Ayu) -7754 Dated: 01.12.2026 Copy forwarded to the following for information: 1. The Director, Medical Education & Research, H.\", \"title\": \"Schedule for MD MS Ayu. 2ND round Counselling 2026\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-02T17:22:10+05:30"
   }
  },
  "auto": {
@@ -767,7 +780,8 @@
   "log": [
    1796210554.572868,
    1796210554.5757937,
-   1796211444.5975103
+   1796211444.5975103,
+   1796212330.1862779
   ],
   "target_since": {
    "app": 1795589839.0614133
