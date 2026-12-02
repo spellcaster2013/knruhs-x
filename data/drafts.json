@@ -1,5 +1,55 @@
 [
   {
+    "title": "Notification for B.Sc. nursing (new regulations) first semester supplementary examinations - january 2027",
+    "summary": "Notification for B.Sc. nursing (new regulations) first semester supplementary examinations - january 2027",
+    "points": [],
+    "stream": "nursing",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "4f160c60_Examinations_notification_for_B.Sc._nursing_new_regulations_first_semester_supplementary_e.pdf",
+    "pages": 3,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-NOTIFICATION-FOR-B.Sc_.-NURSING-NEW-REGULATIONS-FIRST-SEMESTER-SUPPLEMENTARY-EXAMINATIONS-JANUARY-2027.pdf",
+      "published": "2026-12-02T16:03:17+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-02T16:18:29+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/4f160c60_Examinations_notification_for_B.Sc._nursing_new_regulations_first_semester_supplementary_e.pdf"
+    }
+  },
+  {
+    "title": "Notification for B.Sc. nursing (new regulations) second semester regular examinations - january 2027",
+    "summary": "Notification for B.Sc. nursing (new regulations) second semester regular examinations - january 2027",
+    "points": [],
+    "stream": "nursing",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "8763890d_Examinations_notification_for_B.Sc._nursing_new_regulations_second_semester_regular_examin.pdf",
+    "pages": 3,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-NOTIFICATION-FOR-B.Sc_.-NURSING-NEW-REGULATIONS-SECOND-SEMESTER-REGULAR-EXAMINATIONS-JANUARY-2027.pdf",
+      "published": "2026-12-02T16:03:28+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-02T16:18:27+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/8763890d_Examinations_notification_for_B.Sc._nursing_new_regulations_second_semester_regular_examin.pdf"
+    }
+  },
+  {
     "title": "Admissions into BPT, BSC MLS and BSC AHS courses under competent authority quota for the academic year 2026-27 - pwd notification",
     "summary": "List of PWD candidates is enclosed.",
     "points": [],
