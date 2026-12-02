@@ -246,6 +246,162 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-02T17:19:12+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"d8020fce02\", \"points\": [], \"posted\": {\"app\": \"2026-12-02T17:19:12+05:30\"}, \"published_at\": \"2026-12-02T17:19:12+05:30\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/21199_02122026114524.PDF\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Scrutiny Fee Notice Regarding MBBS First Prof. Supplementary Exam Batch 2025, 2024, 2023 & Batch 2022\", \"title\": \"Scrutiny Fee Notice Regarding MBBS First Prof. Supplementary Exam Batch 2025, 2024, 2023 & Batch 2022\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-02T17:19:12+05:30"
+  },
+  "f89d0b231c": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-02T18:34:55+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"f89d0b231c\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/21211.pdf\", \"status\": \"published\", \"stream\": \"mds\", \"summary\": \"Fee Notice Regarding MDS 1st Prof. Supplementary Exam Batch 2025-26\", \"title\": \"Fee Notice Regarding MDS 1st Prof. Supplementary Exam Batch 2025-26\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-02T18:34:55+05:30"
+  },
+  "af1112beaf": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-02T18:34:55+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"af1112beaf\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/21212.pdf\", \"status\": \"published\", \"stream\": \"mds\", \"summary\": \"Fee Notice Regarding MDS 1st Prof. Main Ex-Exam Batch 2025-26\", \"title\": \"Fee Notice Regarding MDS 1st Prof. Main Ex-Exam Batch 2025-26\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-02T18:34:55+05:30"
+  },
+  "25490fb59e": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-02T18:34:55+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-02T18:34:54+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"25490fb59e\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/21208.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Fee Notice Regarding BDS 4th Prof. Main Ex- Exam Batch 2021-22\", \"title\": \"Fee Notice Regarding BDS 4th Prof. Main Ex- Exam Batch 2021-22\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-02T18:34:55+05:30"
+  },
+  "6bb8b7ba01": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-02T18:34:55+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-02T18:34:54+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"6bb8b7ba01\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/21209.pdf\", \"status\": \"published\", \"stream\": \"mds\", \"summary\": \"Fee Notice Regarding MDS Final Prof. Part 2 (3rd Prof.) Various Courses Supplementary Exam Batch 2023-24\", \"title\": \"Fee Notice Regarding MDS Final Prof. Part 2 (3rd Prof.) Various Courses Supplementary Exam Batch 2023-24\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-02T18:34:55+05:30"
+  },
+  "21bd3e9de1": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-02T18:34:55+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-02T18:34:54+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"21bd3e9de1\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/21210.pdf\", \"status\": \"published\", \"stream\": \"mds\", \"summary\": \"Fee Notice Regarding MDS Final Prof. Part 2 (3rd Prof.) Various Courses Main Ex-Exam Batch 2023-24\", \"title\": \"Fee Notice Regarding MDS Final Prof. Part 2 (3rd Prof.) Various Courses Main Ex-Exam Batch 2023-24\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-02T18:34:55+05:30"
+  },
+  "0903ea37ed": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-02T18:34:55+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-02T18:34:53+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"0903ea37ed\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/21206.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Fee Notice Regarding BDS 3rd Year Main Ex- Exam Batch 2023-24 & Batch 2022-23\", \"title\": \"Fee Notice Regarding BDS 3rd Year Main Ex- Exam Batch 2023-24 & Batch 2022-23\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-02T18:34:55+05:30"
+  },
+  "c3b3a09823": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-02T18:34:55+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-02T18:34:53+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"c3b3a09823\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/21205.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Fee Notice Regarding BDS 3rd Year Supplementary Exam Batch 2023-24 & Batch 2022-23\", \"title\": \"Fee Notice Regarding BDS 3rd Year Supplementary Exam Batch 2023-24 & Batch 2022-23\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-02T18:34:55+05:30"
+  },
+  "b62bdafbe7": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-02T18:34:55+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-02T18:34:53+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"b62bdafbe7\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/21207.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Fee Notice Regarding BDS 4th Prof. Regular Exam Batch 2022-23\", \"title\": \"Fee Notice Regarding BDS 4th Prof. Regular Exam Batch 2022-23\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-02T18:34:55+05:30"
+  },
+  "e4c8196b1f": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-02T18:34:55+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-02T18:34:52+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"e4c8196b1f\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/21200.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Fee Notice Regarding BDS 1st Prof. Supplementary Exam Batch 2025-26 & Batch 2024-25\", \"title\": \"Fee Notice Regarding BDS 1st Prof. Supplementary Exam Batch 2025-26 & Batch 2024-25\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-02T18:34:55+05:30"
+  },
+  "71e70317af": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-02T18:34:55+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-02T18:34:52+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"71e70317af\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/21204.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Fee Notice Regarding BDS 2nd Prof. Main Ex- Exam Batch 2024-25 & Batch 2023-24\", \"title\": \"Fee Notice Regarding BDS 2nd Prof. Main Ex- Exam Batch 2024-25 & Batch 2023-24\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-02T18:34:55+05:30"
+  },
+  "d921164b23": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-02T18:34:55+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-02T18:34:52+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"d921164b23\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/21203.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Fee Notice Regarding BDS 2nd Prof. Supplementary Exam Batch 2024-25 & Batch 2023-24\", \"title\": \"Fee Notice Regarding BDS 2nd Prof. Supplementary Exam Batch 2024-25 & Batch 2023-24\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-02T18:34:55+05:30"
+  },
+  "c124238058": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-02T18:34:55+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-02T18:34:51+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"c124238058\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/21202.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Fee Notice Regarding BDS 1st Prof. Main Ex- Exam Batch 2025-26 & Batch 2024-25\", \"title\": \"Fee Notice Regarding BDS 1st Prof. Main Ex- Exam Batch 2025-26 & Batch 2024-25\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-02T18:34:55+05:30"
   }
  },
  "auto": {
@@ -257,7 +413,20 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796216695.5459476,
+   1796216695.5482678,
+   1796216695.5497892,
+   1796216695.5512946,
+   1796216695.554647,
+   1796216695.5561364,
+   1796216695.557666,
+   1796216695.559288,
+   1796216695.560835,
+   1796216695.562356,
+   1796216695.563901,
+   1796216695.5654666
+  ],
   "target_since": {
    "app": 1795585000.6786623
   },
