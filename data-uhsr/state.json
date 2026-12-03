@@ -558,6 +558,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.72, \"deadline\": 0, \"detected_at\": \"2026-12-01T20:20:55+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"8fdf6d3f7d\", \"points\": [], \"posted\": {\"app\": \"2026-12-01T20:20:55+05:30\"}, \"published_at\": \"2026-12-01T20:20:55+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/011226mptresult.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result gazette of master of physiotherapy (orthopedics) second year (supplementary) EXAM. FEB.-2026 and result gazette of master of physiotherapy (car\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-01T20:20:55+05:30"
+  },
+  "2d22e09f19": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-03T16:12:08+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.71, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"2d22e09f19\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"3 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/031226bpharma8sem.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"(RLA) result gazette of b. pharmacy viii semester EXAM. NOV.-2025 and (RLA) result gazette of b. pharmacy viii semester EXAM. JUL.-2026\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-03T16:12:08+05:30"
   }
  },
  "auto": {
@@ -569,7 +582,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796294528.2347836
+  ],
   "target_since": {
    "app": 1795588683.4377007
   },
