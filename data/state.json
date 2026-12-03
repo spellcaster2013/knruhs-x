@@ -3320,6 +3320,62 @@
    "admin_alerted": true,
    "pushed": "2026-12-02T16:23:55+05:30",
    "alerted": true
+  },
+  "ab722bb6c8": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      529,
+      530,
+      531
+     ],
+     "at": "2026-12-03T13:52:16+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122110880559554374",
+     "at": "2026-12-03T13:52:26+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18404071768206463",
+     "at": "2026-12-03T13:53:04+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.78, \"deadline\": 1796293800000, \"detected_at\": \"2026-12-03T13:48:22+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"ab722bb6c8\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-03T13:52:26+05:30\", \"instagram\": \"2026-12-03T13:53:04+05:30\", \"telegram\": \"2026-12-03T13:52:16+05:30\"}, \"published_at\": \"2026-12-03T13:52:16+05:30\", \"published_day\": \"3 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ab722bb6c8/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ab722bb6c8/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ab722bb6c8/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AYUSH-CQ-Extension-NOTIFICATION-2026-27.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"PG ayush courses admissions under competent authority quota for the academic year 2026-27-notification for exercising web options extension of time fo\", \"title\": \"PG ayush courses admissions under competent authority quota for the academic year 2026-27-notification for exercising web options extension of time fo\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2026-12-03T13:53:06+05:30"
+  },
+  "0f4febe29c": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      526,
+      527,
+      528
+     ],
+     "at": "2026-12-03T13:51:29+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122110879773554374",
+     "at": "2026-12-03T13:51:39+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18044947442847216",
+     "at": "2026-12-03T13:52:14+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.53, \"deadline\": 0, \"detected_at\": \"2026-12-03T13:48:21+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"0f4febe29c\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-03T13:51:39+05:30\", \"instagram\": \"2026-12-03T13:52:14+05:30\", \"telegram\": \"2026-12-03T13:51:29+05:30\"}, \"published_at\": \"2026-12-03T13:51:29+05:30\", \"published_day\": \"3 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0f4febe29c/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0f4febe29c/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0f4febe29c/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-AYURVEDA-CORRIGENDUM-TO-FINAL-MERIT-LIST-PMT.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"MD ayurveda course admissions under competent authority quota for the academic year 2026-27- corrigendum to the final merit list\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-03T13:53:06+05:30"
   }
  },
  "auto": {
@@ -3333,7 +3389,10 @@
    "facebook",
    "instagram"
   ],
-  "log": [],
+  "log": [
+   1796286087.0286539,
+   1796286134.3272595
+  ],
   "all": true,
   "target_since": {
    "telegram": 0,
