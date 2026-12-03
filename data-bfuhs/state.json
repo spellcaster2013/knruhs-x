@@ -480,6 +480,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-02T16:26:14+05:30\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"0fb4e8a15a\", \"points\": [], \"posted\": {\"app\": \"2026-12-02T16:26:14+05:30\"}, \"published_at\": \"2026-12-02T16:26:14+05:30\", \"published_day\": \"25 Nov 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5045\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Bachelor in Anaesthesia and Operation Theatre Technology 1st Semester result, ND-25 session (notification 2)\", \"title\": \"Bachelor in Anaesthesia and Operation Theatre Technology 1st Semester result, ND-25 session (notification 2)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-02T16:26:14+05:30"
+  },
+  "45c6a469bd": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-03T16:55:59+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"45c6a469bd\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"3 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5049\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"PG Medical Final Year result, ND-26 session (notification 3)\", \"title\": \"PG Medical Final Year result, ND-26 session (notification 3)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-03T16:55:59+05:30"
   }
  },
  "auto": {
@@ -491,7 +504,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796297159.9317
+  ],
   "target_since": {
    "app": 1795588135.1644757
   },
