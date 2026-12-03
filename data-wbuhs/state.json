@@ -452,7 +452,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.23, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\"], \"id\": \"afa41eb09b\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"3 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/ReviewResultList-2.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Review/Scruitny Result of Final BOT August \\u2013 September, 2026 Examination\", \"type\": \"result\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "fs_sig": "{\"confidence\": 0.23, \"deadline\": 0, \"detected_at\": \"2026-12-03T17:50:23+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\"], \"id\": \"afa41eb09b\", \"points\": [], \"posted\": {\"app\": \"2026-12-03T17:50:23+05:30\"}, \"published_at\": \"2026-12-03T17:50:23+05:30\", \"published_day\": \"3 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/ReviewResultList-2.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Review/Scruitny Result of Final BOT August \\u2013 September, 2026 Examination\", \"type\": \"result\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-03T17:50:23+05:30"
   },
   "48ceb00f47": {
@@ -465,7 +465,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.22, \"deadline\": 0, \"detected_at\": \"2026-12-03T17:50:22+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\"], \"id\": \"48ceb00f47\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"3 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/ReviewResultList-1.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Review/Scrutiny Result of Bachelor in Hospital Administration 5th Semester April, 2026 Examination\", \"type\": \"result\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "fs_sig": "{\"confidence\": 0.22, \"deadline\": 0, \"detected_at\": \"2026-12-03T17:50:22+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\"], \"id\": \"48ceb00f47\", \"points\": [], \"posted\": {\"app\": \"2026-12-03T17:50:23+05:30\"}, \"published_at\": \"2026-12-03T17:50:23+05:30\", \"published_day\": \"3 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/ReviewResultList-1.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Review/Scrutiny Result of Bachelor in Hospital Administration 5th Semester April, 2026 Examination\", \"type\": \"result\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-03T17:50:23+05:30"
   }
  },
@@ -479,8 +479,6 @@
    "app"
   ],
   "log": [
-   1796297122.7209857,
-   1796297122.722274,
    1796299546.065753,
    1796299546.0676033,
    1796300423.8251126,
