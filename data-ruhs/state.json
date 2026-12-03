@@ -207,6 +207,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-03T12:34:37+05:30\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"a5ba89608d\", \"points\": [], \"posted\": {\"app\": \"2026-12-03T12:34:37+05:30\"}, \"published_at\": \"2026-12-03T12:34:37+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://old.ruhsraj.org/cms/uploads/2026/12/RUHS%20OUTSIDE.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Internship Application for Final-Year BDS Students from Other Colleges at RUHS College of Dental Sciences\", \"title\": \"Internship Application for Final-Year BDS Students from Other Colleges at RUHS College of Dental Sciences\", \"type\": \"circular\", \"university\": \"ruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-03T12:34:37+05:30"
+  },
+  "d50e76b986": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-03T16:20:58+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"link-only\"], \"id\": \"d50e76b986\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://old.ruhsraj.org/cms/uploads/2026/12/Information_for_Enrolment_form_filling_Session_2025_26_for_Post_Basic_Diploma_new_courses_25018_date_03_12_2026_0001_9852.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Information for Enrolment form filling Session 2025-26- for Post Basic Diploma new courses 25018 Dated 03-12-2026\", \"title\": \"Information for Enrolment form filling Session 2025-26- for Post Basic Diploma new courses 25018 Dated 03-12-2026\", \"type\": \"circular\", \"university\": \"ruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-03T16:20:58+05:30"
   }
  },
  "auto": {
@@ -218,7 +231,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796295058.6722364
+  ],
   "target_since": {
    "app": 1795585631.6630006
   },
