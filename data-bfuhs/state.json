@@ -493,6 +493,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-03T16:55:59+05:30\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"45c6a469bd\", \"points\": [], \"posted\": {\"app\": \"2026-12-03T16:55:59+05:30\"}, \"published_at\": \"2026-12-03T16:55:59+05:30\", \"published_day\": \"3 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5049\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"PG Medical Final Year result, ND-26 session (notification 3)\", \"title\": \"PG Medical Final Year result, ND-26 session (notification 3)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-03T16:55:59+05:30"
+  },
+  "71e37148d8": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-03T17:36:24+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"71e37148d8\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"3 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5048\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"BSc Nursing (Post Basic) 1st Year result, ND-25 session\", \"title\": \"BSc Nursing (Post Basic) 1st Year result, ND-25 session\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-03T17:36:24+05:30"
   }
  },
  "auto": {
@@ -505,7 +518,8 @@
    "app"
   ],
   "log": [
-   1796297159.9317
+   1796297159.9317,
+   1796299584.9418097
   ],
   "target_since": {
    "app": 1795588135.1644757

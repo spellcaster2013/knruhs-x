@@ -1,5 +1,51 @@
 [
   {
+    "title": "Review/Scrutiny Result of 1st BHMS June-July, 2026 Examination",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "ayush",
+    "type": "result",
+    "urgent": true,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "e8769c09_ReviewResultList.pdf",
+    "pages": 26,
+    "meta": {
+      "source_url": "https://wbuhs.ac.in/wp-content/uploads/2026/12/ReviewResultList.pdf",
+      "published": "2026-12-03T17:29:40+05:30",
+      "confidence": 0.69,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-03T17:35:46+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/e8769c09_ReviewResultList.pdf"
+    }
+  },
+  {
+    "title": "Review/Scrutiny Result of 4th BHMS July, 2026 Examination",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "ayush",
+    "type": "result",
+    "urgent": true,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "5e41a628_ReviewScrutiny_ResultList.pdf",
+    "pages": 2,
+    "meta": {
+      "source_url": "https://wbuhs.ac.in/wp-content/uploads/2026/12/ReviewScrutiny_ResultList.pdf",
+      "published": "2026-12-03T17:35:02+05:30",
+      "confidence": 0.71,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-03T17:35:43+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/5e41a628_ReviewScrutiny_ResultList.pdf"
+    }
+  },
+  {
     "title": "Schedule of MD Homoeopathy Part I (New Regulation) (CBDC) January, 2027 Theoretical Examination (Session 2024-2027)",
     "summary": "Schedule of MD Homoeopathy Part I (New Regulation) (CBDC) January, 2027 Theoretical Examination (Session 2024-2027)",
     "points": [],
