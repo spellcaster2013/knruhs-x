@@ -1,5 +1,55 @@
 [
   {
+    "title": "Review/Scruitny Result of Final BOT August – September, 2026 Examination",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "general",
+    "type": "result",
+    "urgent": true,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "9a369631_ReviewResultList_2.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://wbuhs.ac.in/wp-content/uploads/2026/12/ReviewResultList-2.pdf",
+      "published": "2026-12-03T17:38:48+05:30",
+      "confidence": 0.23,
+      "flags": [
+        "stream-unsure"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-03T17:50:23+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/9a369631_ReviewResultList_2.pdf"
+    }
+  },
+  {
+    "title": "Review/Scrutiny Result of Bachelor in Hospital Administration 5th Semester April, 2026 Examination",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "general",
+    "type": "result",
+    "urgent": true,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "f66f31d1_ReviewResultList_1.pdf",
+    "pages": 2,
+    "meta": {
+      "source_url": "https://wbuhs.ac.in/wp-content/uploads/2026/12/ReviewResultList-1.pdf",
+      "published": "2026-12-03T17:42:10+05:30",
+      "confidence": 0.22,
+      "flags": [
+        "stream-unsure"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-03T17:50:22+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/f66f31d1_ReviewResultList_1.pdf"
+    }
+  },
+  {
     "title": "Review/Scrutiny Result of 1st BHMS June-July, 2026 Examination",
     "summary": "Result list released. Open the PDF and search for your register number.",
     "points": [],
