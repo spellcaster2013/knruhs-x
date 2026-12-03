@@ -402,6 +402,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-02T18:34:51+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"c124238058\", \"points\": [], \"posted\": {\"app\": \"2026-12-02T18:34:55+05:30\"}, \"published_at\": \"2026-12-02T18:34:55+05:30\", \"published_day\": \"2 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/21202.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Fee Notice Regarding BDS 1st Prof. Main Ex- Exam Batch 2025-26 & Batch 2024-25\", \"title\": \"Fee Notice Regarding BDS 1st Prof. Main Ex- Exam Batch 2025-26 & Batch 2024-25\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-02T18:34:55+05:30"
+  },
+  "538475db5f": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-03T13:34:20+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"538475db5f\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"3 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/21213.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Fee Notice Regarding B.Sc Nursing 7th Semester Supplementary Exam Batch - 2021 & 2022\", \"title\": \"Fee Notice Regarding B.Sc Nursing 7th Semester Supplementary Exam Batch - 2021 & 2022\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-03T13:34:20+05:30"
   }
  },
  "auto": {
@@ -413,7 +426,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796285060.2668624
+  ],
   "target_since": {
    "app": 1795585000.6786623
   },
