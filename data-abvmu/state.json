@@ -413,7 +413,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"538475db5f\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"3 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/21213.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Fee Notice Regarding B.Sc Nursing 7th Semester Supplementary Exam Batch - 2021 & 2022\", \"title\": \"Fee Notice Regarding B.Sc Nursing 7th Semester Supplementary Exam Batch - 2021 & 2022\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-03T13:34:20+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"538475db5f\", \"points\": [], \"posted\": {\"app\": \"2026-12-03T13:34:20+05:30\"}, \"published_at\": \"2026-12-03T13:34:20+05:30\", \"published_day\": \"3 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/21213.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Fee Notice Regarding B.Sc Nursing 7th Semester Supplementary Exam Batch - 2021 & 2022\", \"title\": \"Fee Notice Regarding B.Sc Nursing 7th Semester Supplementary Exam Batch - 2021 & 2022\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-03T13:34:20+05:30"
   }
  },
