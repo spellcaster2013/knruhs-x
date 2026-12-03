@@ -136,13 +136,15 @@ class FirebaseSync:
             raise RuntimeError(f"Firestore write {path} failed: HTTP {r.status_code} {r.text[:200]}")
 
     def fresh_action(self, nid):
-        """The admin's button for one notice right now (one read) - checked just before posting it anywhere."""
+        """The admin's button AND text edits for one notice right now (one read) - checked just before posting it."""
         try:
             doc = self.get(f"notices/{nid}")
-            return (fields_of(doc).get("action") if doc else None) or None
+            f = fields_of(doc) if doc else {}
+            e = f.get("edits") if isinstance(f.get("edits"), dict) else {}
+            return {"action": f.get("action") or None, "edits": {k: v for k, v in e.items() if v}}
         except Exception as e:
             self.log("firebase: could not re-check the admin action:", e)
-            return None
+            return {}
 
     def query(self, coll, field, op, value):
         """Only the documents that match (each match costs one read) - instead of reading the whole collection."""

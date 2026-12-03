@@ -115,7 +115,15 @@ class Desk:
         social = [t for t in targets if t in ("telegram", "facebook", "instagram") and conf.get(t)]
         if social and auto and getattr(self, "precheck", None):
             # last look at the admin app: a Drop / Hold pressed while the notice was waiting stops the post here
-            act = self.precheck(pid)
+            fresh = self.precheck(pid) or {}
+            if not isinstance(fresh, dict):
+                fresh = {"action": fresh}
+            act = fresh.get("action")
+            if fresh.get("edits") and edits_pending(fresh["edits"], pk):
+                # you edited the text in the admin app after this run read the edits: post on the next run, which
+                # applies the edit and rebuilds the poster first (otherwise the old text goes out)
+                self.log(f"waiting one run to apply your edits before posting: {pk['title'][:60]}")
+                return {"posted": [], "errors": {}, "waiting_for_edits": True}
             if act in ("dismiss", "hold"):
                 st["status"] = "dismissed" if act == "dismiss" else "held"
                 self.log(f"not posting - you pressed {'Drop' if act == 'dismiss' else 'Hold'} in the admin app: {pk['title'][:60]}")
@@ -350,3 +358,17 @@ def serve(cfg, args, data_dir, run_once, log):
     except KeyboardInterrupt:
         log("stopped")
     return desk
+
+
+def edits_pending(edits, pk):
+    """True when the admin's edited title/summary/points are not yet in this post."""
+    import re as _re
+    n = lambda s: _re.sub(r"[^a-z0-9]+", " ", str(s or "").lower()).strip()
+    if edits.get("title") and n(edits["title"]) != n(pk.get("title")):
+        return True
+    if edits.get("summary") and n(edits["summary"]) != n(pk.get("summary")):
+        return True
+    pts = [p for p in (edits.get("points") or []) if p] if isinstance(edits.get("points"), list) else []
+    if pts and [n(p) for p in pts] != [n(p) for p in (pk.get("points") or [])]:
+        return True
+    return False
