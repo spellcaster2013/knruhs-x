@@ -123,6 +123,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-11-28T15:22:10+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"7e0a3f918a\", \"points\": [\"Postgraduate students undergoing and Faculty members with D.M. (Hepatology / Gastroenterology / Critical Care), M.D. (Medicine/ Paediatrics\\u2026\", \"There shall be one contact (OFF LINE) class per session.\", \"There shall be two affiliated teaching centres for conducting the off-line contact classes viz. the Department of Transfusion Medicine, the\\u2026\", \"Course fees: INR 1,000/- (One thousand only) + along with 18% GST .\"], \"posted\": {\"app\": \"2026-11-28T15:22:12+05:30\"}, \"published_at\": \"2026-11-28T15:22:12+05:30\", \"published_day\": \"28 Nov 2026\", \"slides\": [], \"source_url\": \"https://www.tnmgrmu.ac.in/wp-content/uploads/2026/11/website-PLEX.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Medical University is proud to invite for applications from eligible / interested candidates to be admitted into \\u201cOnline Certificate Course in Plasma Exchange in Rodenticide Poisoning\\u201d. This Online Certificate Course is the first of such training programme on this topic in the country.\", \"title\": \"Online Certificate Course in Plasma Exchange in Rodenticide Poisoning\", \"type\": \"admission\", \"university\": \"tnmgrmu\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-11-28T15:22:12+05:30"
+  },
+  "0cbbc6a8a9": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-03T13:04:09+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\"], \"id\": \"0cbbc6a8a9\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"3 Dec 2026\", \"slides\": [], \"source_url\": \"https://www.tnmgrmu.ac.in/wp-content/uploads/2026/12/ALS-BLS-GCP-GLP-Training-Programme-2025-2026-Nodal-Centers.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"ALS,BLS,GCP &GLP Training Program Nodal centres S.No College Name Nodal officer/ AO/Principal/Dean Phone No Email 01 T.N. Dr.Swathandran Hamsavardhini 9444759374 alsbls@tnmgrmu.ac.in ao@tnmgrmu.ac.in 02 Trichy SRM Medical College Hospital and Research Centre, Trichy.\", \"title\": \"ALS/BLS/GLP/GCP training Programme for 2025- 2026\", \"type\": \"circular\", \"university\": \"tnmgrmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-03T13:04:09+05:30"
   }
  },
  "auto": {
@@ -134,7 +147,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796283249.489681
+  ],
   "target_since": {
    "app": 1795580191.1864884
   },

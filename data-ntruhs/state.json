@@ -972,7 +972,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"d9cfa0a4bf\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"3 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261203124244627.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"PG (Medical) CQ 2026-27 - List of Not Reported candidates after Phase-II Counselling (Non-service)\", \"title\": \"PG (Medical) CQ 2026-27 - List of Not Reported candidates after Phase-II Counselling (Non-service)\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-03T12:49:21+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"d9cfa0a4bf\", \"points\": [], \"posted\": {\"app\": \"2026-12-03T12:49:21+05:30\"}, \"published_at\": \"2026-12-03T12:49:21+05:30\", \"published_day\": \"3 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261203124244627.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"PG (Medical) CQ 2026-27 - List of Not Reported candidates after Phase-II Counselling (Non-service)\", \"title\": \"PG (Medical) CQ 2026-27 - List of Not Reported candidates after Phase-II Counselling (Non-service)\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-03T12:49:21+05:30"
   },
   "9b6b1d00f3": {
@@ -985,7 +985,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-03T12:49:10+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"9b6b1d00f3\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"3 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261203124244640.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"PG (Medical) MQ 2026-27 - List of Not Reported candidates after Phase-II Counselling\", \"title\": \"PG (Medical) MQ 2026-27 - List of Not Reported candidates after Phase-II Counselling\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-03T12:49:10+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"9b6b1d00f3\", \"points\": [], \"posted\": {\"app\": \"2026-12-03T12:49:21+05:30\"}, \"published_at\": \"2026-12-03T12:49:21+05:30\", \"published_day\": \"3 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261203124244640.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"PG (Medical) MQ 2026-27 - List of Not Reported candidates after Phase-II Counselling\", \"title\": \"PG (Medical) MQ 2026-27 - List of Not Reported candidates after Phase-II Counselling\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-03T12:49:21+05:30"
   },
   "ba9453039a": {
@@ -998,7 +998,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.9, \"deadline\": 0, \"detected_at\": \"2026-12-03T12:49:05+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"ba9453039a\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"3 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261203124326903.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"PG (Medical) CQ 2026-27 - List of Not Reported candidates after Phase-II Counselling (In-service)\", \"title\": \"PG (Medical) CQ 2026-27 - List of Not Reported candidates after Phase-II Counselling (In-service)\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.9, \"deadline\": 0, \"detected_at\": \"2026-12-03T12:49:05+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"ba9453039a\", \"points\": [], \"posted\": {\"app\": \"2026-12-03T12:49:21+05:30\"}, \"published_at\": \"2026-12-03T12:49:21+05:30\", \"published_day\": \"3 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261203124326903.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"PG (Medical) CQ 2026-27 - List of Not Reported candidates after Phase-II Counselling (In-service)\", \"title\": \"PG (Medical) CQ 2026-27 - List of Not Reported candidates after Phase-II Counselling (In-service)\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-03T12:49:21+05:30"
   }
  },
