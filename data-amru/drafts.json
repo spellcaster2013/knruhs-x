@@ -1,5 +1,28 @@
 [
   {
+    "title": "Result Notification in R/o Pancham Sharma University Roll No. 25010301070, whose result was withheld vide Notification No. AMRU/COE/EVAL/MBBS/2026-633",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "mbbs",
+    "type": "result",
+    "urgent": true,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "efd8df8a_MBBS_Phase_I_Pancham_Sharma_1_1.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://amruhp.ac.in/wp-content/uploads/2026/12/MBBS-Phase-I-Pancham-Sharma-1-1.pdf",
+      "published": "2026-12-04T16:39:54+05:30",
+      "confidence": 0.94,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-04T16:52:22+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/efd8df8a_MBBS_Phase_I_Pancham_Sharma_1_1.pdf"
+    }
+  },
+  {
     "title": "Regarding consideration of 2nd Round of PG MD/MS Ayurveda Counselling 2026 as 3rd Round. In pursuance of Letter No. Ref. 1/2/2026-AACCC dated 20.11.20",
     "summary": "Subject: Regarding consideration of 2nd Round of PG MD/MS Ayurveda Counselling 2026 as 3rd Round. Accordingly, all rules, regulations, eligibility conditions and other provisions applicable to the 3rd Round, as prescribed in the Prospectus for PG MD/MS Ayurveda Counselling 2026, shall be…",
     "points": [

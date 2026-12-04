@@ -779,6 +779,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.69, \"deadline\": 0, \"detected_at\": \"2026-12-03T16:43:24+05:30\", \"errors\": {}, \"flags\": [\"deadline-words-but-no-date\"], \"id\": \"8380ae4333\", \"points\": [\"As above. ember Secretary CommonCOE-cu Centralized and Prospectus Review Committee (MD/MS AYURVEDA) AMRU, H.P Dated:03.12.2026 Copy to for\\u2026\", \"Ministryof AyuSh Government of India Ref. 1/2/2026-AACCC CIRCULAR Dated: 20.11.2026 Kind Attention: All Candidates Participating in AACCC-PG\\u2026\", \"All concerned candidates are advised to take note of the above and participate in the counselling process accordingly.\", \"Important Notice Regarding AACCC PG Ayurveda Counselling With reference to the directions issued by the Hon'ble High Court of Delhi regarding PG\\u2026\"], \"posted\": {\"app\": \"2026-12-03T16:43:24+05:30\"}, \"published_at\": \"2026-12-03T16:43:24+05:30\", \"published_day\": \"3 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/notice-regarding-consideration-of-2nd-round-as-3rd-round-counselling-MD-MS-Ayurved-2026.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Subject: Regarding consideration of 2nd Round of PG MD/MS Ayurveda Counselling 2026 as 3rd Round. Accordingly, all rules, regulations, eligibility conditions and other provisions applicable to the 3rd Round, as prescribed in the Prospectus for PG MD/MS Ayurveda Counselling 2026, shall be\\u2026\", \"title\": \"Regarding consideration of 2nd Round of PG MD/MS Ayurveda Counselling 2026 as 3rd Round. In pursuance of Letter No. Ref. 1/2/2026-AACCC dated 20.11.20\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-03T16:43:24+05:30"
+  },
+  "0d30098ae6": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-04T16:52:22+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.94, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"0d30098ae6\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"4 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/MBBS-Phase-I-Pancham-Sharma-1-1.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result Notification in R/o Pancham Sharma University Roll No. 25010301070, whose result was withheld vide Notification No. AMRU/COE/EVAL/MBBS/2026-633\", \"type\": \"result\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-04T16:52:22+05:30"
   }
  },
  "auto": {
@@ -790,7 +803,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796383342.9505496
+  ],
   "target_since": {
    "app": 1795589839.0614133
   },

@@ -413,8 +413,21 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"f7333c6397\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"4 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/timetable/1796382328_CeGMUylH.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"B.H.M.S. 2nd Year (NEW COURSE) & B.H.M.S. 3rd Year (NEW COURSE) Supplementary Exam & B.H.M.S. 4th Year (NEW COURSE) Main Exam December 2026 & B.H.M.S.\", \"title\": \"B.H.M.S. 2nd Year (NEW COURSE) & B.H.M.S. 3rd Year (NEW COURSE) Supplementary Exam & B.H.M.S. 4th Year (NEW COURSE) Main Exam December 2026 & B.H.M.S.\", \"type\": \"exam\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-04T16:36:20+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"f7333c6397\", \"points\": [], \"posted\": {\"app\": \"2026-12-04T16:36:20+05:30\"}, \"published_at\": \"2026-12-04T16:36:20+05:30\", \"published_day\": \"4 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/timetable/1796382328_CeGMUylH.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"B.H.M.S. 2nd Year (NEW COURSE) & B.H.M.S. 3rd Year (NEW COURSE) Supplementary Exam & B.H.M.S. 4th Year (NEW COURSE) Main Exam December 2026 & B.H.M.S.\", \"title\": \"B.H.M.S. 2nd Year (NEW COURSE) & B.H.M.S. 3rd Year (NEW COURSE) Supplementary Exam & B.H.M.S. 4th Year (NEW COURSE) Main Exam December 2026 & B.H.M.S.\", \"type\": \"exam\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-04T16:36:20+05:30"
+  },
+  "b7f70ed95d": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-04T16:51:39+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"b7f70ed95d\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"4 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/timetable/1796382421_Ns3BMJOJ.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"M.B.B.S. 2nd Year Supplementary Exam Centre List December 2026\", \"title\": \"M.B.B.S. 2nd Year Supplementary Exam Centre List December 2026\", \"type\": \"exam\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-04T16:51:39+05:30"
   }
  },
  "auto": {
@@ -430,7 +443,8 @@
    1796380596.1427836,
    1796380596.144548,
    1796380596.146357,
-   1796382380.7379825
+   1796382380.7379825,
+   1796383299.7121196
   ],
   "target_since": {
    "app": 1795589751.5500526
