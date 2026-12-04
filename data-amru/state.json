@@ -792,6 +792,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.94, \"deadline\": 0, \"detected_at\": \"2026-12-04T16:52:22+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"0d30098ae6\", \"points\": [], \"posted\": {\"app\": \"2026-12-04T16:52:22+05:30\"}, \"published_at\": \"2026-12-04T16:52:22+05:30\", \"published_day\": \"4 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/MBBS-Phase-I-Pancham-Sharma-1-1.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result Notification in R/o Pancham Sharma University Roll No. 25010301070, whose result was withheld vide Notification No. AMRU/COE/EVAL/MBBS/2026-633\", \"type\": \"result\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-04T16:52:22+05:30"
+  },
+  "a7681d96ae": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-04T17:27:09+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.7, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"a7681d96ae\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"4 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/MBBS-Phase-II-Annual-Supplementary-Examination-04-12-2026.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result Notification of MBBS Phase II University Annual & Supplementary Examination held in the month of September 2026 [Date of result: 04-12-2026]\", \"type\": \"result\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-04T17:27:09+05:30"
   }
  },
  "auto": {
@@ -804,7 +817,8 @@
    "app"
   ],
   "log": [
-   1796383342.9505496
+   1796383342.9505496,
+   1796385429.9731858
   ],
   "target_since": {
    "app": 1795589839.0614133
