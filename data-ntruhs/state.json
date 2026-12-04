@@ -1013,6 +1013,32 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.85, \"deadline\": 0, \"detected_at\": \"2026-12-04T11:18:07+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"d33c85cc40\", \"points\": [], \"posted\": {\"app\": \"2026-12-04T11:18:07+05:30\"}, \"published_at\": \"2026-12-04T11:18:07+05:30\", \"published_day\": \"4 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261204105943870.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Medical PG Pass Percentage September - 2026\", \"type\": \"result\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-04T11:18:07+05:30"
+  },
+  "906340ed05": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-04T14:55:35+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.96, \"deadline\": 1796376600000, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"906340ed05\", \"points\": [\"Visit University website https://drntr.uhsap.in \\uf0d8 Please note that submission of all required and correct S2/S3 documents, as prescribed in the\\u2026\", \"The late fee paid will not be refunded in cases where S2/S3 documents are found deficient or rejected during verification. \\uf0d8 All mandatory S2/S3\\u2026\", \"Requests for re-uploading documents will not be accepted after the closure of the portal.\", \"For clarifications on Regulations 8978780501, 7997710168 and 9391805238 10.00 AM to 6.00 PM only 2.\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"4 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261204144614313.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Availability of online submission of S2(NRI/NRI Lapsed)/S3 documents (with Late fee) From 03.00 PM on 04-12-2026 Upto 10.00 PM on 06-12-2026 2.\", \"title\": \"PG (Medical) MQ 2026-27 - Notification for Online Submission of S2 & S3 documents for upgradation with a late fee for Phase-III\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-04T14:55:35+05:30"
+  },
+  "f13f2f3f98": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-04T14:55:35+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1796574600000, \"detected_at\": \"2026-12-04T14:55:26+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"f13f2f3f98\", \"points\": [\"Date of issue of Notification for exercising web options 04.12.2026 2.\", \"Exercising of web options for IN-SERVICE candidates From 03.00 PM on 04.12.2026 Up to 10.00 PM on 06.12.2026 3.\", \"G.O.Ms.No.43, dt.13-03-2013 of HM & FW (E1) Dept., Govt. of AP 2.\", \"G.O.Ms.No.88, dt.21-05-2014 of HM & FW (E1) Dept., Govt. of AP 3.\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"4 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261204144614330.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"NTRUHS AND SVIMS, TIRUPATI FOR THE ACADEMIC YEAR 2026-27. In continuation to this Office Notifications, dt.14-10-2026, 07-11-2026& 21-11-2026 Dr.\", \"title\": \"PG (Medical) CQ 2026-27 - Phase-III (MoP Up)&Final Web Options Notification for In-service\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-04T14:55:35+05:30"
   }
  },
  "auto": {
@@ -1024,7 +1050,10 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796376335.875937,
+   1796376335.8795853
+  ],
   "target_since": {
    "app": 1795534573.20719
   },
