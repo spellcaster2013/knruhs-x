@@ -571,6 +571,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.71, \"deadline\": 0, \"detected_at\": \"2026-12-03T16:12:08+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"2d22e09f19\", \"points\": [], \"posted\": {\"app\": \"2026-12-03T16:12:08+05:30\"}, \"published_at\": \"2026-12-03T16:12:08+05:30\", \"published_day\": \"3 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/031226bpharma8sem.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"(RLA) result gazette of b. pharmacy viii semester EXAM. NOV.-2025 and (RLA) result gazette of b. pharmacy viii semester EXAM. JUL.-2026\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-03T16:12:08+05:30"
+  },
+  "6a1e50b7b5": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-04T16:06:18+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.69, \"deadline\": 1797100140000, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"6a1e50b7b5\", \"points\": [\"Notification dated 03.11.2026 and 04.11.2026 and public notices issued time to time. 16.\", \"Grievances, if any, on the provisional allocation list & Uploading allocation list after redressal of grievances. 4.\", \"Deposition of Provisional tuition fee Online (through admission web portal only). 5.\", \"Last date for joining/reporting in the allotted institute Note:- 1.\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"4 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/041226noticeround3mdms.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"UHSR/Acad/A-IV/2026/ 11339 Dated: 04.12.2026 PUBLIC NOTICE FOR ROUND \\u2013 3 SCHEDULE (MD/MS/DNB/DIPLOMA COURSES) Further counseling schedule will be uploaded in due course of time. 3.\", \"title\": \"Public notice for round \\u2013 3 schedule (md/ms/dnb/diploma courses)\", \"type\": \"counselling\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-04T16:06:18+05:30"
   }
  },
  "auto": {
@@ -582,7 +595,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796380578.8321
+  ],
   "target_since": {
    "app": 1795588683.4377007
   },
