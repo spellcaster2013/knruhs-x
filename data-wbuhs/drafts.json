@@ -1,5 +1,57 @@
 [
   {
+    "title": "Schedule of MAN Part-I December, 2026-January, 2027 Examination",
+    "summary": "Schedule of MAN Part-I December, 2026-January, 2027 Examination",
+    "points": [],
+    "stream": "general",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "9ab32e44_Schedule_of_MAN_Part_I_December_2026_January_2027_Exam.pdf",
+    "pages": 2,
+    "meta": {
+      "source_url": "https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-MAN-Part-I-December-2026-January-2027-Exam.pdf",
+      "published": "2026-12-04T12:28:13+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "stream-unsure",
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-04T12:35:54+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/9ab32e44_Schedule_of_MAN_Part_I_December_2026_January_2027_Exam.pdf"
+    }
+  },
+  {
+    "title": "Schedule of DHPE December, 2026-January, 2027 Examination",
+    "summary": "Schedule of DHPE December, 2026-January, 2027 Examination",
+    "points": [],
+    "stream": "general",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "3e5608da_Schedule_of_DHPE_December_2026_January_2027_Exam.pdf",
+    "pages": 2,
+    "meta": {
+      "source_url": "https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-DHPE-December-2026-January-2027-Exam.pdf",
+      "published": "2026-12-04T12:26:27+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "stream-unsure",
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-04T12:35:48+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/3e5608da_Schedule_of_DHPE_December_2026_January_2027_Exam.pdf"
+    }
+  },
+  {
     "title": "Schedule of MPH 4th December, 2026-January, 2027 Examination",
     "summary": "Schedule of MPH 4th December, 2026-January, 2027 Examination",
     "points": [],
