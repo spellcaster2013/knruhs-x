@@ -233,6 +233,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-04T14:04:39+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"link-only\"], \"id\": \"e05d81babe\", \"points\": [], \"posted\": {\"app\": \"2026-12-04T14:04:39+05:30\"}, \"published_at\": \"2026-12-04T14:04:39+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://old.ruhsraj.org/cms/uploads/2026/12/college_letter_2176.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Examination Form Submission Letter for M.D./M.S. Supplementary Examination, January 2026\", \"title\": \"Examination Form Submission Letter for M.D./M.S. Supplementary Examination, January 2026\", \"type\": \"exam\", \"university\": \"ruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-04T14:04:39+05:30"
+  },
+  "ae21f3b8b8": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-04T17:48:59+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"link-only\"], \"id\": \"ae21f3b8b8\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://old.ruhsraj.org/cms/uploads/2026/12/Notification_for_MO_Exam_Date_Extetnion_dated_04_12_2026_5861.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Notification for MO-Exam Date Extension Dated 04-12-2026\", \"title\": \"Notification for MO-Exam Date Extension Dated 04-12-2026\", \"type\": \"exam\", \"university\": \"ruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-04T17:48:59+05:30"
   }
  },
  "auto": {
@@ -244,7 +257,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796386739.6520915
+  ],
   "target_since": {
    "app": 1795585631.6630006
   },

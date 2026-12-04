@@ -1,5 +1,31 @@
 [
   {
+    "title": "Notification for MO-Exam Date Extension Dated 04-12-2026",
+    "summary": "Notification for MO-Exam Date Extension Dated 04-12-2026",
+    "points": [],
+    "stream": "general",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://old.ruhsraj.org/cms/uploads/2026/12/Notification_for_MO_Exam_Date_Extetnion_dated_04_12_2026_5861.pdf",
+      "published": "2026-12-01T12:00:00+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "stream-unsure",
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-04T17:48:59+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
     "title": "Examination Form Submission Letter for M.D./M.S. Supplementary Examination, January 2026",
     "summary": "Examination Form Submission Letter for M.D./M.S. Supplementary Examination, January 2026",
     "points": [],
