@@ -517,7 +517,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"6f1a414ffb\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"4 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5050\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"BDS Final Prof result, ND-25 session (notification 2)\", \"title\": \"BDS Final Prof result, ND-25 session (notification 2)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-04T16:51:12+05:30\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"6f1a414ffb\", \"points\": [], \"posted\": {\"app\": \"2026-12-04T16:51:12+05:30\"}, \"published_at\": \"2026-12-04T16:51:12+05:30\", \"published_day\": \"4 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5050\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"BDS Final Prof result, ND-25 session (notification 2)\", \"title\": \"BDS Final Prof result, ND-25 session (notification 2)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-04T16:51:12+05:30"
   }
  },

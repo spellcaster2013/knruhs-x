@@ -426,7 +426,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"b7f70ed95d\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"4 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/timetable/1796382421_Ns3BMJOJ.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"M.B.B.S. 2nd Year Supplementary Exam Centre List December 2026\", \"title\": \"M.B.B.S. 2nd Year Supplementary Exam Centre List December 2026\", \"type\": \"exam\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-04T16:51:39+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"b7f70ed95d\", \"points\": [], \"posted\": {\"app\": \"2026-12-04T16:51:39+05:30\"}, \"published_at\": \"2026-12-04T16:51:39+05:30\", \"published_day\": \"4 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/timetable/1796382421_Ns3BMJOJ.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"M.B.B.S. 2nd Year Supplementary Exam Centre List December 2026\", \"title\": \"M.B.B.S. 2nd Year Supplementary Exam Centre List December 2026\", \"type\": \"exam\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-04T16:51:39+05:30"
   }
  },
