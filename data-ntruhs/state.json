@@ -1000,6 +1000,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.9, \"deadline\": 0, \"detected_at\": \"2026-12-03T12:49:05+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"ba9453039a\", \"points\": [], \"posted\": {\"app\": \"2026-12-03T12:49:21+05:30\"}, \"published_at\": \"2026-12-03T12:49:21+05:30\", \"published_day\": \"3 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261203124326903.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"PG (Medical) CQ 2026-27 - List of Not Reported candidates after Phase-II Counselling (In-service)\", \"title\": \"PG (Medical) CQ 2026-27 - List of Not Reported candidates after Phase-II Counselling (In-service)\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-03T12:49:21+05:30"
+  },
+  "d33c85cc40": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-04T11:18:07+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.85, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"d33c85cc40\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"4 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261204105943870.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Medical PG Pass Percentage September - 2026\", \"type\": \"result\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-04T11:18:07+05:30"
   }
  },
  "auto": {
@@ -1011,7 +1024,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796363287.277425
+  ],
   "target_since": {
    "app": 1795534573.20719
   },

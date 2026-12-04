@@ -1,5 +1,28 @@
 [
   {
+    "title": "Medical PG Pass Percentage September - 2026",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "mdms",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "a1f6b0d0_870.pdf",
+    "pages": 2,
+    "meta": {
+      "source_url": "https://drntr.uhsap.in/index/notification/20261204105943870.pdf",
+      "published": "2026-12-04T10:59:43+05:30",
+      "confidence": 0.85,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-04T11:18:07+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/a1f6b0d0_870.pdf"
+    }
+  },
+  {
     "title": "PG (Medical) CQ 2026-27 - List of Not Reported candidates after Phase-II Counselling (Non-service)",
     "summary": "PG (Medical) CQ 2026-27 - List of Not Reported candidates after Phase-II Counselling (Non-service)",
     "points": [],
