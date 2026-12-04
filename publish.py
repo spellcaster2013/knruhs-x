@@ -156,12 +156,34 @@ def post_instagram(cfg, pack, folder):
             time.sleep(ig.get("poll_seconds", 2))
         raise PublishError("Instagram took too long to process the images")
 
+    # Alt text on every image: read by screen readers and by search engines, so Google can tie the picture to
+    # THIS account and notice (it was showing our posters with other pages' links).
+    brand = ((cfg.get("brand") or {}).get("name") or "Notis").strip()
+    title = re.sub(r"\s+", " ", str(pack.get("title") or "")).strip()[:220]
+
+    def alt(i):
+        if i == 0:
+            return f"{title} - {brand} (unofficial update, Notis). Official notice summary with last date."[:1000]
+        return f"Page {i} of the official notice: {title} - {brand}, Notis."[:1000]
+
+    use_alt = [bool(title)]
+
+    def media(fields, i):
+        if use_alt[0]:
+            try:
+                return post(f"{uid}/media", dict(fields, alt_text=alt(i)))
+            except PublishError as e:
+                if "alt" not in str(e).lower() and "param" not in str(e).lower():
+                    raise
+                use_alt[0] = False  # this API version does not take alt text: post without it
+        return post(f"{uid}/media", fields)
+
     if len(urls) == 1:
-        container = post(f"{uid}/media", {"image_url": urls[0], "caption": caption})
+        container = media({"image_url": urls[0], "caption": caption}, 0)
     else:
         kids = []
-        for u in urls:
-            kid = post(f"{uid}/media", {"image_url": u, "is_carousel_item": "true"})
+        for i, u in enumerate(urls):
+            kid = media({"image_url": u, "is_carousel_item": "true"}, i)
             wait_ready(kid)
             kids.append(kid)
         container = post(f"{uid}/media", {"media_type": "CAROUSEL", "children": ",".join(kids), "caption": caption})
