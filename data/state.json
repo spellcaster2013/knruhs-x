@@ -3551,6 +3551,36 @@
    "admin_alerted": true,
    "pushed": "2026-12-03T16:52:49+05:30",
    "alerted": true
+  },
+  "efc5128beb": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      555,
+      556,
+      557,
+      558,
+      559
+     ],
+     "at": "2026-12-04T12:21:43+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122111299575554374",
+     "at": "2026-12-04T12:21:52+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "17918453931520363",
+     "at": "2026-12-04T12:22:38+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.96, \"deadline\": 1796553000000, \"detected_at\": \"2026-12-04T12:18:33+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"efc5128beb\", \"points\": [\"All the Principals of Medical Colleges are hereby informed that they may relieve candidates who wish to discontinue from Competent Authority Quota\\u2026\", \"The Principals are further informed to upload the details of discontinued candidates on the admission portal by 04.30 PM on 09.12.2026.\", \"The seats vacated by such candidates shall be filled in the Mop-up Phase of counselling.\", \"They are also instructed to return the Original Certificates, Bonds and Tuition Fee without any penalty.\"], \"posted\": {\"facebook\": \"2026-12-04T12:21:52+05:30\", \"instagram\": \"\", \"telegram\": \"2026-12-04T12:21:43+05:30\"}, \"published_at\": \"2026-12-04T12:21:43+05:30\", \"published_day\": \"4 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/efc5128beb/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/efc5128beb/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/efc5128beb/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/efc5128beb/slide-4.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MEDICAL-PG-DEGREE-DIPLOMA-ADMISSIONS-UNDER-COMPETENT-AUTHORITY-QUOTA-FOR-THE-AY-2026-27-NOTIFICATION-FOR-EXTENSION-OF-LAST-DATE-OF-FREE-EXIT.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"The candidates who wish to discontinue from the course are permitted to do so by submitting an application for discontinuation to the Principal of the respective Medical College within the above stipulated time. However, candidates are informed that they will not be eligible for further rounds\\u2026\", \"title\": \"Medical PG degree diploma admissions under competent authority quota for the AY 2026-27 - notification for extension of last date of free exit\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2026-12-04T12:22:38+05:30"
   }
  },
  "auto": {
@@ -3564,7 +3594,9 @@
    "facebook",
    "instagram"
   ],
-  "log": [],
+  "log": [
+   1796367098.0299053
+  ],
   "all": true,
   "target_since": {
    "telegram": 0,
