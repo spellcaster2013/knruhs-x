@@ -402,6 +402,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-04T16:06:32+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"61623a52b6\", \"points\": [], \"posted\": {\"app\": \"2026-12-04T16:06:36+05:30\"}, \"published_at\": \"2026-12-04T16:06:36+05:30\", \"published_day\": \"4 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1796380389_8RzXzDc1.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Revised Revaluation Result of M.B.B.S. 1st Year Examination Aug-2026\", \"type\": \"result\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-04T16:06:36+05:30"
+  },
+  "f7333c6397": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-04T16:36:20+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"f7333c6397\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"4 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/timetable/1796382328_CeGMUylH.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"B.H.M.S. 2nd Year (NEW COURSE) & B.H.M.S. 3rd Year (NEW COURSE) Supplementary Exam & B.H.M.S. 4th Year (NEW COURSE) Main Exam December 2026 & B.H.M.S.\", \"title\": \"B.H.M.S. 2nd Year (NEW COURSE) & B.H.M.S. 3rd Year (NEW COURSE) Supplementary Exam & B.H.M.S. 4th Year (NEW COURSE) Main Exam December 2026 & B.H.M.S.\", \"type\": \"exam\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-04T16:36:20+05:30"
   }
  },
  "auto": {
@@ -416,7 +429,8 @@
   "log": [
    1796380596.1427836,
    1796380596.144548,
-   1796380596.146357
+   1796380596.146357,
+   1796382380.7379825
   ],
   "target_since": {
    "app": 1795589751.5500526
