@@ -1,5 +1,57 @@
 [
   {
+    "title": "Schedule of MPH 4th December, 2026-January, 2027 Examination",
+    "summary": "Schedule of MPH 4th December, 2026-January, 2027 Examination",
+    "points": [],
+    "stream": "general",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "02bc6445_Schedule_of_MPH_4th_December_2026_January_2027_Exam.pdf",
+    "pages": 2,
+    "meta": {
+      "source_url": "https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-MPH-4th-December-2026-January-2027-Exam.pdf",
+      "published": "2026-12-04T12:20:44+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "stream-unsure",
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-04T12:24:38+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/02bc6445_Schedule_of_MPH_4th_December_2026_January_2027_Exam.pdf"
+    }
+  },
+  {
+    "title": "Schedule of BMLT 3rd Year December, 2026-January, 2027 Examination",
+    "summary": "Schedule of BMLT 3rd Year December, 2026-January, 2027 Examination",
+    "points": [],
+    "stream": "general",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "c86f8472_Schedule_of_BMLT_3rd_Year_December_2026_January_2027_Exam.pdf",
+    "pages": 3,
+    "meta": {
+      "source_url": "https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-BMLT-3rd-Year-December-2026-January-2027-Exam.pdf",
+      "published": "2026-12-04T12:19:27+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "stream-unsure",
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-04T12:24:32+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/c86f8472_Schedule_of_BMLT_3rd_Year_December_2026_January_2027_Exam.pdf"
+    }
+  },
+  {
     "title": "Schedule of BASLP 7th Semester December, 2026 Examination",
     "summary": "Schedule of BASLP 7th Semester December, 2026 Examination",
     "points": [],

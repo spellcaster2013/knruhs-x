@@ -478,8 +478,34 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"5595beb3ab\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"4 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-BASLP-7th-Sem-December-2026-Exam.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Schedule of BASLP 7th Semester December, 2026 Examination\", \"title\": \"Schedule of BASLP 7th Semester December, 2026 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-04T12:05:22+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"5595beb3ab\", \"points\": [], \"posted\": {\"app\": \"2026-12-04T12:05:22+05:30\"}, \"published_at\": \"2026-12-04T12:05:22+05:30\", \"published_day\": \"4 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-BASLP-7th-Sem-December-2026-Exam.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Schedule of BASLP 7th Semester December, 2026 Examination\", \"title\": \"Schedule of BASLP 7th Semester December, 2026 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-04T12:05:22+05:30"
+  },
+  "c7d1d8e63c": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-04T12:24:38+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"c7d1d8e63c\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"4 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-MPH-4th-December-2026-January-2027-Exam.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Schedule of MPH 4th December, 2026-January, 2027 Examination\", \"title\": \"Schedule of MPH 4th December, 2026-January, 2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-04T12:24:38+05:30"
+  },
+  "efc7be0a1a": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-04T12:24:38+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-04T12:24:32+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"efc7be0a1a\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"4 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-BMLT-3rd-Year-December-2026-January-2027-Exam.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Schedule of BMLT 3rd Year December, 2026-January, 2027 Examination\", \"title\": \"Schedule of BMLT 3rd Year December, 2026-January, 2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-04T12:24:38+05:30"
   }
  },
  "auto": {
@@ -492,7 +518,9 @@
    "app"
   ],
   "log": [
-   1796366122.7562447
+   1796366122.7562447,
+   1796367278.1821842,
+   1796367278.1842399
   ],
   "target_since": {
    "app": 1795586684.093776
