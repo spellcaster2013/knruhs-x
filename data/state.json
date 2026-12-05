@@ -3737,6 +3737,68 @@
    "admin_alerted": true,
    "pushed": "2026-12-05T19:53:44+05:30",
    "alerted": true
+  },
+  "b596a0f8ab": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      595,
+      596,
+      597,
+      598,
+      599,
+      600
+     ],
+     "at": "2026-12-05T23:04:01+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122112042555554374",
+     "at": "2026-12-05T23:04:11+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18211717375333088",
+     "at": "2026-12-05T23:04:59+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1796643000000, \"detected_at\": \"2026-12-05T22:59:33+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"b596a0f8ab\", \"points\": [\"Documents in support of Grievances shall be uploaded/mailed along with Grievances on or before 05.00 PM on 07-12-2026 3.\", \"Any Grievances or claims after 05.00 PM on 07-12-2026 will not be considered. 4.\"], \"posted\": {\"facebook\": \"2026-12-05T23:04:11+05:30\", \"instagram\": \"\", \"telegram\": \"2026-12-05T23:04:01+05:30\"}, \"published_at\": \"2026-12-05T23:04:01+05:30\", \"published_day\": \"5 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/b596a0f8ab/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/b596a0f8ab/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/b596a0f8ab/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/b596a0f8ab/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/b596a0f8ab/slide-5.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/b596a0f8ab/slide-6.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PROVISIONAL-MERIT-LIST-2026-27-ELIGIBLE-1.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"MLS ) ADMISSIONS UNDER COMPETENT AUTHORITY QUOTA- 2026-27 PROVISIONAL MERIT LIST AFTER VERIFICATION OF UPLOADED CERTIFICATES 1. Any grievances with regard to the merit list/ Category can be brought to the notice immediately to the mail Id: knrparamedadmission@gmail.com on or before 05.00 PM on\\u2026\", \"title\": \"Admissions into BSC allied and health sciences including BPT and BSC MLS courses under competent authority quota for the academic year 2026-27- provis\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2026-12-05T23:04:59+05:30"
+  },
+  "f71339c7f5": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      589,
+      590,
+      591,
+      592,
+      593,
+      594
+     ],
+     "at": "2026-12-05T23:02:41+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122112041313554374",
+     "at": "2026-12-05T23:02:53+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18111854543217405",
+     "at": "2026-12-05T23:03:58+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1796643000000, \"detected_at\": \"2026-12-05T22:59:06+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"f71339c7f5\", \"points\": [\"Documents in support of Grievances shall be uploaded/mailed along with Grievances on or before 05.00 PM on 07-12-2026 3.\", \"Any Grievances or claims after 05.00 PM on 07-12-2026 will not be considered. 4.\"], \"posted\": {\"facebook\": \"2026-12-05T23:02:53+05:30\", \"instagram\": \"2026-12-05T23:03:58+05:30\", \"telegram\": \"2026-12-05T23:02:41+05:30\"}, \"published_at\": \"2026-12-05T23:02:41+05:30\", \"published_day\": \"5 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f71339c7f5/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f71339c7f5/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f71339c7f5/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f71339c7f5/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f71339c7f5/slide-5.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f71339c7f5/slide-6.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PROVISIONAL-MERIT-LIST-2026-27-NOT-ELIGIBLE-1.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"MLS ) ADMISSIONS UNDER COMPETENT AUTHORITY QUOTA- 2026-27 PROVISIONAL MERIT LIST AFTER VERIFICATION OF UPLOADED CERTIFICATES - NOT ELIGIBLE CANDIDATES LIST 1. Any grievances with regard to the merit list/ Category can be brought to the notice immediately to the mail Id:\\u2026\", \"title\": \"Admissions into BSC allied and health sciences including BPT and BSC MLS course under competent authority quota for the academic year 2026-27- not eli\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2026-12-05T23:04:59+05:30"
   }
  },
  "auto": {
@@ -3750,7 +3812,10 @@
    "facebook",
    "instagram"
   ],
-  "log": [],
+  "log": [
+   1796491958.0171576,
+   1796492038.7430515
+  ],
   "all": true,
   "target_since": {
    "telegram": 0,
