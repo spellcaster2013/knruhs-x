@@ -1,5 +1,56 @@
 [
   {
+    "title": "MD(Ayurveda) Corrigendum to Final Merit List 2026-27",
+    "summary": "List released. Open the PDF and search for your name or roll number.",
+    "points": [],
+    "stream": "ayush",
+    "type": "counselling",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "51ac5a10_917.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://drntr.uhsap.in/index/notification/20261205122923917.pdf",
+      "published": "2026-12-05T12:29:23+05:30",
+      "confidence": 0.8,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-05T12:33:54+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/51ac5a10_917.pdf"
+    }
+  },
+  {
+    "title": "MD(Ayurveda) Phase-II Web Options Detailed Notification 2026-27",
+    "summary": "\u0000\u0000. య\u0000.ట\u0000.ఆ\u0000. ఆ\u0000\u0000గ\u0000 \u0000జ\u0000\u0000 న \u0000శ\u0000\u0000\u0000\u0000\u0000లయం, \u0000జయ\u0000ాడ Dr. All the eligible candidates who are present in the Merit lists notified in the website on 25.11.2026 & Corrigendum dt.05.12.2026 are only eligible to exercise their options as per the seat matrix displayed on the website https://drntr.uhsap.in…",
+    "points": [
+      "Date of issue of Notification for exercising web options 05.12.2026 2.",
+      "UNIVERSITY FEE: Candidates who are allotted with a seat, have to pay Rs.10,100/- before obtaining allotment letter through payment Gateway by…",
+      "The regulations governing the same will be informed.",
+      "Instructions to Candidates: 1) The candidates who secured their AIQ-PG seats through Round-I, II & III of AACCC – PG Counselling 2026, as…"
+    ],
+    "stream": "ayush",
+    "type": "counselling",
+    "urgent": true,
+    "early": 0,
+    "deadline": 1796495340000,
+    "ref": "",
+    "pdf": "9c238083_400.pdf",
+    "pages": 2,
+    "meta": {
+      "source_url": "https://drntr.uhsap.in/index/notification/20261205122928400.pdf",
+      "published": "2026-12-05T12:29:28+05:30",
+      "confidence": 0.9,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-05T12:33:52+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/9c238083_400.pdf"
+    }
+  },
+  {
     "title": "PG (Medical) MQ 2026-27 - Notification for Online Submission of S2 & S3 documents for upgradation with a late fee for Phase-III",
     "summary": "Availability of online submission of S2(NRI/NRI Lapsed)/S3 documents (with Late fee) From 03.00 PM on 04-12-2026 Upto 10.00 PM on 06-12-2026 2.",
     "points": [

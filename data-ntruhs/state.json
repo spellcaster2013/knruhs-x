@@ -1039,6 +1039,32 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1796574600000, \"detected_at\": \"2026-12-04T14:55:26+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"f13f2f3f98\", \"points\": [\"Date of issue of Notification for exercising web options 04.12.2026 2.\", \"Exercising of web options for IN-SERVICE candidates From 03.00 PM on 04.12.2026 Up to 10.00 PM on 06.12.2026 3.\", \"G.O.Ms.No.43, dt.13-03-2013 of HM & FW (E1) Dept., Govt. of AP 2.\", \"G.O.Ms.No.88, dt.21-05-2014 of HM & FW (E1) Dept., Govt. of AP 3.\"], \"posted\": {\"app\": \"2026-12-04T14:55:35+05:30\"}, \"published_at\": \"2026-12-04T14:55:35+05:30\", \"published_day\": \"4 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261204144614330.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"NTRUHS AND SVIMS, TIRUPATI FOR THE ACADEMIC YEAR 2026-27. In continuation to this Office Notifications, dt.14-10-2026, 07-11-2026& 21-11-2026 Dr.\", \"title\": \"PG (Medical) CQ 2026-27 - Phase-III (MoP Up)&Final Web Options Notification for In-service\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-04T14:55:35+05:30"
+  },
+  "a4232e2afa": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-05T12:33:54+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.8, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"a4232e2afa\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"5 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261205122923917.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"MD(Ayurveda) Corrigendum to Final Merit List 2026-27\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-05T12:33:54+05:30"
+  },
+  "824e9fb31e": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-05T12:33:54+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.9, \"deadline\": 1796495340000, \"detected_at\": \"2026-12-05T12:33:52+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"824e9fb31e\", \"points\": [\"Date of issue of Notification for exercising web options 05.12.2026 2.\", \"UNIVERSITY FEE: Candidates who are allotted with a seat, have to pay Rs.10,100/- before obtaining allotment letter through payment Gateway by\\u2026\", \"The regulations governing the same will be informed.\", \"Instructions to Candidates: 1) The candidates who secured their AIQ-PG seats through Round-I, II & III of AACCC \\u2013 PG Counselling 2026, as\\u2026\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"5 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261205122928400.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"\\u0000\\u0000. \\u0c2f\\u0000.\\u0c1f\\u0000.\\u0c06\\u0000. \\u0c06\\u0000\\u0000\\u0c17\\u0000 \\u0000\\u0c1c\\u0000\\u0000 \\u0c28 \\u0000\\u0c36\\u0000\\u0000\\u0000\\u0000\\u0000\\u0c32\\u0c2f\\u0c02, \\u0000\\u0c1c\\u0c2f\\u0000\\u0c3e\\u0c21 Dr. All the eligible candidates who are present in the Merit lists notified in the website on 25.11.2026 & Corrigendum dt.05.12.2026 are only eligible to exercise their options as per the seat matrix displayed on the website https://drntr.uhsap.in\\u2026\", \"title\": \"MD(Ayurveda) Phase-II Web Options Detailed Notification 2026-27\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-05T12:33:54+05:30"
   }
  },
  "auto": {
@@ -1050,7 +1076,10 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796454234.2516587,
+   1796454234.2556677
+  ],
   "target_since": {
    "app": 1795534573.20719
   },
