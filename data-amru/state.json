@@ -805,6 +805,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.7, \"deadline\": 0, \"detected_at\": \"2026-12-04T17:27:09+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"a7681d96ae\", \"points\": [], \"posted\": {\"app\": \"2026-12-04T17:27:09+05:30\"}, \"published_at\": \"2026-12-04T17:27:09+05:30\", \"published_day\": \"4 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/MBBS-Phase-II-Annual-Supplementary-Examination-04-12-2026.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result Notification of MBBS Phase II University Annual & Supplementary Examination held in the month of September 2026 [Date of result: 04-12-2026]\", \"type\": \"result\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-04T17:27:09+05:30"
+  },
+  "9e46dc2f4d": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-05T12:07:15+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.73, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"9e46dc2f4d\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"5 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Merit-list-of-MDMS-Ayurveda-3rd-Round-Counselling-2026-27-merged.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"Merit list of MDMS Ayurveda 3rd Round Counselling 2026 27 merged\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-05T12:07:15+05:30"
   }
  },
  "auto": {
@@ -816,7 +829,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796452635.790258
+  ],
   "target_since": {
    "app": 1795589839.0614133
   },
