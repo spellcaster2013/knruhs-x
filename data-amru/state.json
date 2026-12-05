@@ -868,8 +868,21 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"d906b1eac1\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"5 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Retotalling-notification-of-MBBS-Phase-III-Part-I-.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result Notification of Retotalling in R/o MBBS Phase -III Part-I University Annual & Supplementary Examination held in the month of August, 2026 (Batc\", \"type\": \"result\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-05T17:06:56+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"d906b1eac1\", \"points\": [], \"posted\": {\"app\": \"2026-12-05T17:06:56+05:30\"}, \"published_at\": \"2026-12-05T17:06:56+05:30\", \"published_day\": \"5 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Retotalling-notification-of-MBBS-Phase-III-Part-I-.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result Notification of Retotalling in R/o MBBS Phase -III Part-I University Annual & Supplementary Examination held in the month of August, 2026 (Batc\", \"type\": \"result\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-05T17:06:56+05:30"
+  },
+  "c846351806": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-05T17:21:10+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"c846351806\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"5 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Provisional-Seat-vacancy-for-MD-MS-DNB-3rd-round-Counselling-2026.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Therefore, it is advised that candidates select their choices/preferences based on their choices/preference, not just on displayed seat vacancy status.\", \"title\": \"Provisional Seat vacancy for MD MS DNB 3rd round Counselling 2026\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-05T17:21:10+05:30"
   }
  },
  "auto": {
@@ -882,8 +895,8 @@
    "app"
   ],
   "log": [
-   1796467232.21488,
-   1796470616.2605233
+   1796470616.2605233,
+   1796471470.4728966
   ],
   "target_since": {
    "app": 1795589839.0614133
