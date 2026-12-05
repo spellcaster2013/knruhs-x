@@ -881,7 +881,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"c846351806\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"5 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Provisional-Seat-vacancy-for-MD-MS-DNB-3rd-round-Counselling-2026.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Therefore, it is advised that candidates select their choices/preferences based on their choices/preference, not just on displayed seat vacancy status.\", \"title\": \"Provisional Seat vacancy for MD MS DNB 3rd round Counselling 2026\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-05T17:21:10+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"c846351806\", \"points\": [], \"posted\": {\"app\": \"2026-12-05T17:21:10+05:30\"}, \"published_at\": \"2026-12-05T17:21:10+05:30\", \"published_day\": \"5 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Provisional-Seat-vacancy-for-MD-MS-DNB-3rd-round-Counselling-2026.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Therefore, it is advised that candidates select their choices/preferences based on their choices/preference, not just on displayed seat vacancy status.\", \"title\": \"Provisional Seat vacancy for MD MS DNB 3rd round Counselling 2026\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-05T17:21:10+05:30"
   }
  },
