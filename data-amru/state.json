@@ -857,6 +857,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.85, \"deadline\": 0, \"detected_at\": \"2026-12-05T16:10:32+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"d3f7f26d52\", \"points\": [], \"posted\": {\"app\": \"2026-12-05T16:10:32+05:30\"}, \"published_at\": \"2026-12-05T16:10:32+05:30\", \"published_day\": \"5 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Merit-list-of-MDMSDNB-3rd-Round-Counselling-2026-27-merged.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"Merit list of MDMSDNB 3rd Round Counselling 2026 27 merged\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-05T16:10:32+05:30"
+  },
+  "d906b1eac1": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-05T17:06:56+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"d906b1eac1\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"5 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Retotalling-notification-of-MBBS-Phase-III-Part-I-.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result Notification of Retotalling in R/o MBBS Phase -III Part-I University Annual & Supplementary Examination held in the month of August, 2026 (Batc\", \"type\": \"result\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-05T17:06:56+05:30"
   }
  },
  "auto": {
@@ -869,7 +882,8 @@
    "app"
   ],
   "log": [
-   1796467232.21488
+   1796467232.21488,
+   1796470616.2605233
   ],
   "target_since": {
    "app": 1795589839.0614133
