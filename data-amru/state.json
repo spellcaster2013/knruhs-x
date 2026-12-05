@@ -829,7 +829,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.97, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"a4bc98c982\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"5 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Provisional-seat-vacancy-for-3rd-round-PG-Ayurveda-counselling-2026-nn.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Provisional seat vacancy for 3rd round PG Ayurveda counselling 2026 nn\", \"title\": \"Provisional seat vacancy for 3rd round PG Ayurveda counselling 2026 nn\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.97, \"deadline\": 0, \"detected_at\": \"2026-12-05T14:06:13+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"a4bc98c982\", \"points\": [], \"posted\": {\"app\": \"2026-12-05T14:06:13+05:30\"}, \"published_at\": \"2026-12-05T14:06:13+05:30\", \"published_day\": \"5 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Provisional-seat-vacancy-for-3rd-round-PG-Ayurveda-counselling-2026-nn.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Provisional seat vacancy for 3rd round PG Ayurveda counselling 2026 nn\", \"title\": \"Provisional seat vacancy for 3rd round PG Ayurveda counselling 2026 nn\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-05T14:06:13+05:30"
   }
  },
