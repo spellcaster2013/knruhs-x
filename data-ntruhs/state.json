@@ -1117,6 +1117,58 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.9, \"deadline\": 1796635800000, \"detected_at\": \"2026-12-05T16:48:32+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"8d4df168a2\", \"points\": [], \"posted\": {\"app\": \"2026-12-05T16:48:50+05:30\"}, \"published_at\": \"2026-12-05T16:48:50+05:30\", \"published_day\": \"5 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261205164411743.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"MPT Provisional Merit List 2026-27\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-05T16:48:50+05:30"
+  },
+  "3e5c9adae5": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-05T18:20:17+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"3e5c9adae5\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"5 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261205181318440.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Allied and Healthcare Courses 2026-27 - Updated Final Merit Position of Applied Candidates - Vide this office notice dt 01.12.2026\", \"title\": \"Allied and Healthcare Courses 2026-27 - Updated Final Merit Position of Applied Candidates - Vide this office notice dt 01.12.2026\", \"type\": \"admission\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-05T18:20:17+05:30"
+  },
+  "b33f7c3da5": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-05T18:20:17+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.8, \"deadline\": 0, \"detected_at\": \"2026-12-05T18:18:55+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"b33f7c3da5\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"5 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261205181318441.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Allied and Healthcare Courses 2026-27 - CQ - List of Not Reported Candidates after Phase-I Counselling\", \"title\": \"Allied and Healthcare Courses 2026-27 - CQ - List of Not Reported Candidates after Phase-I Counselling\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-05T18:20:17+05:30"
+  },
+  "39409e4172": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-05T18:20:17+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-05T18:18:38+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"39409e4172\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"5 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261205181324487.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Allied and Healthcare Courses (BMLS) 2026-27 - SVU Area - Newly added College Seat Matrix\", \"title\": \"Allied and Healthcare Courses (BMLS) 2026-27 - SVU Area - Newly added College Seat Matrix\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-05T18:20:17+05:30"
+  },
+  "2cd6e1760b": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-05T18:20:17+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1796747400000, \"detected_at\": \"2026-12-05T18:18:34+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"2cd6e1760b\", \"points\": [\"SCHEDULE 1 Date of issue of Notification for exercising web options 05.12.2026 2 For Exercising of web options for eligible candidates visit\\u2026\", \"G.O.Rt.No.550, Higher Education (EC.2) Department dated.30.07.2001. c.\", \"G.O.Ms.No.42, Higher Education Department, dated. 18.05.2009. d.\", \"G.O.Rt.No.111, Higher Education (E.C) Department dated.13.08.2019.\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"5 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261205181324503.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"\\u075e .\\u0c2f\\u07e4.\\u073d.\\u0c06\\u085b \\u0c06\\u0857\\u0c17\\u0919 \\u0891\\u0709\\u0925 \\u0c28 \\u0891\\u0c36\\u091b \\u07b3\\u0891\\u0919 \\u0c32\\u0c2f\\u0c02, \\u0891\\u0c1c\\u0c2f\\u0890\\u0c21 Dr. In continuation of earlier notifications dated 17.10.2026 & 28.10.2026, the University hereby notifies the 2nd & Final Phase of web-based counselling for Admission into Allied and Healthcare Courses to fill up the vacancies after Phase-I of\\u2026\", \"title\": \"Allied and Healthcare Courses 2026-27 - CQ - Phase-II Web Options Notification\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-05T18:20:17+05:30"
   }
  },
  "auto": {
@@ -1128,7 +1180,12 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796475017.1134195,
+   1796475017.1175704,
+   1796475017.1216834,
+   1796475017.125548
+  ],
   "target_since": {
    "app": 1795534573.20719
   },
