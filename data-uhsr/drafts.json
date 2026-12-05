@@ -1,5 +1,54 @@
 [
   {
+    "title": "(RLA) result gazette of bachelor of medicine and bachelor of surgery (3rd PROF. part-2) (supplementary) EXAM. JUN.-2026",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "mbbs",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "73a16ccf_051226rlambbs3rd.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://uhsr.ac.in/sites/default/files/2026-12/051226rlambbs3rd.pdf",
+      "published": "2026-12-05T10:10:47+05:30",
+      "confidence": 0.73,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-05T10:20:14+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/73a16ccf_051226rlambbs3rd.pdf"
+    }
+  },
+  {
+    "title": "Seat Vacancy Matrix MD MS PG courses Round-3",
+    "summary": "All colleges and universities are requested to carefully review the tentative seat matrix and report any discrepancies, if identified. 2. The seat matrix is tentative and subject to change.",
+    "points": [
+      "Any additional seats or modifications will be incorporated before the seat allocation process. 3.",
+      "Candidates are advised to fill the maximum possible number of preferences."
+    ],
+    "stream": "mdms",
+    "type": "counselling",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "ec6dee41_vacancy_matrix_for_r3.pdf",
+    "pages": 6,
+    "meta": {
+      "source_url": "https://uhsr.ac.in/sites/default/files/2026-12/vacancy-matrix-for-r3.pdf",
+      "published": "2026-12-05T10:11:36+05:30",
+      "confidence": 1.0,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-05T10:20:12+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/ec6dee41_vacancy_matrix_for_r3.pdf"
+    }
+  },
+  {
     "title": "Public notice for round – 3 schedule (md/ms/dnb/diploma courses)",
     "summary": "UHSR/Acad/A-IV/2026/ 11339 Dated: 04.12.2026 PUBLIC NOTICE FOR ROUND – 3 SCHEDULE (MD/MS/DNB/DIPLOMA COURSES) Further counseling schedule will be uploaded in due course of time. 3.",
     "points": [
