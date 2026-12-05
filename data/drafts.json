@@ -12,6 +12,58 @@
     "early": 0,
     "deadline": 1796643000000,
     "ref": "",
+    "pdf": "10a323e3_Provisional_merit_list_2026_27_eligible_3.pdf",
+    "pages": 150,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PROVISIONAL-MERIT-LIST-2026-27-ELIGIBLE-3.pdf",
+      "published": "2026-12-05T23:08:52+05:30",
+      "confidence": 1.0,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-05T23:12:20+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/10a323e3_Provisional_merit_list_2026_27_eligible_3.pdf"
+    }
+  },
+  {
+    "title": "Admissions into BSC allied and health sciences including BPT and BSC MLS courses under competent authority quota for the academic year 2026-27- not el",
+    "summary": "MLS ) ADMISSIONS UNDER COMPETENT AUTHORITY QUOTA- 2026-27 PROVISIONAL MERIT LIST AFTER VERIFICATION OF UPLOADED CERTIFICATES - NOT ELIGIBLE CANDIDATES LIST 1. Any grievances with regard to the merit list/ Category can be brought to the notice immediately to the mail Id:…",
+    "points": [
+      "Documents in support of Grievances shall be uploaded/mailed along with Grievances on or before 05.00 PM on 07-12-2026 3.",
+      "Any Grievances or claims after 05.00 PM on 07-12-2026 will not be considered. 4."
+    ],
+    "stream": "allied",
+    "type": "admission",
+    "urgent": true,
+    "early": 0,
+    "deadline": 1796643000000,
+    "ref": "",
+    "pdf": "fa01487b_Provisional_merit_list_2026_27_not_eligible_3.pdf",
+    "pages": 6,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PROVISIONAL-MERIT-LIST-2026-27-NOT-ELIGIBLE-3.pdf",
+      "published": "2026-12-05T23:09:15+05:30",
+      "confidence": 1.0,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-05T23:11:42+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/fa01487b_Provisional_merit_list_2026_27_not_eligible_3.pdf"
+    }
+  },
+  {
+    "title": "Admissions into BSC allied and health sciences including BPT and BSC MLS courses under competent authority quota for the academic year 2026-27- provis",
+    "summary": "MLS ) ADMISSIONS UNDER COMPETENT AUTHORITY QUOTA- 2026-27 PROVISIONAL MERIT LIST AFTER VERIFICATION OF UPLOADED CERTIFICATES 1. Any grievances with regard to the merit list/ Category can be brought to the notice immediately to the mail Id: knrparamedadmission@gmail.com on or before 05.00 PM on…",
+    "points": [
+      "Documents in support of Grievances shall be uploaded/mailed along with Grievances on or before 05.00 PM on 07-12-2026 3.",
+      "Any Grievances or claims after 05.00 PM on 07-12-2026 will not be considered. 4."
+    ],
+    "stream": "allied",
+    "type": "admission",
+    "urgent": true,
+    "early": 0,
+    "deadline": 1796643000000,
+    "ref": "",
     "pdf": "11901626_Provisional_merit_list_2026_27_eligible_1.pdf",
     "pages": 150,
     "meta": {
