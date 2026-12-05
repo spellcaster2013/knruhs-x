@@ -1,5 +1,103 @@
 [
   {
+    "title": "MPT List of Not Eligible Candidates 2026-27",
+    "summary": "MPT List of Not Eligible Candidates 2026-27",
+    "points": [],
+    "stream": "allied",
+    "type": "admission",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "027ef5d7_430.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://drntr.uhsap.in/index/notification/20261205164057430.pdf",
+      "published": "2026-12-05T16:40:57+05:30",
+      "confidence": 1.0,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-05T16:48:50+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/027ef5d7_430.pdf"
+    }
+  },
+  {
+    "title": "MPT List of Re-Upload candidates 2026-27",
+    "summary": "Following candidates have paid the Registration Fee but have not submitted the Application by uploading the required documents. Therefore, their candidature could not be verified for Merit List.",
+    "points": [
+      "Last Date for uploading: 07.12.2026 by 03.00 P.M. failing which, their applications will not be considered. 2.",
+      "Candidates shall upload relevant documents through their respective Login IDs."
+    ],
+    "stream": "allied",
+    "type": "admission",
+    "urgent": true,
+    "early": 0,
+    "deadline": 1796668140000,
+    "ref": "",
+    "pdf": "502e9267_447.pdf",
+    "pages": 2,
+    "meta": {
+      "source_url": "https://drntr.uhsap.in/index/notification/20261205164057447.pdf",
+      "published": "2026-12-05T16:40:57+05:30",
+      "confidence": 1.0,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-05T16:48:47+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/502e9267_447.pdf"
+    }
+  },
+  {
+    "title": "MPT List of Fee paid but application not submitted 2026-27",
+    "summary": "Following candidates have paid the Registration Fee but have not submitted the Application by uploading the required documents. Therefore, their candidature could not be verified for Merit List.",
+    "points": [
+      "Last Date for uploading: 07.12.2026 by 03.00 PM failing which, their applications will not be considered. 2.",
+      "Candidates shall upload relevant documents through their respective Login IDs. 3."
+    ],
+    "stream": "allied",
+    "type": "admission",
+    "urgent": true,
+    "early": 0,
+    "deadline": 1796635800000,
+    "ref": "",
+    "pdf": "a1801655_777.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://drntr.uhsap.in/index/notification/20261205164405777.pdf",
+      "published": "2026-12-05T16:44:05+05:30",
+      "confidence": 1.0,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-05T16:48:36+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/a1801655_777.pdf"
+    }
+  },
+  {
+    "title": "MPT Provisional Merit List 2026-27",
+    "summary": "List released. Open the PDF and search for your name or roll number.",
+    "points": [],
+    "stream": "allied",
+    "type": "counselling",
+    "urgent": true,
+    "early": 0,
+    "deadline": 1796635800000,
+    "ref": "",
+    "pdf": "d9fd70ea_743.pdf",
+    "pages": 13,
+    "meta": {
+      "source_url": "https://drntr.uhsap.in/index/notification/20261205164411743.pdf",
+      "published": "2026-12-05T16:44:11+05:30",
+      "confidence": 0.9,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-05T16:48:32+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/d9fd70ea_743.pdf"
+    }
+  },
+  {
     "title": "MD(Ayurveda) Corrigendum to Final Merit List 2026-27",
     "summary": "List released. Open the PDF and search for your name or roll number.",
     "points": [],

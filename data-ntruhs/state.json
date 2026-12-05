@@ -1065,6 +1065,58 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.9, \"deadline\": 1796495340000, \"detected_at\": \"2026-12-05T12:33:52+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"824e9fb31e\", \"points\": [\"Date of issue of Notification for exercising web options 05.12.2026 2.\", \"UNIVERSITY FEE: Candidates who are allotted with a seat, have to pay Rs.10,100/- before obtaining allotment letter through payment Gateway by\\u2026\", \"The regulations governing the same will be informed.\", \"Instructions to Candidates: 1) The candidates who secured their AIQ-PG seats through Round-I, II & III of AACCC \\u2013 PG Counselling 2026, as\\u2026\"], \"posted\": {\"app\": \"2026-12-05T12:33:54+05:30\"}, \"published_at\": \"2026-12-05T12:33:54+05:30\", \"published_day\": \"5 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261205122928400.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"\\u0000\\u0000. \\u0c2f\\u0000.\\u0c1f\\u0000.\\u0c06\\u0000. \\u0c06\\u0000\\u0000\\u0c17\\u0000 \\u0000\\u0c1c\\u0000\\u0000 \\u0c28 \\u0000\\u0c36\\u0000\\u0000\\u0000\\u0000\\u0000\\u0c32\\u0c2f\\u0c02, \\u0000\\u0c1c\\u0c2f\\u0000\\u0c3e\\u0c21 Dr. All the eligible candidates who are present in the Merit lists notified in the website on 25.11.2026 & Corrigendum dt.05.12.2026 are only eligible to exercise their options as per the seat matrix displayed on the website https://drntr.uhsap.in\\u2026\", \"title\": \"MD(Ayurveda) Phase-II Web Options Detailed Notification 2026-27\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-05T12:33:54+05:30"
+  },
+  "2b4c340cc6": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-05T16:48:50+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"2b4c340cc6\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"5 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261205164057430.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"MPT List of Not Eligible Candidates 2026-27\", \"title\": \"MPT List of Not Eligible Candidates 2026-27\", \"type\": \"admission\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-05T16:48:50+05:30"
+  },
+  "4aba5ddc2a": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-05T16:48:50+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1796668140000, \"detected_at\": \"2026-12-05T16:48:47+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"4aba5ddc2a\", \"points\": [\"Last Date for uploading: 07.12.2026 by 03.00 P.M. failing which, their applications will not be considered. 2.\", \"Candidates shall upload relevant documents through their respective Login IDs.\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"5 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261205164057447.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Following candidates have paid the Registration Fee but have not submitted the Application by uploading the required documents. Therefore, their candidature could not be verified for Merit List.\", \"title\": \"MPT List of Re-Upload candidates 2026-27\", \"type\": \"admission\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-05T16:48:50+05:30"
+  },
+  "421ea1562b": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-05T16:48:50+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1796635800000, \"detected_at\": \"2026-12-05T16:48:36+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"421ea1562b\", \"points\": [\"Last Date for uploading: 07.12.2026 by 03.00 PM failing which, their applications will not be considered. 2.\", \"Candidates shall upload relevant documents through their respective Login IDs. 3.\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"5 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261205164405777.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Following candidates have paid the Registration Fee but have not submitted the Application by uploading the required documents. Therefore, their candidature could not be verified for Merit List.\", \"title\": \"MPT List of Fee paid but application not submitted 2026-27\", \"type\": \"admission\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-05T16:48:50+05:30"
+  },
+  "8d4df168a2": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-05T16:48:50+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.9, \"deadline\": 1796635800000, \"detected_at\": \"2026-12-05T16:48:32+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"8d4df168a2\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"5 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261205164411743.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"MPT Provisional Merit List 2026-27\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-05T16:48:50+05:30"
   }
  },
  "auto": {
@@ -1076,7 +1128,12 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796469530.9507666,
+   1796469530.9546888,
+   1796469530.9586828,
+   1796469530.9626315
+  ],
   "target_since": {
    "app": 1795534573.20719
   },
