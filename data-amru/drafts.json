@@ -1,5 +1,80 @@
 [
   {
+    "title": "Result Notification of B.Sc. Nursing 1stSemester Supplementary Examination Held in Oct 2026 Batch 2025",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "nursing",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "ee07994e_1st_semester_supplementary_Result_2025.pdf",
+    "pages": 5,
+    "meta": {
+      "source_url": "https://amruhp.ac.in/wp-content/uploads/2026/12/1st-semester-supplementary-Result-2025.pdf",
+      "published": "2026-12-07T16:10:47+05:30",
+      "confidence": 0.75,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-07T16:20:53+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/ee07994e_1st_semester_supplementary_Result_2025.pdf"
+    }
+  },
+  {
+    "title": "Result Notification of B.Sc. Nursing 1stSemester Irregular/Supplementary Examination Held in Oct 2026 Batch 2025",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "nursing",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "890b0e85_1st-semester-Irregular-Result_0001.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://amruhp.ac.in/wp-content/uploads/2026/12/1st-semester-Irregular-Result_0001.pdf",
+      "published": "2026-12-07T16:10:40+05:30",
+      "confidence": 0.75,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-07T16:20:50+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/890b0e85_1st-semester-Irregular-Result_0001.pdf"
+    }
+  },
+  {
+    "title": "Result Notification of B.Sc. Nursing 1stSemester Supplementary Examination Held in Oct 2026 Batch 2024",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "nursing",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "9991fa6e_1st-semester-supply-batch-2024_0001.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://amruhp.ac.in/wp-content/uploads/2026/12/1st-semester-supply-batch-2024_0001.pdf",
+      "published": "2026-12-07T16:10:38+05:30",
+      "confidence": 0.75,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-07T16:20:49+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/9991fa6e_1st-semester-supply-batch-2024_0001.pdf"
+    }
+  },
+  {
     "title": "Revised Merit list of MDMS Ayurveda 3rd Round Counselling 2026 27 merged",
     "summary": "List released. Open the PDF and search for your name or roll number.",
     "points": [],

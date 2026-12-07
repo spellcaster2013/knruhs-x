@@ -909,6 +909,45 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.73, \"deadline\": 0, \"detected_at\": \"2026-12-07T11:51:50+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"fd20abfb5a\", \"points\": [], \"posted\": {\"app\": \"2026-12-07T11:51:50+05:30\"}, \"published_at\": \"2026-12-07T11:51:50+05:30\", \"published_day\": \"7 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Revised-Merit-list-of-MDMS-Ayurveda-3rd-Round-Counselling-2026-27-merged.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"Revised Merit list of MDMS Ayurveda 3rd Round Counselling 2026 27 merged\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-07T11:51:50+05:30"
+  },
+  "e896d6e56f": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-07T16:20:53+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"e896d6e56f\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"7 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/1st-semester-supplementary-Result-2025.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result Notification of B.Sc. Nursing 1stSemester Supplementary Examination Held in Oct 2026 Batch 2025\", \"type\": \"result\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-07T16:20:53+05:30"
+  },
+  "94d31304c6": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-07T16:20:53+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-07T16:20:50+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"94d31304c6\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"7 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/1st-semester-Irregular-Result_0001.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result Notification of B.Sc. Nursing 1stSemester Irregular/Supplementary Examination Held in Oct 2026 Batch 2025\", \"type\": \"result\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-07T16:20:53+05:30"
+  },
+  "d3814da0cc": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-07T16:20:53+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-07T16:20:49+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"d3814da0cc\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"7 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/1st-semester-supply-batch-2024_0001.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result Notification of B.Sc. Nursing 1stSemester Supplementary Examination Held in Oct 2026 Batch 2024\", \"type\": \"result\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-07T16:20:53+05:30"
   }
  },
  "auto": {
@@ -920,7 +959,11 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796640653.1087484,
+   1796640653.1108496,
+   1796640653.112824
+  ],
   "target_since": {
    "app": 1795589839.0614133
   },
