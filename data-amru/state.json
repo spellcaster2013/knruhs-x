@@ -961,6 +961,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.96, \"deadline\": 0, \"detected_at\": \"2026-12-07T17:06:01+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"e03b76b2ed\", \"points\": [\"The revised schedule for seat allocation and subsequent counselling activities shall be notified separately in due course.\", \"All concerned candidates are advised to regularly visit the official University website for further updates in this regard. -sd/- COE-cum-Member\\u2026\"], \"posted\": {\"app\": \"2026-12-07T17:06:01+05:30\"}, \"published_at\": \"2026-12-07T17:06:01+05:30\", \"published_day\": \"7 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/notice-for-extension-of-schedue-3rd-round.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"AMRU/(COE)-Admission- 129/2026-27(MD/MS/DNB)- 8017 Dated: 07.12.2026 NOTICE Urgent Attention: Subject: Extension of Schedule for Online Choice Filling for 3rd Round of PG MD/MS/DNB Counselling 2026.\", \"title\": \"Extension of Schedule for Online Choice Filling for 3rd Round of PG MD/MS/DNB Counselling 2026. With reference to the Medical Counselling Committee (M\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-07T17:06:01+05:30"
+  },
+  "879d47c9d3": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-07T17:36:32+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"879d47c9d3\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"7 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/MBBS-Notice-.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Revised Schedule: Online Examination Form Filling for MBBS 3rd Phase Part-I Supplementary Exam (Dec 2026)\", \"title\": \"Revised Schedule: Online Examination Form Filling for MBBS 3rd Phase Part-I Supplementary Exam (Dec 2026)\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-07T17:36:32+05:30"
   }
  },
  "auto": {
@@ -973,7 +986,8 @@
    "app"
   ],
   "log": [
-   1796643361.567285
+   1796643361.567285,
+   1796645192.0636048
   ],
   "target_since": {
    "app": 1795589839.0614133
