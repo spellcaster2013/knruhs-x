@@ -108,6 +108,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-01T18:21:42+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\"], \"id\": \"ddf5797ce6\", \"points\": [\"U- 15024/2/2026-UGMEB(E-8390537) 01-12-2026 CIRCULAR Subject: Allocation of Compulsory Rotating Medical Internship (CRMI) Slots for Foreign\\u2026\", \"Which was circulated vide circular dated 10.03.2026 (link- https://nmc.org.in/whats-new/download/955). 2.\", \"In light of the foregoing, all State Medical Councils (SMCs)/ Directorates of Medical Education (DMEs) are hereby requested to initiate and\\u2026\", \"The allotment process shall be carried out strictly ln accordance with the applicable Rules, Regulations, Public Notices, and Circulars issued\\u2026\"], \"posted\": {\"app\": \"2026-12-01T18:21:42+05:30\"}, \"published_at\": \"2026-12-01T18:21:42+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://nmc.org.in/whats-new/download/1892\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"U-15024/2/2026-UGMEB (e-8390537) \\u092d\\u093e\\u0930\\u0924\\u092d\\u093e\\u0930\\u0924 \\u0938\\u0930\\u0915\\u093e\\u0930\\u0938\\u0930\\u0915\\u093e\\u0930 /Government of India \\u0930\\u093e\\u0007\\b\\u0940\\u092f\\u0930\\u093e\\u0007\\b\\u0940\\u092f \\u0906\\u092f\\u0941 \\u0935\\u000f\\u093e\\u0928\\u0906\\u092f\\u0941 \\u0935\\u000f\\u093e\\u0928 \\u0906\\u092f\\u094b\\u0917\\u0906\\u092f\\u094b\\u0917 / National Medical Commission (O/o Secretary) Sector-8, Dwarka New Delhi-110077 01-12-2026 Office Memorandum To i.\", \"title\": \"Allocation of Compulsory Rotatory Medical Internship (CRMI) Slots for Foreign Medical Graduates (FMGs)\", \"type\": \"counselling\", \"university\": \"national\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-01T18:21:42+05:30"
+  },
+  "96f9d57455": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-07T21:36:56+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1800383400000, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"96f9d57455\", \"points\": [\"The online application portal for Part A (Primary Application) shall remain open from 08.12.2026 at 11:59 PM to 20.01.2027 at 11:59 PM. 4.2.\", \"The last date and time for submission of Part A of the application, along with the prescribed application fee, shall be 20.01.2027 at 11:59 PM.\", \"In case the application fee has been paid by the applicant but is not credited to the NMC account, the last date and time for payment\\u2026\", \"The online application portal for Part B (Compliance to MSR and Assessment Requirements) shall be available from 20.12.2026 at 12:00 AM to\\u2026\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"7 Dec 2026\", \"slides\": [], \"source_url\": \"https://nmc.org.in/whats-new/download/1895\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"All the concerned Medical colleges/institutions and stakeholders are requested to take note of instructions indicating the complete application process in the above referred Public Notice and go through all the attachments carefully. \\u0921\\u0949. \\u0930\\u093e\\u0918\\u0935 \\u0932\\u0902\\u0917\\u0930/ Dr. Raghav Langer \\u0938\\u093f\\u091a\\u0935/ Secretary Encl : As\\u2026\", \"title\": \"Invitation of Online Application for (i) \\\"Establishment of New Post Graduate (Standalone PG) Medical Institution\\\" (ii) Starting new PG Course(s) in an\", \"type\": \"admission\", \"university\": \"national\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-07T21:36:56+05:30"
   }
  },
  "auto": {
@@ -119,7 +132,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796659616.1739516
+  ],
   "target_since": {
    "app": 1795535767.1764092
   },
