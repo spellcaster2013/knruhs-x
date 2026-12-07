@@ -439,8 +439,21 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.72, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"288c3bced4\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"7 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1796642604_cqbmSlxZ.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result of B.P.T. 3rd Year Examination July-2026\", \"type\": \"result\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.72, \"deadline\": 0, \"detected_at\": \"2026-12-07T17:05:23+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"288c3bced4\", \"points\": [], \"posted\": {\"app\": \"2026-12-07T17:05:23+05:30\"}, \"published_at\": \"2026-12-07T17:05:23+05:30\", \"published_day\": \"7 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1796642604_cqbmSlxZ.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result of B.P.T. 3rd Year Examination July-2026\", \"type\": \"result\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-07T17:05:23+05:30"
+  },
+  "15baa49e15": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-07T17:22:15+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.81, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"15baa49e15\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"7 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1796643905_owyAahqn.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Witheld (UFM) Result of B.A.M.S. 3rd Professional Examination Aug/Sep-2026 (R.No. 22210218)\", \"type\": \"result\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-07T17:22:15+05:30"
   }
  },
  "auto": {
@@ -453,7 +466,8 @@
    "app"
   ],
   "log": [
-   1796643323.2597985
+   1796643323.2597985,
+   1796644335.1189034
   ],
   "target_since": {
    "app": 1795589751.5500526
