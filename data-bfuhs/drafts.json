@@ -1,5 +1,55 @@
 [
   {
+    "title": "Date sheet of theory examinations for MBBS 2nd Prof. Session Feb/March 2027",
+    "summary": "Date sheet of theory examinations for MBBS 2nd Prof. Session Feb/March 2027",
+    "points": [],
+    "stream": "mbbs",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://bfuhs.ggsmch.org/exam-date-sheet/#bfuhs_datesheet-3761",
+      "published": "2026-12-07T12:00:00+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-07T15:05:45+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
+    "title": "Date sheet of theory examination for DM/M.Ch session Nov/Dec 2026",
+    "summary": "Date sheet of theory examination for DM/M.Ch session Nov/Dec 2026",
+    "points": [],
+    "stream": "ss",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://bfuhs.ggsmch.org/exam-date-sheet/#bfuhs_datesheet-3760",
+      "published": "2026-12-07T12:00:00+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-07T15:05:45+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
     "title": "BDS Final Prof result, ND-25 session (notification 2)",
     "summary": "BDS Final Prof result, ND-25 session (notification 2)",
     "points": [],
