@@ -530,7 +530,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"ca1e97fb91\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"7 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/exam-date-sheet/#bfuhs_datesheet-3761\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Date sheet of theory examinations for MBBS 2nd Prof. Session Feb/March 2027\", \"title\": \"Date sheet of theory examinations for MBBS 2nd Prof. Session Feb/March 2027\", \"type\": \"exam\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-07T15:05:45+05:30\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"ca1e97fb91\", \"points\": [], \"posted\": {\"app\": \"2026-12-07T15:05:45+05:30\"}, \"published_at\": \"2026-12-07T15:05:45+05:30\", \"published_day\": \"7 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/exam-date-sheet/#bfuhs_datesheet-3761\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Date sheet of theory examinations for MBBS 2nd Prof. Session Feb/March 2027\", \"title\": \"Date sheet of theory examinations for MBBS 2nd Prof. Session Feb/March 2027\", \"type\": \"exam\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-07T15:05:45+05:30"
   },
   "c73e10f84f": {
@@ -543,7 +543,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"c73e10f84f\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"7 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/exam-date-sheet/#bfuhs_datesheet-3760\", \"status\": \"published\", \"stream\": \"ss\", \"summary\": \"Date sheet of theory examination for DM/M.Ch session Nov/Dec 2026\", \"title\": \"Date sheet of theory examination for DM/M.Ch session Nov/Dec 2026\", \"type\": \"exam\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-07T15:05:45+05:30\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"c73e10f84f\", \"points\": [], \"posted\": {\"app\": \"2026-12-07T15:05:45+05:30\"}, \"published_at\": \"2026-12-07T15:05:45+05:30\", \"published_day\": \"7 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/exam-date-sheet/#bfuhs_datesheet-3760\", \"status\": \"published\", \"stream\": \"ss\", \"summary\": \"Date sheet of theory examination for DM/M.Ch session Nov/Dec 2026\", \"title\": \"Date sheet of theory examination for DM/M.Ch session Nov/Dec 2026\", \"type\": \"exam\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-07T15:05:45+05:30"
   }
  },
