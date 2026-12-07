@@ -3889,6 +3889,36 @@
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-07T16:33:30+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"988499dcb5\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-07T16:36:46+05:30\", \"instagram\": \"2026-12-07T16:37:24+05:30\", \"telegram\": \"2026-12-07T16:36:37+05:30\"}, \"published_at\": \"2026-12-07T16:36:37+05:30\", \"published_day\": \"7 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/988499dcb5/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/988499dcb5/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/988499dcb5/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/AHS-PWD-RESULTS-2026-27.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Admissions into BSC allied and health sciences including BPT and BSC MLS courses under competent authority quota for the academic year 2026-27- pwd ca\", \"title\": \"Admissions into BSC allied and health sciences including BPT and BSC MLS courses under competent authority quota for the academic year 2026-27- pwd ca\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "admin_alerted": true,
    "pushed": "2026-12-07T16:37:24+05:30"
+  },
+  "9cd7197e56": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      616,
+      617,
+      618,
+      619,
+      620
+     ],
+     "at": "2026-12-07T20:06:30+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122112911037554374",
+     "at": "2026-12-07T20:06:42+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18074368493685539",
+     "at": "2026-12-07T20:07:37+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.98, \"deadline\": 1796805000000, \"detected_at\": \"2026-12-07T20:03:22+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"9cd7197e56\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-07T20:06:42+05:30\", \"instagram\": \"\", \"telegram\": \"2026-12-07T20:06:30+05:30\"}, \"published_at\": \"2026-12-07T20:06:30+05:30\", \"published_day\": \"7 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/9cd7197e56/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/9cd7197e56/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/9cd7197e56/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/9cd7197e56/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/9cd7197e56/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-CQ-College_Wise_P1_DEC-7-2026.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"PG ayush admissions under competent authority quota for the A.Y. 2026-27 - final allotments in first phase of counselling\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2026-12-07T20:07:37+05:30"
   }
  },
  "auto": {
@@ -3902,7 +3932,9 @@
    "facebook",
    "instagram"
   ],
-  "log": [],
+  "log": [
+   1796654187.0335052
+  ],
   "all": true,
   "target_since": {
    "telegram": 0,
