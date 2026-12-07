@@ -556,7 +556,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"b388a571a8\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"7 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5054\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"BSc Nursing (Post Basic) 2nd Year result, ND-25 session (notification 10)\", \"title\": \"BSc Nursing (Post Basic) 2nd Year result, ND-25 session (notification 10)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-07T16:19:36+05:30\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"b388a571a8\", \"points\": [], \"posted\": {\"app\": \"2026-12-07T16:19:36+05:30\"}, \"published_at\": \"2026-12-07T16:19:36+05:30\", \"published_day\": \"7 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5054\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"BSc Nursing (Post Basic) 2nd Year result, ND-25 session (notification 10)\", \"title\": \"BSc Nursing (Post Basic) 2nd Year result, ND-25 session (notification 10)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-07T16:19:36+05:30"
   }
  },

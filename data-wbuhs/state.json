@@ -571,6 +571,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.71, \"deadline\": 0, \"detected_at\": \"2026-12-06T14:05:02+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"28544e4abb\", \"points\": [], \"posted\": {\"app\": \"2026-12-06T14:05:02+05:30\"}, \"published_at\": \"2026-12-06T14:05:02+05:30\", \"published_day\": \"6 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/ScrutinyResult_PG.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Scrutiny Result of PG Degree/Diploma August \\u2013 September, 2026 Examination\", \"type\": \"result\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-06T14:05:02+05:30"
+  },
+  "4d66d8fd20": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-07T16:39:08+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"4d66d8fd20\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"7 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-B.Sc-Nursing-4th-Sem-January2027-Exam.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Schedule of B.Sc Nursing 4th Semester January,2027 Examination\", \"title\": \"Schedule of B.Sc Nursing 4th Semester January,2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-07T16:39:08+05:30"
   }
  },
  "auto": {
@@ -582,7 +595,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796641748.8725038
+  ],
   "target_since": {
    "app": 1795586684.093776
   },
