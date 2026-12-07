@@ -582,7 +582,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"4d66d8fd20\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"7 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-B.Sc-Nursing-4th-Sem-January2027-Exam.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Schedule of B.Sc Nursing 4th Semester January,2027 Examination\", \"title\": \"Schedule of B.Sc Nursing 4th Semester January,2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-07T16:39:08+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"4d66d8fd20\", \"points\": [], \"posted\": {\"app\": \"2026-12-07T16:39:08+05:30\"}, \"published_at\": \"2026-12-07T16:39:08+05:30\", \"published_day\": \"7 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-B.Sc-Nursing-4th-Sem-January2027-Exam.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Schedule of B.Sc Nursing 4th Semester January,2027 Examination\", \"title\": \"Schedule of B.Sc Nursing 4th Semester January,2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-07T16:39:08+05:30"
   }
  },
