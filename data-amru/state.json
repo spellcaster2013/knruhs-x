@@ -972,7 +972,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"879d47c9d3\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"7 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/MBBS-Notice-.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Revised Schedule: Online Examination Form Filling for MBBS 3rd Phase Part-I Supplementary Exam (Dec 2026)\", \"title\": \"Revised Schedule: Online Examination Form Filling for MBBS 3rd Phase Part-I Supplementary Exam (Dec 2026)\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-07T17:36:32+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"879d47c9d3\", \"points\": [], \"posted\": {\"app\": \"2026-12-07T17:36:32+05:30\"}, \"published_at\": \"2026-12-07T17:36:32+05:30\", \"published_day\": \"7 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/MBBS-Notice-.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Revised Schedule: Online Examination Form Filling for MBBS 3rd Phase Part-I Supplementary Exam (Dec 2026)\", \"title\": \"Revised Schedule: Online Examination Form Filling for MBBS 3rd Phase Part-I Supplementary Exam (Dec 2026)\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-07T17:36:32+05:30"
   }
  },
