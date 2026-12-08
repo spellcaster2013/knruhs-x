@@ -454,6 +454,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.81, \"deadline\": 0, \"detected_at\": \"2026-12-07T17:22:15+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"15baa49e15\", \"points\": [], \"posted\": {\"app\": \"2026-12-07T17:22:15+05:30\"}, \"published_at\": \"2026-12-07T17:22:15+05:30\", \"published_day\": \"7 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1796643905_owyAahqn.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Witheld (UFM) Result of B.A.M.S. 3rd Professional Examination Aug/Sep-2026 (R.No. 22210218)\", \"type\": \"result\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-07T17:22:15+05:30"
+  },
+  "27f1c19cdf": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-08T17:12:09+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.68, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"27f1c19cdf\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"8 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1796729762_t4EubDoN.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result of Retotaling M.B.B.S. Second (2nd) Year Examination Aug/Sep-2026\", \"type\": \"result\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-08T17:12:09+05:30"
   }
  },
  "auto": {
@@ -465,7 +478,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796730129.9779646
+  ],
   "target_since": {
    "app": 1795589751.5500526
   },

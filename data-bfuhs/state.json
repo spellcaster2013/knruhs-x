@@ -647,8 +647,47 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"0b5292fa93\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"8 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5060\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"PG Medical Final Year result, ND-26 session (notification 5)\", \"title\": \"PG Medical Final Year result, ND-26 session (notification 5)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-08T16:51:17+05:30\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"0b5292fa93\", \"points\": [], \"posted\": {\"app\": \"2026-12-08T16:51:17+05:30\"}, \"published_at\": \"2026-12-08T16:51:17+05:30\", \"published_day\": \"8 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5060\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"PG Medical Final Year result, ND-26 session (notification 5)\", \"title\": \"PG Medical Final Year result, ND-26 session (notification 5)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-08T16:51:17+05:30"
+  },
+  "06108ec3e5": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-08T17:11:40+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"06108ec3e5\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"8 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5059\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"BSc Nursing 3rd Year result, ND-25 session\", \"title\": \"BSc Nursing 3rd Year result, ND-25 session\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-08T17:11:40+05:30"
+  },
+  "9f10465c17": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-08T17:11:40+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"9f10465c17\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"8 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5058\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"BSc Nursing 2nd Year result, ND-25 session\", \"title\": \"BSc Nursing 2nd Year result, ND-25 session\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-08T17:11:40+05:30"
+  },
+  "c8873c4a0c": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-08T17:11:40+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"c8873c4a0c\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"8 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5057\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"BSc Nursing 1st Year result, ND-25 session\", \"title\": \"BSc Nursing 1st Year result, ND-25 session\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-08T17:11:40+05:30"
   }
  },
  "auto": {
@@ -661,9 +700,11 @@
    "app"
   ],
   "log": [
-   1796726151.341465,
    1796727058.2226439,
-   1796728877.0875707
+   1796728877.0875707,
+   1796730100.617813,
+   1796730100.6200044,
+   1796730100.6222308
   ],
   "target_since": {
    "app": 1795588135.1644757
