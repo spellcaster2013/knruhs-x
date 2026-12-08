@@ -4096,6 +4096,36 @@
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-08T13:03:16+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"373811d597\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-08T13:06:40+05:30\", \"instagram\": \"2026-12-08T13:07:36+05:30\", \"telegram\": \"2026-12-08T13:06:29+05:30\"}, \"published_at\": \"2026-12-08T13:06:29+05:30\", \"published_day\": \"8 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/373811d597/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/373811d597/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/373811d597/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/373811d597/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/373811d597/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-NOTIFICATION-FOR-BSC-NURSING-NEW-REGULATIONS-FIFTH-SEMESTER-SUPPLEMENTARY-EXAMINATIONS-JANUARY-2027.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Notification for BSC nursing (new regulations) fifth semester supplementary examinations - january 2027\", \"title\": \"Notification for BSC nursing (new regulations) fifth semester supplementary examinations - january 2027\", \"type\": \"exam\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "admin_alerted": true,
    "pushed": "2026-12-08T13:09:47+05:30"
+  },
+  "e46b546d1e": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      648,
+      649,
+      650,
+      651,
+      652
+     ],
+     "at": "2026-12-08T14:21:21+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122113243251554374",
+     "at": "2026-12-08T14:21:33+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18125063504083755",
+     "at": "2026-12-08T14:22:34+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.98, \"deadline\": 1796805000000, \"detected_at\": \"2026-12-08T14:18:13+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"e46b546d1e\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-08T14:21:33+05:30\", \"instagram\": \"\", \"telegram\": \"2026-12-08T14:21:21+05:30\"}, \"published_at\": \"2026-12-08T14:21:21+05:30\", \"published_day\": \"8 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/e46b546d1e/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/e46b546d1e/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/e46b546d1e/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/e46b546d1e/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/e46b546d1e/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-CQ-College_Wise_P1_DEC-7-2026-1.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"PG ayush admissions under competent authority quota for the A.Y. 2026-27 - final allotments in first phase of counselling\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2026-12-08T14:22:34+05:30"
   }
  },
  "auto": {
@@ -4110,9 +4140,7 @@
    "instagram"
   ],
   "log": [
-   1796715386.0220919,
-   1796715456.338715,
-   1796715517.83938
+   1796719878.023128
   ],
   "all": true,
   "target_since": {
