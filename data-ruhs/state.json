@@ -259,6 +259,58 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-07T10:19:08+05:30\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"a065fbe1cb\", \"points\": [], \"posted\": {\"app\": \"2026-12-07T10:19:08+05:30\"}, \"published_at\": \"2026-12-07T10:19:08+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://old.ruhsraj.org/cms/uploads/2026/12/Time_Table_of_B_Pharmacy_New_Scheme_I_Semester_Exam_February_2026_Signed_3981.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Time Table of BPharmacy New Scheme I Semester Exam February 2026\", \"title\": \"Time Table of BPharmacy New Scheme I Semester Exam February 2026\", \"type\": \"exam\", \"university\": \"ruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-07T10:19:08+05:30"
+  },
+  "92b8e542fe": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-08T12:52:43+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"92b8e542fe\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://old.ruhsraj.org/cms/uploads/2026/12/BSC_NURSING_I_SEM_TO_VIII_SEM_EXAM_FEB._2027_2716.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Time table BSC nursing i sem to viii sem exam FEB. 2027\", \"title\": \"Time table BSC nursing i sem to viii sem exam FEB. 2027\", \"type\": \"exam\", \"university\": \"ruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-08T12:52:43+05:30"
+  },
+  "5b4bb42449": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-08T12:52:43+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"link-only\"], \"id\": \"5b4bb42449\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://old.ruhsraj.org/cms/uploads/2026/12/PBBSC_PRE_AND_FINAL_SUPP._EXAM_FEB._2027_4071.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Time table PBBSC pre and final (supp.) exam FEB. 2027\", \"title\": \"Time table PBBSC pre and final (supp.) exam FEB. 2027\", \"type\": \"exam\", \"university\": \"ruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-08T12:52:43+05:30"
+  },
+  "ec4a2b3d95": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-08T12:52:43+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"ec4a2b3d95\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://old.ruhsraj.org/cms/uploads/2026/12/BSC_NURSING_PART_I_TO_PART_IV_SUPP._FEB._2027_6396.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Time table BSC nursing part - i to part-iv (supp.) FEB. 2027\", \"title\": \"Time table BSC nursing part - i to part-iv (supp.) FEB. 2027\", \"type\": \"exam\", \"university\": \"ruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-08T12:52:43+05:30"
+  },
+  "7657483db0": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-08T12:52:43+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"7657483db0\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://old.ruhsraj.org/cms/uploads/2026/12/MSC_NURSING_PRE_AND_FINAL_SUPP._EXAM_FEB.2027_1347.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Time table MSC nursing pre and final (supp.) exam feb 2027\", \"title\": \"Time table MSC nursing pre and final (supp.) exam feb 2027\", \"type\": \"exam\", \"university\": \"ruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-08T12:52:43+05:30"
   }
  },
  "auto": {
@@ -270,7 +322,12 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796714563.4037623,
+   1796714563.4045603,
+   1796714563.4053693,
+   1796714563.4061947
+  ],
   "target_since": {
    "app": 1795585631.6630006
   },

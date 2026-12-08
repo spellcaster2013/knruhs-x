@@ -1,5 +1,106 @@
 [
   {
+    "title": "Time table BSC nursing i sem to viii sem exam FEB. 2027",
+    "summary": "Time table BSC nursing i sem to viii sem exam FEB. 2027",
+    "points": [],
+    "stream": "nursing",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://old.ruhsraj.org/cms/uploads/2026/12/BSC_NURSING_I_SEM_TO_VIII_SEM_EXAM_FEB._2027_2716.pdf",
+      "published": "2026-12-01T12:00:00+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-08T12:52:43+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
+    "title": "Time table PBBSC pre and final (supp.) exam FEB. 2027",
+    "summary": "Time table PBBSC pre and final (supp.) exam FEB. 2027",
+    "points": [],
+    "stream": "general",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://old.ruhsraj.org/cms/uploads/2026/12/PBBSC_PRE_AND_FINAL_SUPP._EXAM_FEB._2027_4071.pdf",
+      "published": "2026-12-01T12:00:00+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "stream-unsure",
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-08T12:52:43+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
+    "title": "Time table BSC nursing part - i to part-iv (supp.) FEB. 2027",
+    "summary": "Time table BSC nursing part - i to part-iv (supp.) FEB. 2027",
+    "points": [],
+    "stream": "nursing",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://old.ruhsraj.org/cms/uploads/2026/12/BSC_NURSING_PART_I_TO_PART_IV_SUPP._FEB._2027_6396.pdf",
+      "published": "2026-12-01T12:00:00+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-08T12:52:43+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
+    "title": "Time table MSC nursing pre and final (supp.) exam feb 2027",
+    "summary": "Time table MSC nursing pre and final (supp.) exam feb 2027",
+    "points": [],
+    "stream": "nursing",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://old.ruhsraj.org/cms/uploads/2026/12/MSC_NURSING_PRE_AND_FINAL_SUPP._EXAM_FEB.2027_1347.pdf",
+      "published": "2026-12-01T12:00:00+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-08T12:52:43+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
     "title": "Time Table of BPharmacy New Scheme I Semester Exam February 2026",
     "summary": "Time Table of BPharmacy New Scheme I Semester Exam February 2026",
     "points": [],
