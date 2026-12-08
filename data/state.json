@@ -4006,6 +4006,96 @@
    "fs_sig": "{\"confidence\": 0.76, \"deadline\": 1796891400000, \"detected_at\": \"2026-12-08T12:47:24+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"266ba0b45d\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-08T12:50:41+05:30\", \"instagram\": \"2026-12-08T12:51:30+05:30\", \"telegram\": \"2026-12-08T12:50:32+05:30\"}, \"published_at\": \"2026-12-08T12:50:32+05:30\", \"published_day\": \"8 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/266ba0b45d/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/266ba0b45d/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/266ba0b45d/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/266ba0b45d/slide-4.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-AYUSH-MQ-College_Wise_P1.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"MD homoeopathy course admissions under management quota for the academic year 2026-27-college wise allotment list in first phase of counselling\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "admin_alerted": true,
    "pushed": "2026-12-08T12:51:31+05:30"
+  },
+  "ed0cf00e28": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      643,
+      644,
+      645,
+      646,
+      647
+     ],
+     "at": "2026-12-08T13:08:40+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122113224255554374",
+     "at": "2026-12-08T13:08:51+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18399873679163991",
+     "at": "2026-12-08T13:09:45+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-08T13:03:21+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"ed0cf00e28\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-08T13:08:51+05:30\", \"instagram\": \"2026-12-08T13:09:45+05:30\", \"telegram\": \"2026-12-08T13:08:40+05:30\"}, \"published_at\": \"2026-12-08T13:08:40+05:30\", \"published_day\": \"8 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ed0cf00e28/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ed0cf00e28/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ed0cf00e28/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ed0cf00e28/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ed0cf00e28/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-NOTIFICATION-FOR-BSC-NURSING-NEW-REGULATIONS-THIRD-SEMESTER-SUPPLEMENTARY-EXAMINATIONS-JANUARY-2027.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Notification for BSC nursing (new regulations) third semester supplementary examinations - january 2027\", \"title\": \"Notification for BSC nursing (new regulations) third semester supplementary examinations - january 2027\", \"type\": \"exam\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-08T13:09:47+05:30"
+  },
+  "a2e9c823bb": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      638,
+      639,
+      640,
+      641,
+      642
+     ],
+     "at": "2026-12-08T13:07:38+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122113223013554374",
+     "at": "2026-12-08T13:07:49+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "17963169471016252",
+     "at": "2026-12-08T13:08:37+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-08T13:03:19+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"a2e9c823bb\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-08T13:07:49+05:30\", \"instagram\": \"2026-12-08T13:08:37+05:30\", \"telegram\": \"2026-12-08T13:07:38+05:30\"}, \"published_at\": \"2026-12-08T13:07:38+05:30\", \"published_day\": \"8 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a2e9c823bb/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a2e9c823bb/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a2e9c823bb/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a2e9c823bb/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a2e9c823bb/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-NOTIFICATION-FOR-BSC-NURSING-NEW-REGULATIONS-FOURTH-SEMESTER-REGULAR-EXAMINATIONS-JANUARY-2027.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Notification for BSC nursing (new regulations) fourth semester regular examinations - january 2027\", \"title\": \"Notification for BSC nursing (new regulations) fourth semester regular examinations - january 2027\", \"type\": \"exam\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-08T13:09:47+05:30"
+  },
+  "373811d597": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      633,
+      634,
+      635,
+      636,
+      637
+     ],
+     "at": "2026-12-08T13:06:29+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122113221969554374",
+     "at": "2026-12-08T13:06:40+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18123668882583253",
+     "at": "2026-12-08T13:07:36+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-08T13:03:16+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"373811d597\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-08T13:06:40+05:30\", \"instagram\": \"2026-12-08T13:07:36+05:30\", \"telegram\": \"2026-12-08T13:06:29+05:30\"}, \"published_at\": \"2026-12-08T13:06:29+05:30\", \"published_day\": \"8 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/373811d597/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/373811d597/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/373811d597/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/373811d597/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/373811d597/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-NOTIFICATION-FOR-BSC-NURSING-NEW-REGULATIONS-FIFTH-SEMESTER-SUPPLEMENTARY-EXAMINATIONS-JANUARY-2027.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Notification for BSC nursing (new regulations) fifth semester supplementary examinations - january 2027\", \"title\": \"Notification for BSC nursing (new regulations) fifth semester supplementary examinations - january 2027\", \"type\": \"exam\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-08T13:09:47+05:30"
   }
  },
  "auto": {
@@ -4022,7 +4112,10 @@
   "log": [
    1796713600.021694,
    1796713669.225041,
-   1796714429.0144892
+   1796714429.0144892,
+   1796715386.0220919,
+   1796715456.338715,
+   1796715517.83938
   ],
   "all": true,
   "target_since": {
