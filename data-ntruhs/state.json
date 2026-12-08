@@ -1169,6 +1169,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1796747400000, \"detected_at\": \"2026-12-05T18:18:34+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"2cd6e1760b\", \"points\": [\"SCHEDULE 1 Date of issue of Notification for exercising web options 05.12.2026 2 For Exercising of web options for eligible candidates visit\\u2026\", \"G.O.Rt.No.550, Higher Education (EC.2) Department dated.30.07.2001. c.\", \"G.O.Ms.No.42, Higher Education Department, dated. 18.05.2009. d.\", \"G.O.Rt.No.111, Higher Education (E.C) Department dated.13.08.2019.\"], \"posted\": {\"app\": \"2026-12-05T18:20:17+05:30\"}, \"published_at\": \"2026-12-05T18:20:17+05:30\", \"published_day\": \"5 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261205181324503.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"\\u075e .\\u0c2f\\u07e4.\\u073d.\\u0c06\\u085b \\u0c06\\u0857\\u0c17\\u0919 \\u0891\\u0709\\u0925 \\u0c28 \\u0891\\u0c36\\u091b \\u07b3\\u0891\\u0919 \\u0c32\\u0c2f\\u0c02, \\u0891\\u0c1c\\u0c2f\\u0890\\u0c21 Dr. In continuation of earlier notifications dated 17.10.2026 & 28.10.2026, the University hereby notifies the 2nd & Final Phase of web-based counselling for Admission into Allied and Healthcare Courses to fill up the vacancies after Phase-I of\\u2026\", \"title\": \"Allied and Healthcare Courses 2026-27 - CQ - Phase-II Web Options Notification\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-05T18:20:17+05:30"
+  },
+  "87f70350b8": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-08T15:03:48+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"87f70350b8\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"8 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261208145902793.pdf\", \"status\": \"published\", \"stream\": \"jobs\", \"summary\": \"WEBNOTE for Date of Joining of the Computer Operator /Data Entry Operators /System Administrators on Outsourcing basis\", \"title\": \"WEBNOTE for Date of Joining of the Computer Operator /Data Entry Operators /System Administrators on Outsourcing basis\", \"type\": \"recruitment\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-08T15:03:48+05:30"
   }
  },
  "auto": {
@@ -1180,7 +1193,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796722428.7266262
+  ],
   "target_since": {
    "app": 1795534573.20719
   },
