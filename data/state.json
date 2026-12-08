@@ -4297,9 +4297,67 @@
    "errors": {
     "telegram": "network error: <urlopen error [Errno 104] Connection reset by peer>"
    },
-   "fs_sig": "{\"confidence\": 0.68, \"deadline\": 0, \"detected_at\": \"2026-12-08T17:48:56+05:30\", \"errors\": {\"telegram\": \"network error: <urlopen error [Errno 104] Connection reset by peer>\"}, \"flags\": [], \"id\": \"1833261aa9\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-08T17:52:11+05:30\", \"instagram\": \"\"}, \"published_at\": \"2026-12-08T17:52:11+05:30\", \"published_day\": \"8 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/1833261aa9/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/1833261aa9/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/1833261aa9/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/md-homoeo-second-phase-vacant-seats.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"MD homoeopathy course admissions under all india quota for the academic year 2026-27-list of vacant seats for second phase\", \"title\": \"MD homoeopathy course admissions under all india quota for the academic year 2026-27-list of vacant seats for second phase\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.68, \"deadline\": 0, \"detected_at\": \"2026-12-08T17:48:56+05:30\", \"errors\": {\"telegram\": \"network error: <urlopen error [Errno 104] Connection reset by peer>\"}, \"flags\": [], \"id\": \"1833261aa9\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-08T17:52:11+05:30\", \"instagram\": \"2026-12-08T17:52:50+05:30\"}, \"published_at\": \"2026-12-08T17:52:11+05:30\", \"published_day\": \"8 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/1833261aa9/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/1833261aa9/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/1833261aa9/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/md-homoeo-second-phase-vacant-seats.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"MD homoeopathy course admissions under all india quota for the academic year 2026-27-list of vacant seats for second phase\", \"title\": \"MD homoeopathy course admissions under all india quota for the academic year 2026-27-list of vacant seats for second phase\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "admin_alerted": true,
    "pushed": "2026-12-08T17:52:50+05:30"
+  },
+  "e084dca53f": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      686,
+      687,
+      688
+     ],
+     "at": "2026-12-08T18:08:12+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122113328601554374",
+     "at": "2026-12-08T18:08:20+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18085442450364401",
+     "at": "2026-12-08T18:08:57+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-08T18:03:50+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"e084dca53f\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-08T18:08:20+05:30\", \"instagram\": \"2026-12-08T18:08:57+05:30\", \"telegram\": \"2026-12-08T18:08:12+05:30\"}, \"published_at\": \"2026-12-08T18:08:12+05:30\", \"published_day\": \"8 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/e084dca53f/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/e084dca53f/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/e084dca53f/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/TS_PG_Ayush_2026_AIQ_Not_reported_08-12-2026.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"MD homoeopathy course admissions under all india quota for the academic year 2026-27-list of not reported candidates in phase one\", \"title\": \"MD homoeopathy course admissions under all india quota for the academic year 2026-27-list of not reported candidates in phase one\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-08T18:08:58+05:30"
+  },
+  "91e1d0d772": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      681,
+      682,
+      683,
+      684,
+      685
+     ],
+     "at": "2026-12-08T18:06:59+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122113327629554374",
+     "at": "2026-12-08T18:07:10+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "17938712223147906",
+     "at": "2026-12-08T18:08:09+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-08T18:03:49+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"91e1d0d772\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-08T18:07:10+05:30\", \"instagram\": \"2026-12-08T18:08:09+05:30\", \"telegram\": \"2026-12-08T18:06:59+05:30\"}, \"published_at\": \"2026-12-08T18:06:59+05:30\", \"published_day\": \"8 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/91e1d0d772/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/91e1d0d772/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/91e1d0d772/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/91e1d0d772/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/91e1d0d772/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/AHS-SEAT-MATRIX-2026-27.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Admissions into BSC allied and health sciences including BPT and BSC MLS courses under competent authority quota for the academic year 2026-27- seat m\", \"title\": \"Admissions into BSC allied and health sciences including BPT and BSC MLS courses under competent authority quota for the academic year 2026-27- seat m\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-08T18:08:58+05:30"
   }
  },
  "auto": {
@@ -4318,7 +4376,9 @@
    1796730713.036895,
    1796730784.3257225,
    1796731620.0164855,
-   1796732521.034744
+   1796732521.034744,
+   1796733415.0235727,
+   1796733490.0012784
   ],
   "all": true,
   "target_since": {
