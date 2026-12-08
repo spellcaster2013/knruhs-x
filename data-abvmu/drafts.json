@@ -1,5 +1,30 @@
 [
   {
+    "title": "Enrollment Fee Notice for MD/MS Batch 2025",
+    "summary": "Enrollment Fee Notice for MD/MS Batch 2025",
+    "points": [],
+    "stream": "mdms",
+    "type": "circular",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "465ccc7e_letter_no_21582.pdf",
+    "pages": 2,
+    "meta": {
+      "source_url": "https://abvmuup.edu.in/downloads/letter_no_21582.pdf",
+      "published": "2026-12-08T14:37:38+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-08T14:53:41+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/465ccc7e_letter_no_21582.pdf"
+    }
+  },
+  {
     "title": "Fee Notice Regarding B.Sc Nursing 7th Semester Supplementary Exam Batch - 2021 & 2022",
     "summary": "Fee Notice Regarding B.Sc Nursing 7th Semester Supplementary Exam Batch - 2021 & 2022",
     "points": [],
