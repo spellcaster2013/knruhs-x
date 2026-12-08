@@ -4156,6 +4156,38 @@
    "fs_sig": "{\"confidence\": 0.65, \"deadline\": 0, \"detected_at\": \"2026-12-08T16:33:11+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"e8355f7913\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-08T16:36:30+05:30\", \"instagram\": \"2026-12-08T16:37:29+05:30\", \"telegram\": \"2026-12-08T16:36:18+05:30\"}, \"published_at\": \"2026-12-08T16:36:18+05:30\", \"published_day\": \"8 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/e8355f7913/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/e8355f7913/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/e8355f7913/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/e8355f7913/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/e8355f7913/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-MD-HOMOEO-PART-I-NEW-REGULATIONS-EXAMINATIONS-OCTOBER-2026-BACKLOG-CANDIDATES.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Examinations results of MD homoeo part i new regulations examinations october 2026 backlog candidates\", \"type\": \"result\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "admin_alerted": true,
    "pushed": "2026-12-08T16:37:29+05:30"
+  },
+  "4535a1358e": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      658,
+      659,
+      660,
+      661,
+      662,
+      663,
+      664
+     ],
+     "at": "2026-12-08T17:07:12+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122113295013554374",
+     "at": "2026-12-08T17:07:28+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18134051926869735",
+     "at": "2026-12-08T17:08:40+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.78, \"deadline\": 1796840940000, \"detected_at\": \"2026-12-08T17:03:58+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"4535a1358e\", \"points\": [\"Ministry of AYUSH Guidelines dated:03.11.2026 for allotment of AIQ PG seats in Private ASU & H Institutes shall be followed for admission. a) All\\u2026\", \"Candidates domicile certificate is not required for allotment of All India Quota seats in Private AYUSH colleges. b) Passing marks for eligibility\\u2026\", \"Undertaking in the form of affidavit shall be submitted at the time of admission by the candidates stating that the submitted certificates are\\u2026\", \"UNIVERSITY FEE: Allotted Candidates have to pay University fee of Rs. 15000/- (Rupees Fifteen Thousand only ) for through payment Gateway by using\\u2026\"], \"posted\": {\"facebook\": \"2026-12-08T17:07:28+05:30\", \"instagram\": \"2026-12-08T17:08:40+05:30\", \"telegram\": \"2026-12-08T17:07:12+05:30\"}, \"published_at\": \"2026-12-08T17:07:12+05:30\", \"published_day\": \"8 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/4535a1358e/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/4535a1358e/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/4535a1358e/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/4535a1358e/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/4535a1358e/slide-5.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/4535a1358e/slide-6.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AYUSH-AIQ-second-PHASE-WEBOPTIONS-NOTIFICATION-2026-27.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Candidates selected under All India Quota in the counseling conducted by KNRUHS for PG Homoeo courses at Private Homoeopathic Colleges are permitted to leave /surrender the seat till the last date of free exit to be notified by KNRUHS on website with forfeiture of the University and College fee.\\u2026\", \"title\": \"MD homoeopathy course admissions under all india quota for the academic year 2026-27-notification for exercising web options second phase of web couns\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2026-12-08T17:08:41+05:30"
   }
  },
  "auto": {
@@ -4170,7 +4202,8 @@
    "instagram"
   ],
   "log": [
-   1796727976.0157325
+   1796727976.0157325,
+   1796729823.0296426
   ],
   "all": true,
   "target_since": {
