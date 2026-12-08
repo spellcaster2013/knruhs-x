@@ -621,8 +621,21 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.25, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"link-only\"], \"id\": \"44f854a502\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"8 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/exam-date-sheet/#bfuhs_datesheet-3762\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Regarding submission of examination forms for the session May-June 2026 & pending fee/results\", \"title\": \"Regarding submission of examination forms for the session May-June 2026 & pending fee/results\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.25, \"deadline\": 0, \"detected_at\": \"2026-12-08T16:05:51+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"link-only\"], \"id\": \"44f854a502\", \"points\": [], \"posted\": {\"app\": \"2026-12-08T16:05:51+05:30\"}, \"published_at\": \"2026-12-08T16:05:51+05:30\", \"published_day\": \"8 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/exam-date-sheet/#bfuhs_datesheet-3762\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Regarding submission of examination forms for the session May-June 2026 & pending fee/results\", \"title\": \"Regarding submission of examination forms for the session May-June 2026 & pending fee/results\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-08T16:05:51+05:30"
+  },
+  "f1feca5b81": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-08T16:20:58+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"f1feca5b81\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"7 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5056\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"BSc Nursing (new scheme) 4th Semester result, ND-25 session\", \"title\": \"BSc Nursing (new scheme) 4th Semester result, ND-25 session\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-08T16:20:58+05:30"
   }
  },
  "auto": {
@@ -635,7 +648,8 @@
    "app"
   ],
   "log": [
-   1796726151.341465
+   1796726151.341465,
+   1796727058.2226439
   ],
   "target_since": {
    "app": 1795588135.1644757
