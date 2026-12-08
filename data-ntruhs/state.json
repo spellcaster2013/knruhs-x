@@ -1182,6 +1182,71 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-08T15:03:48+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"87f70350b8\", \"points\": [], \"posted\": {\"app\": \"2026-12-08T15:03:48+05:30\"}, \"published_at\": \"2026-12-08T15:03:48+05:30\", \"published_day\": \"8 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261208145902793.pdf\", \"status\": \"published\", \"stream\": \"jobs\", \"summary\": \"WEBNOTE for Date of Joining of the Computer Operator /Data Entry Operators /System Administrators on Outsourcing basis\", \"title\": \"WEBNOTE for Date of Joining of the Computer Operator /Data Entry Operators /System Administrators on Outsourcing basis\", \"type\": \"recruitment\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-08T15:03:48+05:30"
+  },
+  "c54db6156e": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-08T19:05:26+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"c54db6156e\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"8 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261208185735747.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"S.No Registration ID Name of the Candidate Gender 1 PG26CQ15000187 ZIYAD FARUQI MALE 2 PG26CQ15000296 APURBA DORA FEMALE Dr.\", \"title\": \"MPT 2026-27 List of Fee paid but application not submitted\", \"type\": \"admission\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-08T19:05:26+05:30"
+  },
+  "9abad2e897": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-08T19:05:26+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-08T19:05:24+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"9abad2e897\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"8 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261208185735748.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"S.No Registration ID Name of the Candidate MPT RankMPT ScoreGender Local Area Category Remarks 1 PG26CQ15000286 AMRITA DORA 195 51 FEMALE APNL with AP Domicile OC Not provided 10 yrs local status2 PG26CQ15000288 MANKALI BHARGAVI 85 59 FEMALE APNL with AP Domicile OC Not provided 10 yrs local\\u2026\", \"title\": \"MPT 2026-27 List of Not Eligible Candidates\", \"type\": \"admission\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-08T19:05:26+05:30"
+  },
+  "90a9a79562": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-08T19:05:26+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-08T19:05:22+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"90a9a79562\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"8 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261208185735763.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"MPT 2026-27 List of Re-Upload Candidates\", \"title\": \"MPT 2026-27 List of Re-Upload Candidates\", \"type\": \"admission\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-08T19:05:26+05:30"
+  },
+  "e690e3a7ee": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-08T19:05:26+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-08T19:05:20+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"e690e3a7ee\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"8 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261208185743480.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"MPT 2026-27 Final Merit list\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-08T19:05:26+05:30"
+  },
+  "64a6b5c609": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-08T19:05:26+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1797013740000, \"detected_at\": \"2026-12-08T19:05:17+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"64a6b5c609\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"8 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261208185757027.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"MD(Ayurveda) Phase-II College Wise Allotments 2026-27\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-08T19:05:26+05:30"
   }
  },
  "auto": {
@@ -1193,7 +1258,13 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796736926.6106827,
+   1796736926.6134481,
+   1796736926.6162226,
+   1796736926.6189647,
+   1796736926.621645
+  ],
   "target_since": {
    "app": 1795534573.20719
   },
