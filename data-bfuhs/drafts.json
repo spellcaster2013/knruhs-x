@@ -1,5 +1,30 @@
 [
   {
+    "title": "PG Medical Final Year result, ND-26 session (notification 5)",
+    "summary": "PG Medical Final Year result, ND-26 session (notification 5)",
+    "points": [],
+    "stream": "mdms",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5060",
+      "published": "2026-12-08T12:00:00+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-08T16:51:17+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
     "title": "BSc Nursing (new scheme) 4th Semester result, ND-25 session",
     "summary": "BSc Nursing (new scheme) 4th Semester result, ND-25 session",
     "points": [],
