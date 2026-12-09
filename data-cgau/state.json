@@ -506,6 +506,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.0, \"deadline\": 0, \"detected_at\": \"2026-12-09T15:21:19+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"60dc258663\", \"points\": [], \"posted\": {\"app\": \"2026-12-09T15:21:19+05:30\"}, \"published_at\": \"2026-12-09T15:21:19+05:30\", \"published_day\": \"9 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/timetable/1796809095_G6XGHzBW.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Notification Aishwary Shukla Enrollment\", \"title\": \"Notification Aishwary Shukla Enrollment\", \"type\": \"circular\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-09T15:21:19+05:30"
+  },
+  "0f57354d82": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-09T17:10:40+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"0f57354d82\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"9 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/timetable/1796816160_U8gUnTHd.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"BSc (N) 1st & 2nd Semester Exam December 2026 - Exam Center List\", \"title\": \"BSc (N) 1st & 2nd Semester Exam December 2026 - Exam Center List\", \"type\": \"exam\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-09T17:10:40+05:30"
   }
  },
  "auto": {
@@ -517,7 +530,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796816440.597373
+  ],
   "target_since": {
    "app": 1795589751.5500526
   },
