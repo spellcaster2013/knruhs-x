@@ -480,6 +480,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.78, \"deadline\": 0, \"detected_at\": \"2026-12-09T12:07:05+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"27598ae15b\", \"points\": [], \"posted\": {\"app\": \"2026-12-09T12:07:05+05:30\"}, \"published_at\": \"2026-12-09T12:07:05+05:30\", \"published_day\": \"9 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1796797492_JHezMDzZ.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Witheld Result of B.Sc. Nursing First (1st) Semester Examination July/Aug-2026 (26513791, 26514833, 26515253, 26517373, 26517686, 265111181)\", \"type\": \"result\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-09T12:07:05+05:30"
+  },
+  "a9726720e2": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-09T13:07:48+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.72, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"a9726720e2\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"9 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1796801809_5d3gBPdB.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result of B.P.T. 2nd Year Examination July-2026\", \"type\": \"result\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-09T13:07:48+05:30"
   }
  },
  "auto": {
@@ -492,7 +505,7 @@
    "app"
   ],
   "log": [
-   1796798225.8121796
+   1796801868.9524534
   ],
   "target_since": {
    "app": 1795589751.5500526
