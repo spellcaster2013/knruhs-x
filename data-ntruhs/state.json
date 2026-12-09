@@ -1284,7 +1284,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"3dd0846d67\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"9 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261209203658260.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"DEGREE EXAMINATION \\u2013 NOVEMBER, 2026 FIRST PROFESSIONAL M.B.B.S. (NS) EXAMINATION (SUPPLEMENTARY) ANATOMY PAPER - I (Preliminary key )\", \"title\": \"First Professional MBBS November -2026 Supplementary Examinations - Preliminary Key\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-09T20:48:27+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"3dd0846d67\", \"points\": [], \"posted\": {\"app\": \"2026-12-09T20:48:27+05:30\"}, \"published_at\": \"2026-12-09T20:48:27+05:30\", \"published_day\": \"9 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261209203658260.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"DEGREE EXAMINATION \\u2013 NOVEMBER, 2026 FIRST PROFESSIONAL M.B.B.S. (NS) EXAMINATION (SUPPLEMENTARY) ANATOMY PAPER - I (Preliminary key )\", \"title\": \"First Professional MBBS November -2026 Supplementary Examinations - Preliminary Key\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-09T20:48:27+05:30"
   },
   "88382c31f8": {
@@ -1297,7 +1297,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-09T20:48:24+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"88382c31f8\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"9 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261209203704870.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"First Professional MBBS November -2026 Supplementary Examinations Notification\", \"title\": \"First Professional MBBS November -2026 Supplementary Examinations Notification\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-09T20:48:24+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"88382c31f8\", \"points\": [], \"posted\": {\"app\": \"2026-12-09T20:48:27+05:30\"}, \"published_at\": \"2026-12-09T20:48:27+05:30\", \"published_day\": \"9 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261209203704870.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"First Professional MBBS November -2026 Supplementary Examinations Notification\", \"title\": \"First Professional MBBS November -2026 Supplementary Examinations Notification\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-09T20:48:27+05:30"
   }
  },
