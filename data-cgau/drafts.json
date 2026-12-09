@@ -1,5 +1,31 @@
 [
   {
+    "title": "Notification Aishwary Shukla Enrollment",
+    "summary": "Notification Aishwary Shukla Enrollment",
+    "points": [],
+    "stream": "general",
+    "type": "circular",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "fc6c9798_1796809095_g6xghzbw.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://results.ddumhsaucg.ac.in/storage/files/timetable/1796809095_G6XGHzBW.pdf",
+      "published": "2026-12-09T15:08:15+05:30",
+      "confidence": 0.0,
+      "flags": [
+        "stream-unsure",
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-09T15:21:19+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/fc6c9798_1796809095_g6xghzbw.pdf"
+    }
+  },
+  {
     "title": "Result of B.P.T. 2nd Year Examination July-2026",
     "summary": "Result list released. Open the PDF and search for your register number.",
     "points": [],
