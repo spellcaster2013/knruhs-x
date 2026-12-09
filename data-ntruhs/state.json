@@ -1273,6 +1273,32 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.7, \"deadline\": 0, \"detected_at\": \"2026-12-09T11:34:20+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"4b09227375\", \"points\": [\"The Refund process will be initiated in due course.\", \"Further, updated list of candidates for whom the Security Deposit Amount is refunded will be placed in the University website soon after receipt\\u2026\"], \"posted\": {\"app\": \"2026-12-09T11:34:20+05:30\"}, \"published_at\": \"2026-12-09T11:34:20+05:30\", \"published_day\": \"9 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261209112037090.pdf\", \"status\": \"published\", \"stream\": \"mds\", \"summary\": \"Courses under the Competent Authority Quota and Management Quota seats for the academic year 2026-27. After completion of counselling for admission into PG (Dental) Courses, 2026-27 under Competent Authority Quota and Management Quota seats, list of eligible and not eligible candidates towards\\u2026\", \"title\": \"PG (Dental) Admissions 2026-27 - Notice regarding Refund of Security Deposit\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-09T11:34:20+05:30"
+  },
+  "3dd0846d67": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-09T20:48:27+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"3dd0846d67\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"9 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261209203658260.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"DEGREE EXAMINATION \\u2013 NOVEMBER, 2026 FIRST PROFESSIONAL M.B.B.S. (NS) EXAMINATION (SUPPLEMENTARY) ANATOMY PAPER - I (Preliminary key )\", \"title\": \"First Professional MBBS November -2026 Supplementary Examinations - Preliminary Key\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-09T20:48:27+05:30"
+  },
+  "88382c31f8": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-09T20:48:27+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-09T20:48:24+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"88382c31f8\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"9 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261209203704870.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"First Professional MBBS November -2026 Supplementary Examinations Notification\", \"title\": \"First Professional MBBS November -2026 Supplementary Examinations Notification\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-09T20:48:27+05:30"
   }
  },
  "auto": {
@@ -1284,7 +1310,10 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796829507.357608,
+   1796829507.3603032
+  ],
   "target_since": {
    "app": 1795534573.20719
   },
