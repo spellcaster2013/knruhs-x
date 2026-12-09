@@ -1,5 +1,31 @@
 [
   {
+    "title": "AISHE portal open for data collection of All India Survey on Higher Education (AISHE) 25-26 Survey",
+    "summary": "AISHE portal open for data collection of All India Survey on Higher Education (AISHE) 25-26 Survey",
+    "points": [],
+    "stream": "general",
+    "type": "circular",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "648043a4_AISHE.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://bfuhs.ggsmch.org/wp-content/uploads/2026/12/AISHE.pdf",
+      "published": "2026-12-09T13:12:55+05:30",
+      "confidence": 0.0,
+      "flags": [
+        "stream-unsure",
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-09T14:06:06+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/648043a4_AISHE.pdf"
+    }
+  },
+  {
     "title": "Application for Allotment of House",
     "summary": "List released. Open the PDF and search for your name or roll number.",
     "points": [],
