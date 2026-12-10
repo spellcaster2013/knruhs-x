@@ -1,5 +1,74 @@
 [
   {
+    "title": "MD ayurveda course admissions under competent authority quota for the academic year 2026-27-seat matrix for second phase",
+    "summary": "MD ayurveda course admissions under competent authority quota for the academic year 2026-27-seat matrix for second phase",
+    "points": [],
+    "stream": "ayush",
+    "type": "counselling",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "3bdd137f_MD_ayurveda_p2_matrix.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-AYURVEDA-P2-MATRIX.pdf",
+      "published": "2026-12-10T19:47:59+05:30",
+      "confidence": 0.53,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-10T20:04:59+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/3bdd137f_MD_ayurveda_p2_matrix.pdf"
+    }
+  },
+  {
+    "title": "MD unani course admissions under competent authority quota for the academic year 2026-27-seat matrix for second phase",
+    "summary": "Course 1 ILMUL ADVIA 2 KULLIYAT S.No.",
+    "points": [],
+    "stream": "mdms",
+    "type": "counselling",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "b34efac0_MD_unani_p2_matrix.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-UNANI-P2-MATRIX.pdf",
+      "published": "2026-12-10T19:48:59+05:30",
+      "confidence": 0.59,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-10T20:04:56+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/b34efac0_MD_unani_p2_matrix.pdf"
+    }
+  },
+  {
+    "title": "MD homoeopathy course admissions under competent authority quota for the academic year 2026-27-seat matrix for second phase",
+    "summary": "MD homoeopathy course admissions under competent authority quota for the academic year 2026-27-seat matrix for second phase",
+    "points": [],
+    "stream": "ayush",
+    "type": "counselling",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "cdadf079_MD_homoeo_p2_matrix.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-HOMOEO-P2-MATRIX.pdf",
+      "published": "2026-12-10T19:49:28+05:30",
+      "confidence": 0.61,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-10T20:04:52+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/cdadf079_MD_homoeo_p2_matrix.pdf"
+    }
+  },
+  {
     "title": "PG ayush admissions under competent authority quota for the A.Y. 2026-27 - notification for exercising web options for second phase of counseling",
     "summary": "Candidates who have registered online and whose names are notified in the course wise final merit list on the KNRUHS website are informed to exercise web- options online from computer with internet connection subject to the following conditions: 1. Candidates who are admitted into PG AYUSH…",
     "points": [
