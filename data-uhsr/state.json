@@ -649,6 +649,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.72, \"deadline\": 0, \"detected_at\": \"2026-12-09T09:36:03+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"71d2be076e\", \"points\": [], \"posted\": {\"app\": \"2026-12-09T09:36:05+05:30\"}, \"published_at\": \"2026-12-09T09:36:05+05:30\", \"published_day\": \"9 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/091226mptresult.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result gazette of master of physiotherapy (cardiothoracic pulmonary disorder) first year (supplementary) EXAM. FEB.-2026 and result gazette of master\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-09T09:36:05+05:30"
+  },
+  "a1e8a194f4": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-10T15:23:18+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.7, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"a1e8a194f4\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"10 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/%28rechecking%29-result-gazette-of-bachelor-of-dental-surgery-b.d.s-first-year.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result gazette of bachelor of dental surgery (B.D.S.) first year SUPPL. EXAM. OCT.-2025 (rechecking-no change) result gazette of B.D.S. third year (su\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-10T15:23:18+05:30"
   }
  },
  "auto": {
@@ -660,7 +673,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796896398.1586246
+  ],
   "target_since": {
    "app": 1795588683.4377007
   },
