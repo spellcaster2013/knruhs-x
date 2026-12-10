@@ -1299,6 +1299,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-09T20:48:24+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"88382c31f8\", \"points\": [], \"posted\": {\"app\": \"2026-12-09T20:48:27+05:30\"}, \"published_at\": \"2026-12-09T20:48:27+05:30\", \"published_day\": \"9 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261209203704870.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"First Professional MBBS November -2026 Supplementary Examinations Notification\", \"title\": \"First Professional MBBS November -2026 Supplementary Examinations Notification\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-09T20:48:27+05:30"
+  },
+  "035b3c9e52": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-10T15:49:06+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.15, \"deadline\": 1798716600000, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\"], \"id\": \"035b3c9e52\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"10 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261210154451517.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Ref: This Office Notification Even no, dt., 24-10-2026. * * * * * In continuation to the reference cited, it is hereby informed that the last date for submission of proposals along with necessary documents for starting of New PDF courses and continuation of recognition for PDF courses by Dr.\\u2026\", \"title\": \"Dr.NTR UHS \\u2013 PDF Courses \\u2013 Noti\\ufb01cation \\u2013 Proposals from the recognition of Hospitals of excellence having requisite facilities in Andhra Pradesh towar\", \"type\": \"circular\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-10T15:49:06+05:30"
   }
  },
  "auto": {
@@ -1310,7 +1323,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796897946.4132295
+  ],
   "target_since": {
    "app": 1795534573.20719
   },
