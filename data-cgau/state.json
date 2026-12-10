@@ -519,6 +519,45 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-09T17:10:40+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"0f57354d82\", \"points\": [], \"posted\": {\"app\": \"2026-12-09T17:10:40+05:30\"}, \"published_at\": \"2026-12-09T17:10:40+05:30\", \"published_day\": \"9 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/timetable/1796816160_U8gUnTHd.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"BSc (N) 1st & 2nd Semester Exam December 2026 - Exam Center List\", \"title\": \"BSc (N) 1st & 2nd Semester Exam December 2026 - Exam Center List\", \"type\": \"exam\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-09T17:10:40+05:30"
+  },
+  "1f8164e0ad": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-10T17:07:19+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"1f8164e0ad\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"10 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1796902079_2CwWWOJ9.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result of B.A.M.S. 3rd Professional Examination Aug/Sep-2026 (New Course)\", \"type\": \"result\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-10T17:07:19+05:30"
+  },
+  "afcb42b4f8": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-10T17:07:19+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-10T17:07:16+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"afcb42b4f8\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"10 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1796902214_VLArskfE.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result of B.A.M.S. Second (2nd) Professional Examination Aug/Sep-2026 (Old Course)\", \"type\": \"result\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-10T17:07:19+05:30"
+  },
+  "69ebc605a6": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-10T17:07:19+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.67, \"deadline\": 0, \"detected_at\": \"2026-12-10T17:07:15+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"69ebc605a6\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"10 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1796902525_MZmLSNVM.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result of BPT 1st Year Exam July-2026\", \"type\": \"result\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-10T17:07:19+05:30"
   }
  },
  "auto": {
@@ -530,7 +569,11 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796902639.0371528,
+   1796902639.0389843,
+   1796902639.0408347
+  ],
   "target_since": {
    "app": 1795589751.5500526
   },

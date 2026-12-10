@@ -1,5 +1,78 @@
 [
   {
+    "title": "Result of B.A.M.S. 3rd Professional Examination Aug/Sep-2026 (New Course)",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "ayush",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "5d4efc4a_1796902079_2cwwwoj9.pdf",
+    "pages": 18,
+    "meta": {
+      "source_url": "https://results.ddumhsaucg.ac.in/storage/files/result/1796902079_2CwWWOJ9.pdf",
+      "published": "2026-12-10T16:57:59+05:30",
+      "confidence": 0.75,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-10T17:07:19+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/5d4efc4a_1796902079_2cwwwoj9.pdf"
+    }
+  },
+  {
+    "title": "Result of B.A.M.S. Second (2nd) Professional Examination Aug/Sep-2026 (Old Course)",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "ayush",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "834a4340_1796902214_VLArskfE.pdf",
+    "pages": 2,
+    "meta": {
+      "source_url": "https://results.ddumhsaucg.ac.in/storage/files/result/1796902214_VLArskfE.pdf",
+      "published": "2026-12-10T17:00:14+05:30",
+      "confidence": 0.75,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-10T17:07:16+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/834a4340_1796902214_VLArskfE.pdf"
+    }
+  },
+  {
+    "title": "Result of BPT 1st Year Exam July-2026",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "allied",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "012e33d0_1796902525_mzmlsnvm.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://results.ddumhsaucg.ac.in/storage/files/result/1796902525_MZmLSNVM.pdf",
+      "published": "2026-12-10T17:05:25+05:30",
+      "confidence": 0.67,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-10T17:07:15+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/012e33d0_1796902525_mzmlsnvm.pdf"
+    }
+  },
+  {
     "title": "BSc (N) 1st & 2nd Semester Exam December 2026 - Exam Center List",
     "summary": "BSc (N) 1st & 2nd Semester Exam December 2026 - Exam Center List",
     "points": [],
