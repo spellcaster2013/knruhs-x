@@ -1,5 +1,30 @@
 [
   {
+    "title": "PG Medical Final Year result, ND-26 session (notification 7)",
+    "summary": "PG Medical Final Year result, ND-26 session (notification 7)",
+    "points": [],
+    "stream": "mdms",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5079",
+      "published": "2026-12-10T12:00:00+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-10T13:11:39+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
     "title": "ਸ੍ਰੀ ਲਾਲਜੀਤ ਸਿੰਘ ਭੁੱਲਰ, ਸਾਬਕਾ ਮੰਤਰੀ ਪੰਜਾਬ ਜੀ ਦੇ ਦਿਹਾਂਤ ਤੇ ਛੁੱਟੀ ਕਰਨ ਸਬੰਧੀ।",
     "summary": "ਸ੍ਰੀ ਲਾਲਜੀਤ ਸਿੰਘ ਭੁੱਲਰ, ਸਾਬਕਾ ਮੰਤਰੀ ਪੰਜਾਬ ਜੀ ਦੇ ਦਿਹਾਂਤ ਤੇ ਛੁੱਟੀ ਕਰਨ ਸਬੰਧੀ।",
     "points": [],
