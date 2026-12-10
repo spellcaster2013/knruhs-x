@@ -1310,8 +1310,34 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.15, \"deadline\": 1798716600000, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\"], \"id\": \"035b3c9e52\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"10 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261210154451517.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Ref: This Office Notification Even no, dt., 24-10-2026. * * * * * In continuation to the reference cited, it is hereby informed that the last date for submission of proposals along with necessary documents for starting of New PDF courses and continuation of recognition for PDF courses by Dr.\\u2026\", \"title\": \"Dr.NTR UHS \\u2013 PDF Courses \\u2013 Noti\\ufb01cation \\u2013 Proposals from the recognition of Hospitals of excellence having requisite facilities in Andhra Pradesh towar\", \"type\": \"circular\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "fs_sig": "{\"confidence\": 0.15, \"deadline\": 1798716600000, \"detected_at\": \"2026-12-10T15:49:06+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\"], \"id\": \"035b3c9e52\", \"points\": [], \"posted\": {\"app\": \"2026-12-10T15:49:06+05:30\"}, \"published_at\": \"2026-12-10T15:49:06+05:30\", \"published_day\": \"10 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261210154451517.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Ref: This Office Notification Even no, dt., 24-10-2026. * * * * * In continuation to the reference cited, it is hereby informed that the last date for submission of proposals along with necessary documents for starting of New PDF courses and continuation of recognition for PDF courses by Dr.\\u2026\", \"title\": \"Dr.NTR UHS \\u2013 PDF Courses \\u2013 Noti\\ufb01cation \\u2013 Proposals from the recognition of Hospitals of excellence having requisite facilities in Andhra Pradesh towar\", \"type\": \"circular\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-10T15:49:06+05:30"
+  },
+  "289d131b03": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-10T16:08:05+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1797226200000, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"289d131b03\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"10 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261210160114610.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"Allied and Healthcare Courses 2026-27 - CQ - Phase-II College Wise Allotments\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-10T16:08:05+05:30"
+  },
+  "5cc32445d6": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-10T16:08:05+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.78, \"deadline\": 0, \"detected_at\": \"2026-12-10T16:07:51+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"5cc32445d6\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"10 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261210160114623.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"Allied and Healthcare Courses 2026-27 - Corrigendum to updated Final Merit List dated 05.12.2026\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-10T16:08:05+05:30"
   }
  },
  "auto": {
@@ -1324,7 +1350,9 @@
    "app"
   ],
   "log": [
-   1796897946.4132295
+   1796897946.4132295,
+   1796899085.7362623,
+   1796899085.7393258
   ],
   "target_since": {
    "app": 1795534573.20719
