@@ -1,5 +1,30 @@
 [
   {
+    "title": "Date sheet for B.Sc (N), M.Sc.(N) & Diplomas May-June 2026",
+    "summary": "Date sheet for B.Sc (N), M.Sc.(N) & Diplomas May-June 2026",
+    "points": [],
+    "stream": "nursing",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://bfuhs.ggsmch.org/exam-date-sheet/#bfuhs_datesheet-3763",
+      "published": "2026-12-10T12:00:00+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-10T13:25:11+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
     "title": "PG Medical Final Year result, ND-26 session (notification 7)",
     "summary": "PG Medical Final Year result, ND-26 session (notification 7)",
     "points": [],
