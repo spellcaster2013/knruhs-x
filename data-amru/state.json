@@ -985,8 +985,21 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.78, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"da468dae81\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"10 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/MDS-Part-I-Retotalling-Notification-.pdf\", \"status\": \"published\", \"stream\": \"mds\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Retotalling Result Notification of MDS Part-I Examination held in the month of August ,2026\", \"type\": \"result\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.78, \"deadline\": 0, \"detected_at\": \"2026-12-10T16:21:52+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"da468dae81\", \"points\": [], \"posted\": {\"app\": \"2026-12-10T16:21:52+05:30\"}, \"published_at\": \"2026-12-10T16:21:52+05:30\", \"published_day\": \"10 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/MDS-Part-I-Retotalling-Notification-.pdf\", \"status\": \"published\", \"stream\": \"mds\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Retotalling Result Notification of MDS Part-I Examination held in the month of August ,2026\", \"type\": \"result\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-10T16:21:52+05:30"
+  },
+  "9793d9231e": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-10T16:37:34+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.69, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"9793d9231e\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"10 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/M.sc-result-notification-.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result Notification in respect of M.Sc 1st Year University Annual Examination held in the month of September ,2026 (Batch 2025) [Date of Result -10-12\", \"type\": \"result\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-10T16:37:34+05:30"
   }
  },
  "auto": {
@@ -999,7 +1012,8 @@
    "app"
   ],
   "log": [
-   1796899912.101914
+   1796899912.101914,
+   1796900854.321907
   ],
   "target_since": {
    "app": 1795589839.0614133

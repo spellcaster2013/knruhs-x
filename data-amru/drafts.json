@@ -1,5 +1,28 @@
 [
   {
+    "title": "Result Notification in respect of M.Sc 1st Year University Annual Examination held in the month of September ,2026 (Batch 2025) [Date of Result -10-12",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "nursing",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "f3e7a85a_M.sc_result_notification.pdf",
+    "pages": 5,
+    "meta": {
+      "source_url": "https://amruhp.ac.in/wp-content/uploads/2026/12/M.sc-result-notification-.pdf",
+      "published": "2026-12-10T16:21:50+05:30",
+      "confidence": 0.69,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-10T16:37:34+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/f3e7a85a_M.sc_result_notification.pdf"
+    }
+  },
+  {
     "title": "Retotalling Result Notification of MDS Part-I Examination held in the month of August ,2026",
     "summary": "Result list released. Open the PDF and search for your register number.",
     "points": [],
