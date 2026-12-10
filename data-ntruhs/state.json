@@ -1323,7 +1323,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1797226200000, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"289d131b03\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"10 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261210160114610.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"Allied and Healthcare Courses 2026-27 - CQ - Phase-II College Wise Allotments\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1797226200000, \"detected_at\": \"2026-12-10T16:08:05+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"289d131b03\", \"points\": [], \"posted\": {\"app\": \"2026-12-10T16:08:05+05:30\"}, \"published_at\": \"2026-12-10T16:08:05+05:30\", \"published_day\": \"10 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261210160114610.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"Allied and Healthcare Courses 2026-27 - CQ - Phase-II College Wise Allotments\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-10T16:08:05+05:30"
   },
   "5cc32445d6": {
@@ -1336,7 +1336,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.78, \"deadline\": 0, \"detected_at\": \"2026-12-10T16:07:51+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"5cc32445d6\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"10 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261210160114623.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"Allied and Healthcare Courses 2026-27 - Corrigendum to updated Final Merit List dated 05.12.2026\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.78, \"deadline\": 0, \"detected_at\": \"2026-12-10T16:07:51+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"5cc32445d6\", \"points\": [], \"posted\": {\"app\": \"2026-12-10T16:08:05+05:30\"}, \"published_at\": \"2026-12-10T16:08:05+05:30\", \"published_day\": \"10 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261210160114623.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"Allied and Healthcare Courses 2026-27 - Corrigendum to updated Final Merit List dated 05.12.2026\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-10T16:08:05+05:30"
   }
  },

@@ -974,6 +974,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-07T17:36:32+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"879d47c9d3\", \"points\": [], \"posted\": {\"app\": \"2026-12-07T17:36:32+05:30\"}, \"published_at\": \"2026-12-07T17:36:32+05:30\", \"published_day\": \"7 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/MBBS-Notice-.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Revised Schedule: Online Examination Form Filling for MBBS 3rd Phase Part-I Supplementary Exam (Dec 2026)\", \"title\": \"Revised Schedule: Online Examination Form Filling for MBBS 3rd Phase Part-I Supplementary Exam (Dec 2026)\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-07T17:36:32+05:30"
+  },
+  "da468dae81": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-10T16:21:52+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.78, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"da468dae81\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"10 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/MDS-Part-I-Retotalling-Notification-.pdf\", \"status\": \"published\", \"stream\": \"mds\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Retotalling Result Notification of MDS Part-I Examination held in the month of August ,2026\", \"type\": \"result\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-10T16:21:52+05:30"
   }
  },
  "auto": {
@@ -985,7 +998,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1796899912.101914
+  ],
   "target_since": {
    "app": 1795589839.0614133
   },

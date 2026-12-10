@@ -1,5 +1,28 @@
 [
   {
+    "title": "Retotalling Result Notification of MDS Part-I Examination held in the month of August ,2026",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "mds",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "2e7764fb_MDS_Part_I_Retotalling_Notification.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://amruhp.ac.in/wp-content/uploads/2026/12/MDS-Part-I-Retotalling-Notification-.pdf",
+      "published": "2026-12-10T16:19:11+05:30",
+      "confidence": 0.78,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-10T16:21:52+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/2e7764fb_MDS_Part_I_Retotalling_Notification.pdf"
+    }
+  },
+  {
     "title": "Revised Schedule: Online Examination Form Filling for MBBS 3rd Phase Part-I Supplementary Exam (Dec 2026)",
     "summary": "Revised Schedule: Online Examination Form Filling for MBBS 3rd Phase Part-I Supplementary Exam (Dec 2026)",
     "points": [],

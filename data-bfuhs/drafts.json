@@ -1,5 +1,80 @@
 [
   {
+    "title": "BSc Nursing (new scheme) 4th Semester result, ND-24 session (notification 14)",
+    "summary": "BSc Nursing (new scheme) 4th Semester result, ND-24 session (notification 14)",
+    "points": [],
+    "stream": "nursing",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5082",
+      "published": "2026-12-10T12:00:00+05:30",
+      "confidence": 0.75,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-10T16:20:37+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
+    "title": "BSc Nursing (new scheme) 1st Semester result, ND-24 session (notification 15)",
+    "summary": "BSc Nursing (new scheme) 1st Semester result, ND-24 session (notification 15)",
+    "points": [],
+    "stream": "nursing",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5081",
+      "published": "2026-12-10T12:00:00+05:30",
+      "confidence": 0.75,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-10T16:20:37+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
+    "title": "BSc Nursing (new scheme) 1st Semester result, ND-25 session (notification 9)",
+    "summary": "BSc Nursing (new scheme) 1st Semester result, ND-25 session (notification 9)",
+    "points": [],
+    "stream": "nursing",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5080",
+      "published": "2026-12-10T12:00:00+05:30",
+      "confidence": 0.75,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-10T16:20:37+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
     "title": "Date sheet for B.Sc (N), M.Sc.(N) & Diplomas May-June 2026",
     "summary": "Date sheet for B.Sc (N), M.Sc.(N) & Diplomas May-June 2026",
     "points": [],
