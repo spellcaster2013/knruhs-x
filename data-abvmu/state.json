@@ -439,7 +439,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"bc7de39281\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"10 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/21776.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Scrutiny Fee Notice for Bachelor of Paramedical 6th Semester Supplementary Exam (BOTT, B.ASLP, BMLS, BMRIT, BOT, B.OPTOM, BPT) - Batch 2022\", \"title\": \"Scrutiny Fee Notice for Bachelor of Paramedical 6th Semester Supplementary Exam (BOTT, B.ASLP, BMLS, BMRIT, BOT, B.OPTOM, BPT) - Batch 2022\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-10T14:08:30+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"bc7de39281\", \"points\": [], \"posted\": {\"app\": \"2026-12-10T14:08:30+05:30\"}, \"published_at\": \"2026-12-10T14:08:30+05:30\", \"published_day\": \"10 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/21776.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Scrutiny Fee Notice for Bachelor of Paramedical 6th Semester Supplementary Exam (BOTT, B.ASLP, BMLS, BMRIT, BOT, B.OPTOM, BPT) - Batch 2022\", \"title\": \"Scrutiny Fee Notice for Bachelor of Paramedical 6th Semester Supplementary Exam (BOTT, B.ASLP, BMLS, BMRIT, BOT, B.OPTOM, BPT) - Batch 2022\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-10T14:08:30+05:30"
   }
  },
