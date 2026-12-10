@@ -4478,6 +4478,65 @@
    "fs_sig": "{\"confidence\": 0.56, \"deadline\": 0, \"detected_at\": \"2026-12-09T17:48:44+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"d7052e8193\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-09T17:52:07+05:30\", \"instagram\": \"2026-12-09T17:53:20+05:30\", \"telegram\": \"2026-12-09T17:51:52+05:30\"}, \"published_at\": \"2026-12-09T17:51:52+05:30\", \"published_day\": \"9 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/d7052e8193/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/d7052e8193/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/d7052e8193/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/d7052e8193/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/d7052e8193/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AIQ-College_Wise_P2-Copy.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"MD homoeopathy course admissions under all india quota for the academic year 2026-27-college wise allotment list in second phase\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "admin_alerted": true,
    "pushed": "2026-12-09T17:53:20+05:30"
+  },
+  "10d09a73e2": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      712,
+      713,
+      714,
+      715,
+      716,
+      717
+     ],
+     "at": "2026-12-10T13:07:43+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122114073681554374",
+     "at": "2026-12-10T13:07:57+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18099572279170010",
+     "at": "2026-12-10T13:09:02+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1796977800000, \"detected_at\": \"2026-12-10T13:03:30+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"10d09a73e2\", \"points\": [\"No. 163, HM&FW(C1) Dept., Dated: 06.11.2026.\", \"The eligible In-Service candidates can exercise their web-options through the official website: https://tspgmed.tsche.in After the allotment of\\u2026\", \"Candidates who have paid University fee in previous phases of counselling need not pay again.\", \"This notification is issued for filling up of vacant In-Service quota seats available after completion of the Second Phase of counselling and Free\\u2026\"], \"posted\": {\"facebook\": \"2026-12-10T13:07:57+05:30\", \"instagram\": \"2026-12-10T13:09:02+05:30\", \"telegram\": \"2026-12-10T13:07:43+05:30\"}, \"published_at\": \"2026-12-10T13:07:43+05:30\", \"published_day\": \"10 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/10d09a73e2/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/10d09a73e2/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/10d09a73e2/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/10d09a73e2/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/10d09a73e2/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MEDICAL-PG-DEGREE-DIPLOMA-ADMISSIONS-UNDER-COMPETENT-AUTHORITY-QUOTA-FOR-THE-AY-2026-27-NOTIFICATION-FOR-EXERCISING-WEB-OPTIONS-FOR-MOP-UP-PHASE-OF-COUNSELLING-FOR-IN-SERVICE-CANDIDATES.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"In order to fill up the vacant In-Service quota seats, the University hereby notifies the schedule for exercising web-options by the eligible In-Service candidates in the Mop-Up Phase of counselling, as detailed below: WEB-OPTIONS: From 01.00 PM on 10.12.2026 up to 02.00 PM on 11.12.2026.\", \"title\": \"Medical PG degree diploma admissions under competent authority quota for the AY 2026-27 - notification for exercising web options for mop up phase of\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2026-12-10T13:09:03+05:30"
+  },
+  "3a46f6be38": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      709,
+      710,
+      711
+     ],
+     "at": "2026-12-10T13:06:37+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122114073057554374",
+     "at": "2026-12-10T13:06:47+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18137373967831198",
+     "at": "2026-12-10T13:07:32+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-10T13:03:28+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"3a46f6be38\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-10T13:06:47+05:30\", \"instagram\": \"2026-12-10T13:07:32+05:30\", \"telegram\": \"2026-12-10T13:06:37+05:30\"}, \"published_at\": \"2026-12-10T13:06:37+05:30\", \"published_day\": \"10 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/3a46f6be38/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/3a46f6be38/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/3a46f6be38/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MEDICAL-PG-DEGREE-DIPLOMA-ADMISSIONS-UNDER-COMPETENT-AUTHORITY-QUOTA-FOR-THE-AY-2026-27-LIST-OF-NOT-REPORTED-IN-SERVICE-CANDIDATES-AFTER-FREE-EXIT.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Medical PG degree diploma admissions under competent authority quota for the AY 2026-27 - list of not reported in-service candidates after free exit\", \"title\": \"Medical PG degree diploma admissions under competent authority quota for the AY 2026-27 - list of not reported in-service candidates after free exit\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-10T13:09:03+05:30"
   }
  },
  "auto": {
@@ -4491,7 +4550,10 @@
    "facebook",
    "instagram"
   ],
-  "log": [],
+  "log": [
+   1796888195.0255716,
+   1796888252.791303
+  ],
   "all": true,
   "target_since": {
    "telegram": 0,
