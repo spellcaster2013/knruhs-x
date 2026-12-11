@@ -1011,7 +1011,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"41f01d94b2\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"11 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Schedule-of-Md-Ayurveda.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Schedule for PG MD/MS (Ayurveda) IInd Semester Regular Examinations December 2026\", \"title\": \"Schedule for PG MD/MS (Ayurveda) IInd Semester Regular Examinations December 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-11T11:39:13+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"41f01d94b2\", \"points\": [], \"posted\": {\"app\": \"2026-12-11T11:39:13+05:30\"}, \"published_at\": \"2026-12-11T11:39:13+05:30\", \"published_day\": \"11 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Schedule-of-Md-Ayurveda.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Schedule for PG MD/MS (Ayurveda) IInd Semester Regular Examinations December 2026\", \"title\": \"Schedule for PG MD/MS (Ayurveda) IInd Semester Regular Examinations December 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-11T11:39:13+05:30"
   },
   "f0a5e417bb": {
@@ -1024,7 +1024,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-11T11:39:11+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"f0a5e417bb\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"11 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Datesheet-of-MD-ayurveda.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Datesheet for PG MD/MS (Ayurveda) IInd Semester Regular Examinations December 2026\", \"title\": \"Datesheet for PG MD/MS (Ayurveda) IInd Semester Regular Examinations December 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-11T11:39:11+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"f0a5e417bb\", \"points\": [], \"posted\": {\"app\": \"2026-12-11T11:39:13+05:30\"}, \"published_at\": \"2026-12-11T11:39:13+05:30\", \"published_day\": \"11 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Datesheet-of-MD-ayurveda.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Datesheet for PG MD/MS (Ayurveda) IInd Semester Regular Examinations December 2026\", \"title\": \"Datesheet for PG MD/MS (Ayurveda) IInd Semester Regular Examinations December 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-11T11:39:13+05:30"
   }
  },
