@@ -4858,6 +4858,36 @@
    "fs_sig": "{\"confidence\": 0.81, \"deadline\": 0, \"detected_at\": \"2026-12-11T16:33:57+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"88654f01c2\", \"points\": [\"Examination Pattern: \\u2022 Mode of Examination: Computer-Based Test (CBT) \\u2022 Type of Questions: Multiple Choice Questions (MCQs) \\u2022 Number of Questions:\\u2026\"], \"posted\": {\"facebook\": \"2026-12-11T16:37:14+05:30\", \"instagram\": \"2026-12-11T16:37:51+05:30\", \"telegram\": \"2026-12-11T16:37:05+05:30\"}, \"published_at\": \"2026-12-11T16:37:05+05:30\", \"published_day\": \"11 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/88654f01c2/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/88654f01c2/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/88654f01c2/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/88654f01c2/slide-4.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MPT-ENTRANCE-TEST-NOTIFICATON.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"COURSE FOR THE ACADEMIC YEAR 2026\\u201327 As per the new guidelines of the National Commission for Allied and Healthcare Professions (NCAHP), an Entrance Test will be conducted by KNRUHS for BPT graduates seeking eligibility for admission into Master of Physiotherapy (MPT) courses for the Academic\\u2026\", \"title\": \"Notification for conduct of entrance test for admission into M.P.T. course for the academic year 2026\\u201327\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "admin_alerted": true,
    "pushed": "2026-12-11T16:37:52+05:30"
+  },
+  "c92df563db": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      764,
+      765,
+      766,
+      767,
+      768
+     ],
+     "at": "2026-12-11T17:07:09+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122114535123554374",
+     "at": "2026-12-11T17:07:21+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18053456201819984",
+     "at": "2026-12-11T17:08:16+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1797323400000, \"detected_at\": \"2026-12-11T17:04:01+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"c92df563db\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-11T17:07:21+05:30\", \"instagram\": \"\", \"telegram\": \"2026-12-11T17:07:09+05:30\"}, \"published_at\": \"2026-12-11T17:07:09+05:30\", \"published_day\": \"11 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c92df563db/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c92df563db/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c92df563db/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c92df563db/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c92df563db/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MEDICAL-PG-DEGREE-DIPLOMA-ADMISSIONS-UNDER-COMPETENT-AUTHORITY-QUOTA-FOR-THE-AY-2026-27-COLLEGE-WISE-ALLOTMENTS-IN-MOP-UP-PHASE-OF-COUNSELING-FOR-IN-SERVICE-CANDIDATES.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"Medical PG degree diploma admissions under competent authority quota for the AY 2026-27 - college wise allotments in mop up phase of counseling for in\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2026-12-11T17:08:16+05:30"
   }
  },
  "auto": {
@@ -4872,7 +4902,8 @@
    "instagram"
   ],
   "log": [
-   1796987222.019107
+   1796987222.019107,
+   1796989026.0276713
   ],
   "all": true,
   "target_since": {
