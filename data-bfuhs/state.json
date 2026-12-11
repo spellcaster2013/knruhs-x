@@ -1076,7 +1076,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.83, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"84d0d7a095\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"11 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/exam-date-sheet/#bfuhs_datesheet-3766\", \"status\": \"published\", \"stream\": \"ss\", \"summary\": \"Theory examination centre for MBBS Second Prof. Feb/March 2027 & DM/MCh. Nov/Dec 2026\", \"title\": \"Theory examination centre for MBBS Second Prof. Feb/March 2027 & DM/MCh. Nov/Dec 2026\", \"type\": \"exam\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.83, \"deadline\": 0, \"detected_at\": \"2026-12-11T16:22:26+05:30\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"84d0d7a095\", \"points\": [], \"posted\": {\"app\": \"2026-12-11T16:22:26+05:30\"}, \"published_at\": \"2026-12-11T16:22:26+05:30\", \"published_day\": \"11 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/exam-date-sheet/#bfuhs_datesheet-3766\", \"status\": \"published\", \"stream\": \"ss\", \"summary\": \"Theory examination centre for MBBS Second Prof. Feb/March 2027 & DM/MCh. Nov/Dec 2026\", \"title\": \"Theory examination centre for MBBS Second Prof. Feb/March 2027 & DM/MCh. Nov/Dec 2026\", \"type\": \"exam\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-11T16:22:26+05:30"
   }
  },
