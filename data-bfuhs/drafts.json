@@ -1,5 +1,30 @@
 [
   {
+    "title": "Theory examination centre for MBBS Second Prof. Feb/March 2027 & DM/MCh. Nov/Dec 2026",
+    "summary": "Theory examination centre for MBBS Second Prof. Feb/March 2027 & DM/MCh. Nov/Dec 2026",
+    "points": [],
+    "stream": "ss",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://bfuhs.ggsmch.org/exam-date-sheet/#bfuhs_datesheet-3766",
+      "published": "2026-12-11T12:00:00+05:30",
+      "confidence": 0.83,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-11T16:22:26+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
     "title": "BSc Nursing (new scheme) 2nd Semester result, ND-24 session (notification 11)",
     "summary": "BSc Nursing (new scheme) 2nd Semester result, ND-24 session (notification 11)",
     "points": [],
