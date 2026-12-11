@@ -1,16 +1,14 @@
 {
  "digest_day": "2026-12-07",
- "page_alerted": {
-  "page-ruhs-0ef476ffd7": "the website's security certificate is broken or expired"
- },
+ "page_alerted": {},
  "sent": {
   "page-ruhs-0ef476ffd7": 1796933994.177273,
   "page-uhsr-3bbe40b0ad": 1796877714.2609134,
   "page-uhsr-3f0a0ff5ff": 1796877714.2609134,
   "page-uhsr-e8e21f5649": 1796877714.2609134,
   "page-uhsr-ebed609862": 1796877714.2609134,
-  "posterr-knruhs-06905315a6": 1796933994.177273,
-  "quiet-buhs": 1796933994.177273
+  "posterr-knruhs-06905315a6": 1796985588.8025298,
+  "quiet-buhs": 1796985588.8025298
  },
  "site_alerted": {},
  "site_fail": {}
