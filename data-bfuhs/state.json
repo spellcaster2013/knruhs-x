@@ -1039,6 +1039,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-11T11:37:49+05:30\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"4d743b62d1\", \"points\": [], \"posted\": {\"app\": \"2026-12-11T11:37:49+05:30\"}, \"published_at\": \"2026-12-11T11:37:49+05:30\", \"published_day\": \"11 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/exam-date-sheet/#bfuhs_datesheet-3764\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Date sheet of B.Sc (N) 7th Sem for session May-June 2026\", \"title\": \"Date sheet of B.Sc (N) 7th Sem for session May-June 2026\", \"type\": \"exam\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-11T11:37:49+05:30"
+  },
+  "c008f78e52": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-11T12:21:13+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"c008f78e52\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"11 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/exam-date-sheet/#bfuhs_datesheet-3765\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Date sheet of B.Sc (N), M.Sc.(N) & Diplomas for session May-June 2026\", \"title\": \"Date sheet of B.Sc (N), M.Sc.(N) & Diplomas for session May-June 2026\", \"type\": \"exam\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-11T12:21:13+05:30"
   }
  },
  "auto": {
@@ -1051,7 +1064,8 @@
    "app"
   ],
   "log": [
-   1796969269.6561115
+   1796969269.6561115,
+   1796971873.4981067
   ],
   "target_since": {
    "app": 1795588135.1644757
