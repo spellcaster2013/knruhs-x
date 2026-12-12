@@ -322,6 +322,7 @@ def main():
                 time.sleep(wait)
         before = {pk["id"] for pk in d.packs() if d.item_state(pk["id"])["posted"]}
         d.auto_tick()
+        retry_failed_channels(d)
         for pk in d.packs():
             if pk["id"] not in before and d.item_state(pk["id"])["posted"] and (pk.get("flags") or (pk.get("confidence") or 0) < 0.85):
                 alert_owner(cfg, "Posted automatically (worth a quick look): " + pk["title"][:120] + "\nReason: " + (", ".join(pk.get("flags") or []) or "low confidence") + "\nOriginal: " + pk["source_url"])
@@ -338,6 +339,33 @@ def main():
         except Exception as ex:
             bot.log("could not report to the Boss:", type(ex).__name__, str(ex)[:150])
     bot.log("run finished")
+
+
+TRANSIENT = ("network error", "timed out", "timeout", "connection reset", "temporarily", "too many requests", "429", "502", "503", "504")
+
+
+def retry_failed_channels(d, hours=6, tries=3):
+    """A channel that failed with a passing network hiccup (e.g. Telegram 'connection reset') is tried again on the
+    next runs: up to 3 more times, only for notices found in the last 6 hours, and only on the channels that failed.
+    Channels already posted are never posted again (Desk.post skips them)."""
+    for pk in d.packs():
+        st = d.item_state(pk["id"])
+        errs = st.get("errors") or {}
+        if not errs or st["status"] != "new" or st.get("retries", 0) >= tries:
+            continue
+        if not all(any(w in str(e).lower() for w in TRANSIENT) for e in errs.values()):
+            continue
+        try:
+            age = time.time() - bot.datetime.fromisoformat(pk["detected_at"]).timestamp()
+        except Exception:
+            continue
+        if age > hours * 3600:
+            continue
+        st["retries"] = st.get("retries", 0) + 1
+        bot.log(f"retrying {', '.join(errs)} (try {st['retries']} of {tries}) after a network error: {pk['title'][:60]}")
+        r = d.post(pk["id"], list(errs), auto=True)
+        if r.get("posted"):
+            bot.log("retry worked:", ", ".join(r["posted"]))
 
 
 if __name__ == "__main__":
