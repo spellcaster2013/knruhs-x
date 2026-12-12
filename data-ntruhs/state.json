@@ -1351,6 +1351,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.9, \"deadline\": 1797222600000, \"detected_at\": \"2026-12-11T19:39:18+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"8fab58ce38\", \"points\": [\"Display of Eligible Candidates 14-12-2026 Exercising of Web Options for NRI Lapsed Category seats of MBBS course From 2.00 PM on 14-12-2026 to\\u2026\", \"Hence, candidates are advised to go through Prospectus / Regulations / Information on Counselling procedure before applying. c) For all details,\\u2026\", \"Candidates who were allotted seats in All India Quota Special Stray Round and whose names are found in the list date 06-11-2026 and thereafter by\\u2026\", \"LIST OF SCANNED ORIGINAL CERTIFICATES AND DOCUMENTS REQUIRED TO UPLOAD FOR NEW REGISTRATION:\"], \"posted\": {\"app\": \"2026-12-11T19:39:18+05:30\"}, \"published_at\": \"2026-12-11T19:39:18+05:30\", \"published_day\": \"11 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261211192406763.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"OF MANAGEMENT QUOTA, 2026-27 (Common Application for MBBS & BDS Courses) SCHEDULE Availability of Online Application From 10.00 AM on 12-12-2026 to 10.00 AM on 14.12.2026 Online application link: https://apuhs-ugadmissions.aptonline.in/MBBSMQ/Home/StudentLogin Fee Particulars Rs.31,000/- for NEW\\u2026\", \"title\": \"MBBS -2026-27 - Management Quota - Notification for Second Stray Round Counseling for vacant seats under NRI - Lapsed category\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-11T19:39:18+05:30"
+  },
+  "f7578f6b3a": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-12T11:48:07+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.9, \"deadline\": 1797222600000, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"f7578f6b3a\", \"points\": [\"Hence, candidates are advised to go through Prospectus / Regulations / Information on Counselling procedure before applying. c) For all details,\\u2026\", \"Candidates who were allotted seats in All India Quota Special Stray Round and whose names are found in the list date 06-11-2026 and thereafter by\\u2026\", \"LIST OF SCANNED ORIGINAL CERTIFICATES AND DOCUMENTS REQUIRED TO UPLOAD FOR NEW REGISTRATION:\", \"Qualifying Exam Certificate (Intermediate Marks Memo OR Equivalent \\u2013 Grade Certificate not Accepted) (Mandatory) pdf 500 KB 4.\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"12 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261212113054560.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"SCHEDULE Availability of Online Application From 10.00 AM on 12-12-2026 to 10.00 AM on 14.12.2026 Online application link: https://apuhs-ugadmissions.aptonline.in/MBBSMQ/Home/StudentLogin Fee Particulars Rs.31,000/- for NEW REGISTRATION Rs.6000/- (in respect of Cat-B to NRI Lapsed Status)\\u2026\", \"title\": \"Revised Notification for MBBS_BDS - 2026-27 - MQ - Second Stray Round counseling\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-12T11:48:07+05:30"
   }
  },
  "auto": {
@@ -1362,7 +1375,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797056287.9324946
+  ],
   "target_since": {
    "app": 1795534573.20719
   },
