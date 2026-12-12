@@ -740,6 +740,58 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.83, \"deadline\": 0, \"detected_at\": \"2026-12-11T11:38:09+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"fd9b0375e8\", \"points\": [], \"posted\": {\"app\": \"2026-12-11T11:38:14+05:30\"}, \"published_at\": \"2026-12-11T11:38:14+05:30\", \"published_day\": \"11 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/%28rechecking%29-result-gazette-of-master-of-physiotherapy-neurology%29-first-year-exam-oct-2025.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Rechecking result gazette of master of physiotherapy (neurology) first YEAREXAM. OCT.-2025\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-11T11:38:14+05:30"
+  },
+  "033bbea70a": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-12T09:35:38+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.85, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"033bbea70a\", \"points\": [\"Tentative schedule Dates 1 \\uf0b7 Registration on the online web portal i.e. pdm.online- counselling.co.in \\uf0b7 Submission of Choices (Online) & Choice\\u2026\", \"All eligible BDS and MDS students of PDM Dental College & Research Institute, Bahadurgarh are advised to fill their choices for Private Dental\\u2026\", \"No other mode of application shall be entertained.\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"12 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/121226counsellingadjustment.pdf\", \"status\": \"published\", \"stream\": \"mds\", \"summary\": \"This is in continuation to Public Notice Endst no. The tentative schedule for adjustment/ accommodation of students is as under:- Sr.\", \"title\": \"Counselling for adjustment / accommodation of BDS and MDS students of PDM Dental College & Research Institute, Bahadurgarh in other recognized Private\", \"type\": \"counselling\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-12T09:35:38+05:30"
+  },
+  "0fc4501c94": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-12T09:35:38+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.72, \"deadline\": 0, \"detected_at\": \"2026-12-12T09:35:36+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"0fc4501c94\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"12 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/121226revisedbpharma1.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"(revised) result gazette of b. pharmacy i semester EXAM. NOV.-2025\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-12T09:35:38+05:30"
+  },
+  "da92859f74": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-12T09:35:38+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-12T09:35:36+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"da92859f74\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"12 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/121226recheckingresult.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"(rechecking) result gazette of bachelor of optometry (b. optometry) first year (annual) EXAM. DEC.-2025 and (rechecking) result gazette of bachelor of\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-12T09:35:38+05:30"
+  },
+  "e7b3f20f45": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-12T09:35:38+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.72, \"deadline\": 0, \"detected_at\": \"2026-12-12T09:35:35+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"e7b3f20f45\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"12 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/121226bpt4.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result gazette of B.P.T. fourth year (supplementary) EXAM. FEB.-2026\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-12T09:35:38+05:30"
   }
  },
  "auto": {
@@ -751,7 +803,12 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797048338.3949368,
+   1797048338.3965228,
+   1797048338.3982217,
+   1797048338.3998375
+  ],
   "target_since": {
    "app": 1795588683.4377007
   },
