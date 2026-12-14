@@ -1414,7 +1414,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.98, \"deadline\": 1797492600000, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"6810176624\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"14 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261214133311633.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"MPT CQ Phase-I College wise allotments -2026-27\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "fs_sig": "{\"confidence\": 0.98, \"deadline\": 1797492600000, \"detected_at\": \"2026-12-14T13:48:25+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"6810176624\", \"points\": [], \"posted\": {\"app\": \"2026-12-14T13:48:25+05:30\"}, \"published_at\": \"2026-12-14T13:48:25+05:30\", \"published_day\": \"14 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261214133311633.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"MPT CQ Phase-I College wise allotments -2026-27\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-14T13:48:25+05:30"
   }
  },
