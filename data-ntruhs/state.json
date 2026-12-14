@@ -1388,7 +1388,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"eb8702a0cc\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"14 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261214121134437.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"M.Sc(N) - february, 2027 exams time table notification\", \"title\": \"M.Sc(N) - february, 2027 exams time table notification\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-14T12:18:04+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"eb8702a0cc\", \"points\": [], \"posted\": {\"app\": \"2026-12-14T12:18:04+05:30\"}, \"published_at\": \"2026-12-14T12:18:04+05:30\", \"published_day\": \"14 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261214121134437.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"M.Sc(N) - february, 2027 exams time table notification\", \"title\": \"M.Sc(N) - february, 2027 exams time table notification\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-14T12:18:04+05:30"
   },
   "5c7edd3a07": {
@@ -1401,7 +1401,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-14T12:18:01+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"5c7edd3a07\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"14 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261214121153840.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Mpt - february, 2027 exams time table notification\", \"title\": \"Mpt - february, 2027 exams time table notification\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-14T12:18:01+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"5c7edd3a07\", \"points\": [], \"posted\": {\"app\": \"2026-12-14T12:18:04+05:30\"}, \"published_at\": \"2026-12-14T12:18:04+05:30\", \"published_day\": \"14 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261214121153840.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Mpt - february, 2027 exams time table notification\", \"title\": \"Mpt - february, 2027 exams time table notification\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-14T12:18:04+05:30"
   }
  },
