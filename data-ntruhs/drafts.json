@@ -1,5 +1,55 @@
 [
   {
+    "title": "M.Sc(N) - february, 2027 exams time table notification",
+    "summary": "M.Sc(N) - february, 2027 exams time table notification",
+    "points": [],
+    "stream": "nursing",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "c4d8eea5_437.pdf",
+    "pages": 4,
+    "meta": {
+      "source_url": "https://drntr.uhsap.in/index/notification/20261214121134437.pdf",
+      "published": "2026-12-14T12:11:34+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-14T12:18:04+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/c4d8eea5_437.pdf"
+    }
+  },
+  {
+    "title": "Mpt - february, 2027 exams time table notification",
+    "summary": "Mpt - february, 2027 exams time table notification",
+    "points": [],
+    "stream": "allied",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "bc504a38_840.pdf",
+    "pages": 6,
+    "meta": {
+      "source_url": "https://drntr.uhsap.in/index/notification/20261214121153840.pdf",
+      "published": "2026-12-14T12:11:53+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-14T12:18:01+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/bc504a38_840.pdf"
+    }
+  },
+  {
     "title": "PG Medical - 2026-27 - In-Service Final FREE EXIT NOTIFICATION",
     "summary": "No.5148/EA2/PG/2026 Date:12-12-2026. Candidates alloƩed/upgraded in CQ Phase-III irrespecƟve of their reporƟng status will be blocked from parƟcipaƟng in MQ Phase-III counselling, even if they have exercised web opƟons. 4.",
     "points": [

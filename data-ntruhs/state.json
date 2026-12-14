@@ -1377,6 +1377,32 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1797064200000, \"detected_at\": \"2026-12-12T12:40:21+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"ba2a984cc7\", \"points\": [\"Reported candidates who have not availed the free exit op\\u019fon within the schedule announced a\\u014cer Phase-II Counselling will not be permi\\u01a9ed to\\u2026\", \"Note: For ensuring faithful obedience of \\u019fme schedule and also keeping in view the limited \\u019fme available for conduc\\u019fng counselling, all\\u2026\"], \"posted\": {\"app\": \"2026-12-12T12:40:21+05:30\"}, \"published_at\": \"2026-12-12T12:40:21+05:30\", \"published_day\": \"12 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261212123300200.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"No.5148/EA2/PG/2026 Date:12-12-2026. Candidates allo\\u01a9ed/upgraded in CQ Phase-III irrespec\\u019fve of their repor\\u019fng status will be blocked from par\\u019fcipa\\u019fng in MQ Phase-III counselling, even if they have exercised web op\\u019fons. 4.\", \"title\": \"PG Medical - 2026-27 - In-Service Final FREE EXIT NOTIFICATION\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-12T12:40:21+05:30"
+  },
+  "eb8702a0cc": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-14T12:18:04+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"eb8702a0cc\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"14 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261214121134437.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"M.Sc(N) - february, 2027 exams time table notification\", \"title\": \"M.Sc(N) - february, 2027 exams time table notification\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-14T12:18:04+05:30"
+  },
+  "5c7edd3a07": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-14T12:18:04+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-14T12:18:01+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"5c7edd3a07\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"14 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261214121153840.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Mpt - february, 2027 exams time table notification\", \"title\": \"Mpt - february, 2027 exams time table notification\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-14T12:18:04+05:30"
   }
  },
  "auto": {
@@ -1388,7 +1414,10 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797230884.1912675,
+   1797230884.194133
+  ],
   "target_since": {
    "app": 1795534573.20719
   },
