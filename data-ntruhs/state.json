@@ -1429,6 +1429,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-14T16:33:12+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"32feb5bf87\", \"points\": [], \"posted\": {\"app\": \"2026-12-14T16:33:12+05:30\"}, \"published_at\": \"2026-12-14T16:33:12+05:30\", \"published_day\": \"14 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261214161738207.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"MBBS & bds-mq-2026-27-provisional merit position of applied candidates -after verification of uploaded certificates vide this office notification DT.1\", \"title\": \"MBBS & bds-mq-2026-27-provisional merit position of applied candidates -after verification of uploaded certificates vide this office notification DT.1\", \"type\": \"admission\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-14T16:33:12+05:30"
+  },
+  "3b8b69057c": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-14T17:10:19+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1797327000000, \"detected_at\": \"2026-12-14T17:10:18+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"3b8b69057c\", \"points\": [\"Date of issue of Notification for exercising web options 14.12.2026 2.\", \"Who are Eligible to Participate in Special Stray Vacancy Round Candidates who are not holding any type of seat of BHMS/BAMS/BUMS of Central quota\\u2026\", \"Who are Not Eligible to Participate in Special Stray Vacancy Round 1.\", \"The Candidates who are holding seat of Central quota or State quota AYUSH/MBBS/BDS are not eligible to Participate in Special Stray Vacancy Round\\u2026\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"14 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261214165854420.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"\\u075e .\\u0c2f\\u07e4.\\u073d.\\u0c06\\u085b. \\u0c06\\u0857\\u0c17\\u0919 \\u0891\\u0709\\u0925 \\u0c28 \\u0891\\u0c36\\u091b \\u07b3\\u0891\\u0919 \\u0c32\\u0c2f\\u0c02, \\u0891\\u0c1c\\u0c2f\\u0890\\u0c21 Dr. Notification for exercising web options for Special Stray Vacancy Round of web-based counseling for admission into BAMS, BHMS & BUMS Courses under Competent Authority Quota Seats in Government, Private Un-aided Non-Minority BAMS, BHMS & BUMS colleges\\u2026\", \"title\": \"UG AYUSH Courses 2026-27 - CQ- Special Stray Vacancy Round Web Options Notification\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-14T17:10:19+05:30"
   }
  },
  "auto": {
@@ -1441,7 +1454,8 @@
    "app"
   ],
   "log": [
-   1797246192.1139941
+   1797246192.1139941,
+   1797248418.998782
   ],
   "target_since": {
    "app": 1795534573.20719
