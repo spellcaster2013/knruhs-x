@@ -792,6 +792,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.72, \"deadline\": 0, \"detected_at\": \"2026-12-12T09:35:35+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"e7b3f20f45\", \"points\": [], \"posted\": {\"app\": \"2026-12-12T09:35:38+05:30\"}, \"published_at\": \"2026-12-12T09:35:38+05:30\", \"published_day\": \"12 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/121226bpt4.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result gazette of B.P.T. fourth year (supplementary) EXAM. FEB.-2026\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-12T09:35:38+05:30"
+  },
+  "5ca4390085": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-14T10:20:46+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.7, \"deadline\": 0, \"detected_at\": \"2026-12-14T10:20:45+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"5ca4390085\", \"points\": [\"UHSR/Acad/A-IV/2026/11339 dated 04.12.2026 shall remain unchanged.\", \"All eligible candidates are advised to fill and lock their fresh choices on the admission web portal i.e. https://hry.online-counselling.co.in\\u2026\", \"The further counselling schedule shall be notified/uploaded in due course, subject to the announcement of the subsequent schedule for Round-3\\u2026\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"14 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/extension-continuation-of-choice-filling-for-round%E2%80%933-md-ms-dnb-diploma-courses%29-dated-12.12.2026.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"UHSR/Acad/A-IV/2026/ Spl-1 Dated: 12.12.2026 PUBLIC NOTICE FOR ROUND \\u2013 3 SCHEDULE (MD/MS/DNB/DIPLOMA COURSES) EXTENSION / CONTINUATION OF CHOICE FILLING FOR ROUND\\u20133 (MD/MS/DNB/DIPLOMA COURSES)\", \"title\": \"Extension / continuation of choice filling for round\\u20133 (md/ms/dnb/diploma courses)\", \"type\": \"counselling\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-14T10:20:46+05:30"
   }
  },
  "auto": {
@@ -803,7 +816,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797223846.0231724
+  ],
   "target_since": {
    "app": 1795588683.4377007
   },
