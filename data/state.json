@@ -5010,6 +5010,35 @@
    "fs_sig": "{\"confidence\": 0.65, \"deadline\": 0, \"detected_at\": \"2026-12-14T14:33:16+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"d20961da8d\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-14T14:36:36+05:30\", \"instagram\": \"2026-12-14T14:37:06+05:30\", \"telegram\": \"2026-12-14T14:36:28+05:30\"}, \"published_at\": \"2026-12-14T14:36:28+05:30\", \"published_day\": \"14 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/d20961da8d/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/d20961da8d/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/d20961da8d/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/md-homoeo-mq-nr-p1.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"MD homoeopathy course admissions under management quota for the academic year 2026-27-list of not reported candidates in phase one\", \"title\": \"MD homoeopathy course admissions under management quota for the academic year 2026-27-list of not reported candidates in phase one\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "admin_alerted": true,
    "pushed": "2026-12-14T14:39:08+05:30"
+  },
+  "01544611f4": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      787,
+      788,
+      789,
+      790
+     ],
+     "at": "2026-12-14T15:40:23+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122115610443554374",
+     "at": "2026-12-14T15:40:36+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18131879162482580",
+     "at": "2026-12-14T15:41:27+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.77, \"deadline\": 1797330600000, \"detected_at\": \"2026-12-14T15:37:15+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"01544611f4\", \"points\": [\"The candidates are also informed that the penalty clause shall be applicable for discontinuation after 04.00 PM on 15-12-2026 as per Government\\u2026\", \"All the Principals of Private Homoeopathic Medical Colleges are hereby instructed to relieve candidates admitted under the All India Quota who\\u2026\", \"Further, it is informed to return the Original Certificates, Bonds and Tuition fee without any penalty and to upload the discontinued candidates\\u2026\"], \"posted\": {\"facebook\": \"2026-12-14T15:40:36+05:30\", \"instagram\": \"2026-12-14T15:41:27+05:30\", \"telegram\": \"2026-12-14T15:40:23+05:30\"}, \"published_at\": \"2026-12-14T15:40:23+05:30\", \"published_day\": \"14 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/01544611f4/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/01544611f4/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/01544611f4/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/01544611f4/slide-4.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-HOMOEO-AIQ-free-exit-notification-2026-27.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Candidates are permitted to discontinue from the course on application to the Principal for discontinuation from the course without penalty. However, candidates are informed that they shall not be eligible to participate for further rounds of counselling under All India Quota for MD HOMOEOPATHY\\u2026\", \"title\": \"MD homoeopathy course admissions under all india quota for the academic year 2026-27-notification for free exit\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2026-12-14T15:41:28+05:30"
   }
  },
  "auto": {
@@ -5024,9 +5053,7 @@
    "instagram"
   ],
   "log": [
-   1797239185.0217698,
-   1797239226.94492,
-   1797239270.3850179
+   1797243020.0361104
   ],
   "all": true,
   "target_since": {
