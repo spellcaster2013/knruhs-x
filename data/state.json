@@ -5067,6 +5067,96 @@
    "fs_sig": "{\"confidence\": 0.65, \"deadline\": 0, \"detected_at\": \"2026-12-14T15:48:34+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"5dfa525bec\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-14T15:51:52+05:30\", \"instagram\": \"2026-12-14T15:52:30+05:30\", \"telegram\": \"2026-12-14T15:51:43+05:30\"}, \"published_at\": \"2026-12-14T15:51:43+05:30\", \"published_day\": \"14 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/5dfa525bec/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/5dfa525bec/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/5dfa525bec/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-HOMOEO-AIQ-P2-NR.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"MD homoeopathy course admissions under all india quota for the academic year 2026-27-list of not reported candidates in phase two\", \"title\": \"MD homoeopathy course admissions under all india quota for the academic year 2026-27-list of not reported candidates in phase two\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "admin_alerted": true,
    "pushed": "2026-12-14T15:52:30+05:30"
+  },
+  "da64f5f619": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      804,
+      805,
+      806,
+      807,
+      808
+     ],
+     "at": "2026-12-14T17:08:36+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122115639903554374",
+     "at": "2026-12-14T17:08:48+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18137995105704105",
+     "at": "2026-12-14T17:09:39+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-14T17:03:12+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"da64f5f619\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-14T17:08:48+05:30\", \"instagram\": \"2026-12-14T17:09:39+05:30\", \"telegram\": \"2026-12-14T17:08:36+05:30\"}, \"published_at\": \"2026-12-14T17:08:36+05:30\", \"published_day\": \"14 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/da64f5f619/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/da64f5f619/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/da64f5f619/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/da64f5f619/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/da64f5f619/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-NOTIFICATION-FOR-FINAL-MBBS-PART-I-NEW-REGULATIONS-SUPPLEMENTARY-EXAMINATIONS-JANUARY-2027.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Notification for final MBBS part-i (new regulations) supplementary examinations - january 2027\", \"title\": \"Notification for final MBBS part-i (new regulations) supplementary examinations - january 2027\", \"type\": \"exam\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-14T17:09:41+05:30"
+  },
+  "fdd59a055e": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      799,
+      800,
+      801,
+      802,
+      803
+     ],
+     "at": "2026-12-14T17:07:31+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122115639261554374",
+     "at": "2026-12-14T17:07:42+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18135986230884892",
+     "at": "2026-12-14T17:08:34+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-14T17:03:10+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"fdd59a055e\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-14T17:07:42+05:30\", \"instagram\": \"2026-12-14T17:08:34+05:30\", \"telegram\": \"2026-12-14T17:07:31+05:30\"}, \"published_at\": \"2026-12-14T17:07:31+05:30\", \"published_day\": \"14 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/fdd59a055e/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/fdd59a055e/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/fdd59a055e/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/fdd59a055e/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/fdd59a055e/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-NOTIFICATION-FOR-FINAL-MBBS-PART-I-OLD-REGULATIONS-EXAMINATIONS-JANUARY-2027.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Notification for final MBBS part-i (old regulations) examinations - january 2027\", \"title\": \"Notification for final MBBS part-i (old regulations) examinations - january 2027\", \"type\": \"exam\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-14T17:09:41+05:30"
+  },
+  "5853e1e7f6": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      794,
+      795,
+      796,
+      797,
+      798
+     ],
+     "at": "2026-12-14T17:06:20+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122115638361554374",
+     "at": "2026-12-14T17:06:34+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18103921916689814",
+     "at": "2026-12-14T17:07:29+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-14T17:03:09+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"5853e1e7f6\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-14T17:06:34+05:30\", \"instagram\": \"2026-12-14T17:07:29+05:30\", \"telegram\": \"2026-12-14T17:06:20+05:30\"}, \"published_at\": \"2026-12-14T17:06:20+05:30\", \"published_day\": \"14 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/5853e1e7f6/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/5853e1e7f6/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/5853e1e7f6/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/5853e1e7f6/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/5853e1e7f6/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-NOTIFICATION-FOR-BHMS-FINAL-YEAR-SUPPLEMENTARY-EXAMINATIONS-JANUARY-2027.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Notification for BHMS final year supplementary examinations - january 2027\", \"title\": \"Notification for BHMS final year supplementary examinations - january 2027\", \"type\": \"exam\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-14T17:09:41+05:30"
   }
  },
  "auto": {
@@ -5081,7 +5171,9 @@
    "instagram"
   ],
   "log": [
-   1797243699.0261452
+   1797248177.0195897,
+   1797248249.393492,
+   1797248314.5162187
   ],
   "all": true,
   "target_since": {

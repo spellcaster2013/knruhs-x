@@ -1,5 +1,80 @@
 [
   {
+    "title": "Notification for final MBBS part-i (new regulations) supplementary examinations - january 2027",
+    "summary": "Notification for final MBBS part-i (new regulations) supplementary examinations - january 2027",
+    "points": [],
+    "stream": "mbbs",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "65fb8409_Examinations_notification_for_final_MBBS_part_i_new_regulations_supplementary_examinations.pdf",
+    "pages": 4,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-NOTIFICATION-FOR-FINAL-MBBS-PART-I-NEW-REGULATIONS-SUPPLEMENTARY-EXAMINATIONS-JANUARY-2027.pdf",
+      "published": "2026-12-14T16:52:45+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-14T17:03:12+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/65fb8409_Examinations_notification_for_final_MBBS_part_i_new_regulations_supplementary_examinations.pdf"
+    }
+  },
+  {
+    "title": "Notification for final MBBS part-i (old regulations) examinations - january 2027",
+    "summary": "Notification for final MBBS part-i (old regulations) examinations - january 2027",
+    "points": [],
+    "stream": "mbbs",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "ebacbf8e_Examinations_notification_for_final_MBBS_part_i_old_regulations_examinations_january_2027.pdf",
+    "pages": 3,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-NOTIFICATION-FOR-FINAL-MBBS-PART-I-OLD-REGULATIONS-EXAMINATIONS-JANUARY-2027.pdf",
+      "published": "2026-12-14T16:52:59+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-14T17:03:10+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/ebacbf8e_Examinations_notification_for_final_MBBS_part_i_old_regulations_examinations_january_2027.pdf"
+    }
+  },
+  {
+    "title": "Notification for BHMS final year supplementary examinations - january 2027",
+    "summary": "Notification for BHMS final year supplementary examinations - january 2027",
+    "points": [],
+    "stream": "ayush",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "8a384575_Examinations_notification_for_BHMS_final_year_supplementary_examinations_january_2027.pdf",
+    "pages": 3,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-NOTIFICATION-FOR-BHMS-FINAL-YEAR-SUPPLEMENTARY-EXAMINATIONS-JANUARY-2027.pdf",
+      "published": "2026-12-14T16:53:10+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-14T17:03:09+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/8a384575_Examinations_notification_for_BHMS_final_year_supplementary_examinations_january_2027.pdf"
+    }
+  },
+  {
     "title": "MD homoeopathy course admissions under all india quota for the academic year 2026-27-list of not reported candidates in phase two",
     "summary": "MD homoeopathy course admissions under all india quota for the academic year 2026-27-list of not reported candidates in phase two",
     "points": [],
