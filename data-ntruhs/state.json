@@ -1442,6 +1442,32 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1797327000000, \"detected_at\": \"2026-12-14T17:10:18+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"3b8b69057c\", \"points\": [\"Date of issue of Notification for exercising web options 14.12.2026 2.\", \"Who are Eligible to Participate in Special Stray Vacancy Round Candidates who are not holding any type of seat of BHMS/BAMS/BUMS of Central quota\\u2026\", \"Who are Not Eligible to Participate in Special Stray Vacancy Round 1.\", \"The Candidates who are holding seat of Central quota or State quota AYUSH/MBBS/BDS are not eligible to Participate in Special Stray Vacancy Round\\u2026\"], \"posted\": {\"app\": \"2026-12-14T17:10:19+05:30\"}, \"published_at\": \"2026-12-14T17:10:19+05:30\", \"published_day\": \"14 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261214165854420.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"\\u075e .\\u0c2f\\u07e4.\\u073d.\\u0c06\\u085b. \\u0c06\\u0857\\u0c17\\u0919 \\u0891\\u0709\\u0925 \\u0c28 \\u0891\\u0c36\\u091b \\u07b3\\u0891\\u0919 \\u0c32\\u0c2f\\u0c02, \\u0891\\u0c1c\\u0c2f\\u0890\\u0c21 Dr. Notification for exercising web options for Special Stray Vacancy Round of web-based counseling for admission into BAMS, BHMS & BUMS Courses under Competent Authority Quota Seats in Government, Private Un-aided Non-Minority BAMS, BHMS & BUMS colleges\\u2026\", \"title\": \"UG AYUSH Courses 2026-27 - CQ- Special Stray Vacancy Round Web Options Notification\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-14T17:10:19+05:30"
+  },
+  "2cad6bdc90": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-15T12:34:23+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"2cad6bdc90\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261215122859283.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Dissertations for PG Degree/Diploma Supplementary Theory Exams, Apr/May 2027\", \"title\": \"Dissertations for PG Degree/Diploma Supplementary Theory Exams, Apr/May 2027\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-15T12:34:23+05:30"
+  },
+  "2077b2f6ad": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-15T12:34:23+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.95, \"deadline\": 0, \"detected_at\": \"2026-12-15T12:34:19+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"2077b2f6ad\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261215122911610.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"PG (Medical) CQ 2026-27 - List of Candidates who availed Free Exit after Phase-II Counselling (In-service)\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-15T12:34:23+05:30"
   }
  },
  "auto": {
@@ -1453,7 +1479,10 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797318263.6762705,
+   1797318263.681
+  ],
   "target_since": {
    "app": 1795534573.20719
   },
