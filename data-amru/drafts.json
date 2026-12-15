@@ -1,5 +1,30 @@
 [
   {
+    "title": "Notice regarding rescheduling of M.D. Ayurveda 2nd Semester Examination",
+    "summary": "Notice regarding rescheduling of M.D. Ayurveda 2nd Semester Examination",
+    "points": [],
+    "stream": "ayush",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "e73465e5_XeroxScan_2026_12_15_10_58_30_pages_1_1.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://amruhp.ac.in/wp-content/uploads/2026/12/XeroxScan-2026-12-15-10-58-30-pages-1-1.pdf",
+      "published": "2026-12-15T17:47:37+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-15T18:13:42+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/e73465e5_XeroxScan_2026_12_15_10_58_30_pages_1_1.pdf"
+    }
+  },
+  {
     "title": "Final seat allocation of MD MS AYURVED 3rd Round Counselling 2026 merged",
     "summary": "List released. Open the PDF and search for your name or roll number.",
     "points": [],
