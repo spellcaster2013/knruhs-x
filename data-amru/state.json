@@ -1115,7 +1115,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"219fe5c4d9\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/XeroxScan-2026-12-15-10-58-30-pages-1-1.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Notice regarding rescheduling of M.D. Ayurveda 2nd Semester Examination\", \"title\": \"Notice regarding rescheduling of M.D. Ayurveda 2nd Semester Examination\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-15T18:13:42+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"219fe5c4d9\", \"points\": [], \"posted\": {\"app\": \"2026-12-15T18:13:42+05:30\"}, \"published_at\": \"2026-12-15T18:13:42+05:30\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/XeroxScan-2026-12-15-10-58-30-pages-1-1.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Notice regarding rescheduling of M.D. Ayurveda 2nd Semester Examination\", \"title\": \"Notice regarding rescheduling of M.D. Ayurveda 2nd Semester Examination\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-15T18:13:42+05:30"
   }
  },
