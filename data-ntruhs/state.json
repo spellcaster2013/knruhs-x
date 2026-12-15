@@ -1494,6 +1494,45 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1797499800000, \"detected_at\": \"2026-12-15T18:10:42+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"9fb15b9a4b\", \"points\": [\"SCHEDULE 1 Date of issue of Notification for exercising web options 15.12.2026 2 For Exercising of web options for eligible candidates visit\\u2026\", \"G.O.Rt.No.550, Higher Education (EC.2) Department dated.30.07.2001. c.\", \"G.O.Ms.No.42, Higher Education Department, dated. 18.05.2009. d.\", \"G.O.Rt.No.111, Higher Education (E.C) Department dated.13.08.2019.\"], \"posted\": {\"app\": \"2026-12-15T18:10:53+05:30\"}, \"published_at\": \"2026-12-15T18:10:53+05:30\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261215175715890.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Notification for exercising web options for the Mop-up Round (Phase-III) of web-based counselling for admission into Allied and Healthcare Courses under Competent Authority Quota seats for the academic year 2026-27. In continuation of notifications dated 17.10.2026 & 28.10.2026 this University\\u2026\", \"title\": \"Allied and Healthcare Courses 2026-27 - CQ - Mop-Up Round (Phase-III) Web Options Notification\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-15T18:10:53+05:30"
+  },
+  "a62e293ed2": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-15T19:33:51+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"a62e293ed2\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261215191904317.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"MBBS 2023-24 Final_Part I Pass_Percentage\", \"type\": \"result\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-15T19:33:51+05:30"
+  },
+  "0f88f7a823": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-15T19:33:51+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-15T19:33:50+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"0f88f7a823\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261215191904363.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"MBBS 2024-25 Second Year Pass Percentage\", \"type\": \"result\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-15T19:33:51+05:30"
+  },
+  "4eb44fcf38": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-15T19:33:51+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-15T19:33:49+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"4eb44fcf38\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261215191904380.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"MBBS 2025-26 First Year Pass Percentage\", \"type\": \"result\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-15T19:33:51+05:30"
   }
  },
  "auto": {
@@ -1505,7 +1544,11 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797343431.3048103,
+   1797343431.307822,
+   1797343431.3106625
+  ],
   "target_since": {
    "app": 1795534573.20719
   },
