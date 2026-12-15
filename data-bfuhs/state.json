@@ -1258,7 +1258,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"38a4cf9b79\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5097\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"MBBS 2nd Prof result, ND-26 session (notification 4)\", \"title\": \"MBBS 2nd Prof result, ND-26 session (notification 4)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-15T16:35:57+05:30\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"38a4cf9b79\", \"points\": [], \"posted\": {\"app\": \"2026-12-15T16:35:57+05:30\"}, \"published_at\": \"2026-12-15T16:35:57+05:30\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5097\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"MBBS 2nd Prof result, ND-26 session (notification 4)\", \"title\": \"MBBS 2nd Prof result, ND-26 session (notification 4)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-15T16:35:57+05:30"
   }
  },
