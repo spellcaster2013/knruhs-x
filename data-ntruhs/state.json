@@ -1453,7 +1453,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"2cad6bdc90\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261215122859283.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Dissertations for PG Degree/Diploma Supplementary Theory Exams, Apr/May 2027\", \"title\": \"Dissertations for PG Degree/Diploma Supplementary Theory Exams, Apr/May 2027\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-15T12:34:23+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"2cad6bdc90\", \"points\": [], \"posted\": {\"app\": \"2026-12-15T12:34:23+05:30\"}, \"published_at\": \"2026-12-15T12:34:23+05:30\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261215122859283.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Dissertations for PG Degree/Diploma Supplementary Theory Exams, Apr/May 2027\", \"title\": \"Dissertations for PG Degree/Diploma Supplementary Theory Exams, Apr/May 2027\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-15T12:34:23+05:30"
   },
   "2077b2f6ad": {
@@ -1466,7 +1466,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.95, \"deadline\": 0, \"detected_at\": \"2026-12-15T12:34:19+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"2077b2f6ad\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261215122911610.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"PG (Medical) CQ 2026-27 - List of Candidates who availed Free Exit after Phase-II Counselling (In-service)\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.95, \"deadline\": 0, \"detected_at\": \"2026-12-15T12:34:19+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"2077b2f6ad\", \"points\": [], \"posted\": {\"app\": \"2026-12-15T12:34:23+05:30\"}, \"published_at\": \"2026-12-15T12:34:23+05:30\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261215122911610.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"PG (Medical) CQ 2026-27 - List of Candidates who availed Free Exit after Phase-II Counselling (In-service)\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-15T12:34:23+05:30"
   }
  },
