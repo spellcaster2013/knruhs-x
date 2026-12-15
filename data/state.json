@@ -5217,6 +5217,68 @@
    "fs_sig": "{\"confidence\": 0.92, \"deadline\": 1797312600000, \"detected_at\": \"2026-12-14T20:34:09+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"81a6bc8b0b\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-14T20:37:29+05:30\", \"instagram\": \"2026-12-14T20:38:26+05:30\", \"telegram\": \"2026-12-14T20:37:17+05:30\"}, \"published_at\": \"2026-12-14T20:37:17+05:30\", \"published_day\": \"14 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/81a6bc8b0b/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/81a6bc8b0b/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/81a6bc8b0b/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/81a6bc8b0b/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/81a6bc8b0b/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AYUSH-P2-PROVISIONAL-FINAL.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"PG ayush admissions under competent authority quota for the AY 2026-27 - provisional allotments in second phase of counselling\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "admin_alerted": true,
    "pushed": "2026-12-14T20:38:26+05:30"
+  },
+  "f11b9e33e2": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      825,
+      826,
+      827,
+      828,
+      829,
+      830
+     ],
+     "at": "2026-12-15T15:42:57+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122115959961554374",
+     "at": "2026-12-15T15:43:09+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18114109901339668",
+     "at": "2026-12-15T15:44:03+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.96, \"deadline\": 1797409800000, \"detected_at\": \"2026-12-15T15:38:32+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"f11b9e33e2\", \"points\": [\"Counseling for admission to ASU&H UG-courses for the A.Y 2026-27, communicated by Ayush Admissions Central Counseling Committee (AACCC) are not\\u2026\", \"Candidates who were allotted UG AYUSH (BAMS, BHMS, BUMS and BNYS) courses seats in the previous phases of counseling under Competent Authority\\u2026\", \"Candidates who are admitted into BHMS course under All India Quota & Management Quota in the previous phases of counseling and continuing in the\\u2026\", \"Candidates who have discontinued the UG AYUSH (BAMS, BHMS, BUMS and BNYS) courses after joining in the previous phases of counselling under CQ,\\u2026\"], \"posted\": {\"facebook\": \"2026-12-15T15:43:09+05:30\", \"instagram\": \"\", \"telegram\": \"2026-12-15T15:42:57+05:30\"}, \"published_at\": \"2026-12-15T15:42:57+05:30\", \"published_day\": \"15 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f11b9e33e2/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f11b9e33e2/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f11b9e33e2/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f11b9e33e2/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f11b9e33e2/slide-5.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f11b9e33e2/slide-6.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/UG-AYUSH-CQ-ADDITIONAL-STRAY-VACANCY-PHASE-NOTIFICATION-2026-27.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Candidates who have already been admitted into MBBS & BDS courses under Competent Authority Quota (CQ), Management Quota (MQ) & All India Quota (AIQ) in affiliated colleges of KNRUHS are not eligible to exercise web options. 2. Candidates who are included in the List of In-eligible candidates to\\u2026\", \"title\": \"UG ayush admissions under competent authority quota for the academic year 2026-27- notification for additional stray vacancy phase of counseling\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2026-12-15T15:44:03+05:30"
+  },
+  "8fd1c44843": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      819,
+      820,
+      821,
+      822,
+      823,
+      824
+     ],
+     "at": "2026-12-15T15:41:42+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122115959031554374",
+     "at": "2026-12-15T15:41:56+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18059115110810049",
+     "at": "2026-12-15T15:42:54+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.92, \"deadline\": 1797409800000, \"detected_at\": \"2026-12-15T15:38:30+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"8fd1c44843\", \"points\": [\"Candidates who were allotted BHMS seats under All India Quota & Management Quota in the previous phases of counseling and who did not join the\\u2026\", \"Eligible candidates as per final merit list can exercise web options for vacant seats in all Private Homoeo colleges as per their interest and\\u2026\", \"Allotments will be made according to the order of preference in the web options exercised by the candidate. 4) Candidates are informed that they\\u2026\", \"The password consists of SIX letter code with English capital A to Z. (For details read instructions to the candidates before giving options). 6)\\u2026\"], \"posted\": {\"facebook\": \"2026-12-15T15:41:56+05:30\", \"instagram\": \"2026-12-15T15:42:54+05:30\", \"telegram\": \"2026-12-15T15:41:42+05:30\"}, \"published_at\": \"2026-12-15T15:41:42+05:30\", \"published_day\": \"15 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/8fd1c44843/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/8fd1c44843/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/8fd1c44843/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/8fd1c44843/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/8fd1c44843/slide-5.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/8fd1c44843/slide-6.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/UG-AYUSH-MQ-NOTIFICATION-ADDITIONAL-STRAY-VACANCY-PHASE-2026-27.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Candidates who have already been admitted into MBBS & BDS courses under Competent Authority Quota (CQ), Management Quota (MQ) & All India Quota (AIQ) in affiliated colleges of KNRUHS are not eligible to exercise web options. 2. Candidates who are admitted into BHMS course under All India Quota &\\u2026\", \"title\": \"BHMS course admissions under management quota for the academic year 2026-27-notification for additional stray vacancy phase of counseling\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2026-12-15T15:44:03+05:30"
   }
  },
  "auto": {
@@ -5230,7 +5292,10 @@
    "facebook",
    "instagram"
   ],
-  "log": [],
+  "log": [
+   1797329497.019631,
+   1797329574.3875086
+  ],
   "all": true,
   "target_since": {
    "telegram": 0,
