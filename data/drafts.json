@@ -1,5 +1,51 @@
 [
   {
+    "title": "Admissions into MSC nursing course under competent authority quota for the academic year 2026-27 - pwd applied candidates list",
+    "summary": "Admissions into MSC nursing course under competent authority quota for the academic year 2026-27 - pwd applied candidates list",
+    "points": [],
+    "stream": "nursing",
+    "type": "admission",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "9febff98_MSC_nursing_pwd_candidates_list_2026_27.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MSC-NURSING-PWD-CANDIDATES-LIST-2026-27.pdf",
+      "published": "2026-12-15T17:00:50+05:30",
+      "confidence": 1.0,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-15T17:33:14+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/9febff98_MSC_nursing_pwd_candidates_list_2026_27.pdf"
+    }
+  },
+  {
+    "title": "MBBS admissions under management quota for the AY 2026-27 - college wise allotments in second stray vacancy phase of counselling",
+    "summary": "List released. Open the PDF and search for your name or roll number.",
+    "points": [],
+    "stream": "mbbs",
+    "type": "counselling",
+    "urgent": true,
+    "early": 0,
+    "deadline": 1797672600000,
+    "ref": "",
+    "pdf": "bc29fde5_MBBS_admissions_under_management_quota_for_the_AY_2026_27_college_wise_allotments_in_secon.pdf",
+    "pages": 44,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MBBS-ADMISSIONS-UNDER-MANAGEMENT-QUOTA-FOR-THE-AY-2026-27-COLLEGE-WISE-ALLOTMENTS-IN-SECOND-STRAY-VACANCY-PHASE-OF-COUNSELLING.pdf",
+      "published": "2026-12-15T17:22:25+05:30",
+      "confidence": 1.0,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-15T17:33:12+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/bc29fde5_MBBS_admissions_under_management_quota_for_the_AY_2026_27_college_wise_allotments_in_secon.pdf"
+    }
+  },
+  {
     "title": "Admissions into MSC nursing course under competent authority quota for the academic year 2026-27 - pwd notification",
     "summary": "NURSING COURSE UNDER COMPETENT AUTHORITY QUOTA FOR THE ACADEMIC YEAR 2026-27 ASSESSMENT OF PERSONS WITH DISABILITIES (PWD) CANDIDATES-INTIMATION- REG. List of PWD candidates is enclosed.",
     "points": [],
