@@ -1,8 +1,6 @@
 {
  "digest_day": "2026-12-07",
- "page_alerted": {
-  "page-rguhs-d7c390b603": "the website is not responding (timed out) - down or overloaded"
- },
+ "page_alerted": {},
  "sent": {
   "page-rguhs-d7c390b603": 1797258133.8996918,
   "page-ruhs-0ef476ffd7": 1796933994.177273,
