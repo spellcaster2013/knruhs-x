@@ -768,10 +768,123 @@ def _final_block(d, c, p, y):
     return y
 
 
+def qr_image(url, size):
+    """A QR code for `url`, dark on white with its quiet zone, about `size` px square. None if it can't be made."""
+    try:
+        import segno
+        from urllib.parse import quote
+        url = quote(url.strip(), safe=":/?&=%#+,;@!$'()*~[]")  # spaces in KNRUHS file names -> %20
+        qr = segno.make(url, error="l", micro=False)  # fewest modules = biggest squares; a screen has no smudges
+        rows = [list(r) for r in qr.matrix]
+        n = len(rows)
+        quiet = 3                                   # modules of white margin (inside the white card)
+        mod = max(1, size // (n + 2 * quiet))
+        side = mod * (n + 2 * quiet)
+        im = Image.new("RGB", (side, side), (255, 255, 255))
+        d = ImageDraw.Draw(im)
+        for r, row in enumerate(rows):
+            for col, v in enumerate(row):
+                if v:
+                    x, y = (col + quiet) * mod, (r + quiet) * mod
+                    d.rectangle([x, y, x + mod - 1, y + mod - 1], fill=(17, 17, 17))
+        return im
+    except Exception:
+        return None
+
+
+def _qr_cells(d, c, p):
+    th = c["th"]
+    cells = []
+    if c["deadline"]:
+        cells.append(("Last date", c["deadline"], th["ink_accent"]))
+    if p.get("published_day"):
+        cells.append(("Notice dated", p["published_day"], th["text"]))
+    if p.get("ref"):
+        cells.append(("Ref. no.", p["ref"], th["text"]))
+    return cells
+
+
+def _final_block_qr(d, c, p, y, qr, disc_sizes):
+    """Last slide with a big QR to the official PDF (the same link the Telegram post carries)."""
+    th = c["th"]
+    d.text((MX, y), "OFFICIAL NOTICE", font=font("bold", 28), fill=th["ink_accent"])
+    y += 58
+    pad = 26
+    cw = W - 2 * MX
+    ch = qr.height + 2 * pad
+    d.rounded_rectangle([MX, y, W - MX, y + ch], radius=28, fill=(255, 255, 255))
+    d._image.paste(qr, (MX + pad, y + pad))  # the layer this ImageDraw draws on
+    tx = MX + pad + qr.width + 24
+    tw = W - MX - pad - tx
+    ty = y + pad + 14
+    d.text((tx, ty), "SCAN FOR THE", font=font("bold", 24), fill=(110, 110, 110))
+    ty += 40
+    f, lines = fit(d, "Official PDF", "xbold", [54, 48, 42, 36], tw, 1)
+    d.text((tx, ty), lines[0], font=f, fill=(17, 17, 17))
+    ty += line_h(f, 1.1) + 10
+    if c["domain"]:
+        f, lines = fit(d, c["domain"], "semi", [28, 26, 24, 22], tw, 2)
+        ty = draw_lines(d, tx, ty, lines, f, (60, 60, 60), 1.2) + 18
+    f, lines = fit(d, "On this phone? Take a screenshot and open it in Google Lens.", "regular", [26, 24, 22], tw, 4)
+    draw_lines(d, tx, ty, lines, f, (110, 110, 110), 1.25)
+    y += ch + 18
+    # date / ref cards: two per row, a value too long for half the width gets the whole row
+    gap = 18
+    half = (cw - gap) // 2
+    cells = _qr_cells(d, c, p)
+    rows, cur = [], []
+    for cell in cells:
+        wide = d.textlength(cell[1], font=font("xbold", 30)) > half - 56
+        if wide:
+            if cur:
+                rows.append(cur)
+                cur = []
+            rows.append([cell])
+        else:
+            cur.append(cell)
+            if len(cur) == 2:
+                rows.append(cur)
+                cur = []
+    if cur:
+        rows.append(cur)
+    for row in rows:
+        x = MX
+        wcell = cw if len(row) == 1 else half
+        for label, value, col in row:
+            d.rounded_rectangle([x, y, x + wcell, y + 112], radius=22, fill=th["card"])
+            d.text((x + 28, y + 18), label.upper(), font=font("bold", 22), fill=th["muted"])
+            f, lines = fit(d, value, "xbold", [40, 36, 32, 30, 28], wcell - 56, 1)
+            d.text((x + 28, y + 52), lines[0], font=f, fill=col)
+            x += wcell + gap
+        y += 112 + gap
+    y += 4
+    f, lines = fit(d, c["disclaimer"], "semi", disc_sizes, cw - 64, 3)
+    bh = len(lines) * line_h(f, 1.3) + 44
+    d.rounded_rectangle([MX, y, W - MX, y + bh], radius=22, fill=th["card"], outline=th["line"], width=2)
+    draw_lines(d, MX + 32, y + 22, lines, f, th["text"], 1.3)
+    return y + bh
+
+
 def slide_final(p, cfg, n, total, c=None):
     c = c or ctx(p, cfg)
     hdr, body, foot = _layer(), _layer(), _layer()
     header(ImageDraw.Draw(hdr), c)
+    src = p.get("source_url") or ""
+    if src:  # big QR to the official PDF; the largest one that leaves room for the dates and the disclaimer
+        try:
+            room = CONTENT_BOT - CONTENT_TOP
+            for size, disc in ((500, [32, 30]), (470, [32, 30]), (440, [30, 28]), (400, [30, 28]), (370, [28, 26]), (340, [26, 24]), (310, [24, 22])):
+                qr = qr_image(src, size)
+                if qr is None:
+                    break
+                block = _final_block_qr(ImageDraw.Draw(_layer()), c, p, 0, qr, disc)
+                if block <= room or size == 310:
+                    _final_block_qr(ImageDraw.Draw(body), c, p, place(c, block), qr, disc)
+                    footer(ImageDraw.Draw(foot), c, n, total, "")
+                    return compose(c, 0.5, hdr, body, foot)
+        except Exception:
+            hdr, body, foot = _layer(), _layer(), _layer()  # anything odd: fall back to the plain last slide below
+            header(ImageDraw.Draw(hdr), c)
     block = _final_block(ImageDraw.Draw(_layer()), c, p, 0)
     _final_block(ImageDraw.Draw(body), c, p, place(c, block))
     footer(ImageDraw.Draw(foot), c, n, total, "")
@@ -881,7 +994,7 @@ def captions(p, cfg):
     tags = hashtags(c, p)
 
     by = " by NOTIS" if c.get("notis") else ""
-    ig = [f"{emoji} {hl}"] + body + ["📄 Official PDF on the last slides."]
+    ig = [f"{emoji} {hl}"] + body + (["📄 Scan the QR on the last slide for the official PDF."] if src else ["📄 Official PDF on the last slides."])
     if c["handle"]:
         ig.append(f"🔔 Alerts{by}: {c['handle']}")
     elif by:

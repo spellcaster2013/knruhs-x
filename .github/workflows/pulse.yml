@@ -39,7 +39,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install
-        run: pip install pillow pypdf certifi pymupdf google-auth requests
+        run: pip install pillow pypdf certifi pymupdf google-auth requests segno
       - name: Check KNRUHS and post
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
