@@ -1,5 +1,51 @@
 [
   {
+    "title": "Admissions into MSC nursing course under competent authority quota for the academic year 2026-27 - pwd notification",
+    "summary": "NURSING COURSE UNDER COMPETENT AUTHORITY QUOTA FOR THE ACADEMIC YEAR 2026-27 ASSESSMENT OF PERSONS WITH DISABILITIES (PWD) CANDIDATES-INTIMATION- REG. List of PWD candidates is enclosed.",
+    "points": [],
+    "stream": "nursing",
+    "type": "admission",
+    "urgent": true,
+    "early": 0,
+    "deadline": 1797397200000,
+    "ref": "",
+    "pdf": "5d786736_MSC_nursing_pwd_notification_2026_27.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MSC-NURSING-PWD-NOTIFICATION-2026-27.pdf",
+      "published": "2026-12-15T16:51:04+05:30",
+      "confidence": 1.0,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-15T17:03:32+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/5d786736_MSC_nursing_pwd_notification_2026_27.pdf"
+    }
+  },
+  {
+    "title": "MD homoeopathy course admissions under management quota for the academic year 2026-27-corrigendum to the final merit list",
+    "summary": "List released. Open the PDF and search for your name or roll number.",
+    "points": [],
+    "stream": "ayush",
+    "type": "counselling",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "ca3105e1_MD_homoeo_corrigendum_to_final_merit_list.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-HOMOEO-CORRIGENDUM-TO-FINAL-MERIT-LIST.pdf",
+      "published": "2026-12-15T16:58:51+05:30",
+      "confidence": 0.53,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-15T17:03:31+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/ca3105e1_MD_homoeo_corrigendum_to_final_merit_list.pdf"
+    }
+  },
+  {
     "title": "Admissions into BPT, B.Sc. MLS and B.Sc. AHS under competent authority quota for the academic year 2026-27 - notification for extension of first phase",
     "summary": "A&HS courses under competent authority quota for the academic year 2026-27 has been extended to 4:00 PM on 16 December 2026.",
     "points": [],
