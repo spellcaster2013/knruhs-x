@@ -1078,6 +1078,175 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.83, \"deadline\": 0, \"detected_at\": \"2026-12-11T16:22:26+05:30\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"84d0d7a095\", \"points\": [], \"posted\": {\"app\": \"2026-12-11T16:22:26+05:30\"}, \"published_at\": \"2026-12-11T16:22:26+05:30\", \"published_day\": \"11 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/exam-date-sheet/#bfuhs_datesheet-3766\", \"status\": \"published\", \"stream\": \"ss\", \"summary\": \"Theory examination centre for MBBS Second Prof. Feb/March 2027 & DM/MCh. Nov/Dec 2026\", \"title\": \"Theory examination centre for MBBS Second Prof. Feb/March 2027 & DM/MCh. Nov/Dec 2026\", \"type\": \"exam\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-11T16:22:26+05:30"
+  },
+  "773e28a347": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-15T16:25:57+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"773e28a347\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5096\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"BSc Nursing (new scheme) 7th Semester result, ND-25 session (notification 9)\", \"title\": \"BSc Nursing (new scheme) 7th Semester result, ND-25 session (notification 9)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-15T16:25:57+05:30"
+  },
+  "ee4bd10d47": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-15T16:25:57+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"ee4bd10d47\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5095\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"BSc Nursing (new scheme) 6th Semester result, ND-25 session (notification 7)\", \"title\": \"BSc Nursing (new scheme) 6th Semester result, ND-25 session (notification 7)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-15T16:25:57+05:30"
+  },
+  "e11de0f328": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-15T16:25:57+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"e11de0f328\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5094\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"BSc Nursing (new scheme) 5th Semester result, ND-25 session (notification 6)\", \"title\": \"BSc Nursing (new scheme) 5th Semester result, ND-25 session (notification 6)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-15T16:25:57+05:30"
+  },
+  "becd878741": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-15T16:25:57+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"becd878741\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5093\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"BSc Nursing (new scheme) 4th Semester result, ND-25 session (notification 3)\", \"title\": \"BSc Nursing (new scheme) 4th Semester result, ND-25 session (notification 3)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-15T16:25:57+05:30"
+  },
+  "0c53fbdbd9": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-15T16:25:57+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"0c53fbdbd9\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5092\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"BSc Nursing (new scheme) 3rd Semester result, ND-25 session (notification 8)\", \"title\": \"BSc Nursing (new scheme) 3rd Semester result, ND-25 session (notification 8)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-15T16:25:57+05:30"
+  },
+  "3ae9a8d5f3": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-15T16:25:57+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"3ae9a8d5f3\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5091\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"BSc Nursing (new scheme) 2nd Semester result, ND-25 session (notification 3)\", \"title\": \"BSc Nursing (new scheme) 2nd Semester result, ND-25 session (notification 3)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-15T16:25:57+05:30"
+  },
+  "21b1ca6ed4": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-15T16:25:57+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"21b1ca6ed4\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5090\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"BSc Nursing (new scheme) 1st Semester result, ND-25 session (notification 10)\", \"title\": \"BSc Nursing (new scheme) 1st Semester result, ND-25 session (notification 10)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-15T16:25:57+05:30"
+  },
+  "4870c9142e": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-15T16:25:57+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"4870c9142e\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5089\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"BSc Nursing (Post Basic) 2nd Year result, ND-25 session (notification 11)\", \"title\": \"BSc Nursing (Post Basic) 2nd Year result, ND-25 session (notification 11)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-15T16:25:57+05:30"
+  },
+  "71cc3ceda1": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-15T16:25:57+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"71cc3ceda1\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5088\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"BSc Nursing (Post Basic) 1st Year result, ND-25 session (notification 3)\", \"title\": \"BSc Nursing (Post Basic) 1st Year result, ND-25 session (notification 3)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-15T16:25:57+05:30"
+  },
+  "1fc23f5c74": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-15T16:25:57+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"1fc23f5c74\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5087\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"BSc Nursing 4th Year result, ND-25 session (notification 5)\", \"title\": \"BSc Nursing 4th Year result, ND-25 session (notification 5)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-15T16:25:57+05:30"
+  },
+  "b5b891d2fe": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-15T16:25:57+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"b5b891d2fe\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5086\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"BSc Nursing 3rd Year result, ND-25 session (notification 3)\", \"title\": \"BSc Nursing 3rd Year result, ND-25 session (notification 3)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-15T16:25:57+05:30"
+  },
+  "ca04af4000": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-15T16:25:57+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"ca04af4000\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5085\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"PG Nursing 1st Year result, ND-25 session (notification 3)\", \"title\": \"PG Nursing 1st Year result, ND-25 session (notification 3)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-15T16:25:57+05:30"
+  },
+  "56b7d04554": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-15T16:25:57+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"56b7d04554\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5084\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"PG Nursing 2nd Year result, MJ-25 session (notification 9)\", \"title\": \"PG Nursing 2nd Year result, MJ-25 session (notification 9)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-15T16:25:57+05:30"
   }
  },
  "auto": {
@@ -1089,7 +1258,21 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797332157.2135792,
+   1797332157.217531,
+   1797332157.221459,
+   1797332157.2252965,
+   1797332157.2291634,
+   1797332157.2329626,
+   1797332157.2366936,
+   1797332157.2404613,
+   1797332157.244229,
+   1797332157.247952,
+   1797332157.2517736,
+   1797332157.255496,
+   1797332157.2592242
+  ],
   "target_since": {
    "app": 1795588135.1644757
   },

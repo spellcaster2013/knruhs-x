@@ -1,5 +1,55 @@
 [
   {
+    "title": "Witheld Result of M.B.B.S. Second (2nd) Year Examination Sep-2026 (R.No. 24011107)",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "mbbs",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "11302088_1797331642_qw4SYW7Q.pdf",
+    "pages": 2,
+    "meta": {
+      "source_url": "https://results.ddumhsaucg.ac.in/storage/files/result/1797331642_qw4SYW7Q.pdf",
+      "published": "2026-12-15T16:17:22+05:30",
+      "confidence": 0.75,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-15T16:26:34+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/11302088_1797331642_qw4SYW7Q.pdf"
+    }
+  },
+  {
+    "title": "Witheld Result of B.A.M.S. First (1st) Professional Examination April/May-2026 (R.No. 24210025, 23217974)",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "ayush",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "d49bdfcf_1797331887_IGJ1orlY.pdf",
+    "pages": 3,
+    "meta": {
+      "source_url": "https://results.ddumhsaucg.ac.in/storage/files/result/1797331887_IGJ1orlY.pdf",
+      "published": "2026-12-15T16:21:27+05:30",
+      "confidence": 0.75,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-15T16:26:32+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/d49bdfcf_1797331887_IGJ1orlY.pdf"
+    }
+  },
+  {
     "title": "Result of B.Sc. Nursing First (1st) Semester Examination July/Aug-2026 (R.No. 26515608, 26516048)",
     "summary": "Result list released. Open the PDF and search for your register number.",
     "points": [],
