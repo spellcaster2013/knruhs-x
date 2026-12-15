@@ -818,6 +818,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.0, \"deadline\": 0, \"detected_at\": \"2026-12-15T11:35:30+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"03fced5da8\", \"points\": [], \"posted\": {\"app\": \"2026-12-15T11:35:30+05:30\"}, \"published_at\": \"2026-12-15T11:35:30+05:30\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/151226continuationfee.PDF\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Submission of annual continuation and inspection fee for Session 2027-28\", \"title\": \"Submission of annual continuation and inspection fee for Session 2027-28\", \"type\": \"circular\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-15T11:35:30+05:30"
+  },
+  "6626f2acc6": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-15T12:20:56+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.7, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"6626f2acc6\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/151226bscnsg2sem.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"(revised) result gazette of B.SC. nursing II semester (annual) EXAM. OCT.-2025\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-15T12:20:56+05:30"
   }
  },
  "auto": {
@@ -830,7 +843,8 @@
    "app"
   ],
   "log": [
-   1797314730.1485693
+   1797314730.1485693,
+   1797317456.176723
   ],
   "target_since": {
    "app": 1795588683.4377007
