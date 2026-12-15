@@ -647,8 +647,21 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1799087340000, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"84d798661a\", \"points\": [\"Date Subject Time Venue 21.01.2027 Anatomy Paper \\u2013 I 11 am to 2.00 pm (New Regulation)\", \"Oral and Practical Examination will commence on 04.02.2027 and will have to be completed within 16.02.2027.\", \"COE/UHS/ 2026 /1(12)/2026 Date : 14.12.2026 Copy forwarded for favour of information & necessary action to : 1.\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-1st-Professional-MBBS-Examinations-January-February2027-New-Regulations-Batch-2025-2026.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Medical College & Hospital, South 24 PGS/ Rampurhat Govt. Medical College & Hospital, Rampurhat/ Raiganj Govt.\", \"title\": \"Schedule of 1st Professional MBBS Examination January-February,2027(Batch :2025-2026) (New Regulations)\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1799087340000, \"detected_at\": \"2026-12-15T14:20:11+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"84d798661a\", \"points\": [\"Date Subject Time Venue 21.01.2027 Anatomy Paper \\u2013 I 11 am to 2.00 pm (New Regulation)\", \"Oral and Practical Examination will commence on 04.02.2027 and will have to be completed within 16.02.2027.\", \"COE/UHS/ 2026 /1(12)/2026 Date : 14.12.2026 Copy forwarded for favour of information & necessary action to : 1.\"], \"posted\": {\"app\": \"2026-12-15T14:20:11+05:30\"}, \"published_at\": \"2026-12-15T14:20:11+05:30\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-1st-Professional-MBBS-Examinations-January-February2027-New-Regulations-Batch-2025-2026.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Medical College & Hospital, South 24 PGS/ Rampurhat Govt. Medical College & Hospital, Rampurhat/ Raiganj Govt.\", \"title\": \"Schedule of 1st Professional MBBS Examination January-February,2027(Batch :2025-2026) (New Regulations)\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-15T14:20:11+05:30"
+  },
+  "99ecf0e955": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-15T14:35:32+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"99ecf0e955\", \"points\": [\"COE/UHS/ 2027 /1(12)/2026 Date : 14.12.2026 Copy forwarded for favour of information & necessary action to : 1.\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Venue-of-Post-Graduate-Degree-Diploma-Oral-and-Practical-Examinations-February-2027.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Sub : Schedule of venue of Post Graduate Degree & Diploma Oral & Practical Examinations February,2027. Sir/Madam, I am sending herewith Schedule of Venue of the Post Graduate Degree & Diploma Oral & Practical Examinations February,2027 for wide circulation amongst all concerned.\", \"title\": \"Schedule of venue of Post Graduate Degree & Diploma Oral & Practical February,2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-15T14:35:32+05:30"
   }
  },
  "auto": {
@@ -661,7 +674,8 @@
    "app"
   ],
   "log": [
-   1797324611.286552
+   1797324611.286552,
+   1797325532.989039
   ],
   "target_since": {
    "app": 1795586684.093776
