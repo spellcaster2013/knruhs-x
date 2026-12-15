@@ -1505,7 +1505,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"a62e293ed2\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261215191904317.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"MBBS 2023-24 Final_Part I Pass_Percentage\", \"type\": \"result\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-15T19:33:51+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"a62e293ed2\", \"points\": [], \"posted\": {\"app\": \"2026-12-15T19:33:51+05:30\"}, \"published_at\": \"2026-12-15T19:33:51+05:30\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261215191904317.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"MBBS 2023-24 Final_Part I Pass_Percentage\", \"type\": \"result\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-15T19:33:51+05:30"
   },
   "0f88f7a823": {
@@ -1518,7 +1518,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-15T19:33:50+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"0f88f7a823\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261215191904363.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"MBBS 2024-25 Second Year Pass Percentage\", \"type\": \"result\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-15T19:33:50+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"0f88f7a823\", \"points\": [], \"posted\": {\"app\": \"2026-12-15T19:33:51+05:30\"}, \"published_at\": \"2026-12-15T19:33:51+05:30\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261215191904363.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"MBBS 2024-25 Second Year Pass Percentage\", \"type\": \"result\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-15T19:33:51+05:30"
   },
   "4eb44fcf38": {
@@ -1531,7 +1531,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-15T19:33:49+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"4eb44fcf38\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261215191904380.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"MBBS 2025-26 First Year Pass Percentage\", \"type\": \"result\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-15T19:33:49+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"4eb44fcf38\", \"points\": [], \"posted\": {\"app\": \"2026-12-15T19:33:51+05:30\"}, \"published_at\": \"2026-12-15T19:33:51+05:30\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261215191904380.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"MBBS 2025-26 First Year Pass Percentage\", \"type\": \"result\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-15T19:33:51+05:30"
   }
  },
