@@ -5942,10 +5942,33 @@
   },
   "daf735a0a4": {
    "status": "new",
-   "posted": {},
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      916,
+      917,
+      918,
+      919,
+      920
+     ],
+     "at": "2026-12-16T18:19:26+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122116397901554374",
+     "at": "2026-12-16T18:19:38+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "17966277426000779",
+     "at": "2026-12-16T18:20:31+05:30",
+     "by": "auto"
+    }
+   },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.84, \"deadline\": 0, \"detected_at\": \"2026-12-16T17:24:45+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"daf735a0a4\", \"points\": [], \"posted\": {}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/UG-CQ-College_Wise_P6-dec-16.pdf\", \"status\": \"pending\", \"stream\": \"ayush\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"UG ayush admissions under competent authority quota for the academic year 2026-27-college wise allotment list in additional stray vacancy phase of cou\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
-   "admin_alerted": true
+   "fs_sig": "{\"confidence\": 0.84, \"deadline\": 0, \"detected_at\": \"2026-12-16T17:24:45+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"daf735a0a4\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-16T18:19:38+05:30\", \"instagram\": \"2026-12-16T18:20:31+05:30\", \"telegram\": \"2026-12-16T18:19:26+05:30\"}, \"published_at\": \"2026-12-16T18:19:26+05:30\", \"published_day\": \"16 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/daf735a0a4/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/daf735a0a4/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/daf735a0a4/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/daf735a0a4/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/daf735a0a4/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/UG-CQ-College_Wise_P6-dec-16.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"UG ayush admissions under competent authority quota for the academic year 2026-27-college wise allotment list in additional stray vacancy phase of cou\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-16T18:20:32+05:30"
   }
  },
  "auto": {
@@ -5960,16 +5983,7 @@
    "instagram"
   ],
   "log": [
-   1797421137.0641098,
-   1797421187.7971025,
-   1797421239.5097265,
-   1797421291.7020605,
-   1797421343.427648,
-   1797421393.370875,
-   1797421438.2485664,
-   1797421486.5311277,
-   1797421534.3320909,
-   1797421581.1825213
+   1797425362.9566748
   ],
   "all": true,
   "target_since": {
