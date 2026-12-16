@@ -1141,7 +1141,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"c5f9bd8f66\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Revised-Datesheet-Paramedical-2nd-Year.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Revised Datesheet for B.Sc. Paramedical (MLT) Courses 2nd year Annual/Reappear Examinations December 2026\", \"title\": \"Revised Datesheet for B.Sc. Paramedical (MLT) Courses 2nd year Annual/Reappear Examinations December 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-16T14:23:29+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"c5f9bd8f66\", \"points\": [], \"posted\": {\"app\": \"2026-12-16T14:23:29+05:30\"}, \"published_at\": \"2026-12-16T14:23:29+05:30\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Revised-Datesheet-Paramedical-2nd-Year.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Revised Datesheet for B.Sc. Paramedical (MLT) Courses 2nd year Annual/Reappear Examinations December 2026\", \"title\": \"Revised Datesheet for B.Sc. Paramedical (MLT) Courses 2nd year Annual/Reappear Examinations December 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-16T14:23:29+05:30"
   },
   "da0108ad41": {
@@ -1154,7 +1154,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-16T14:23:27+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"da0108ad41\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Revised-Date-sheet-3rd-Year.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Revised Datesheet for B.Sc. Paramedical (MLT) Courses 3rd year Annual/Reappear Examinations December 2026\", \"title\": \"Revised Datesheet for B.Sc. Paramedical (MLT) Courses 3rd year Annual/Reappear Examinations December 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-16T14:23:27+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"da0108ad41\", \"points\": [], \"posted\": {\"app\": \"2026-12-16T14:23:29+05:30\"}, \"published_at\": \"2026-12-16T14:23:29+05:30\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Revised-Date-sheet-3rd-Year.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Revised Datesheet for B.Sc. Paramedical (MLT) Courses 3rd year Annual/Reappear Examinations December 2026\", \"title\": \"Revised Datesheet for B.Sc. Paramedical (MLT) Courses 3rd year Annual/Reappear Examinations December 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-16T14:23:29+05:30"
   },
   "841b680b52": {
@@ -1167,7 +1167,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-16T14:23:25+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"841b680b52\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Paramedical-Notice.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Notice regarding Revised Schedule for B.Sc. Paramedical (MLT) 2nd & 3rd Year Annual/Re-appear University\", \"title\": \"Notice regarding Revised Schedule for B.Sc. Paramedical (MLT) 2nd & 3rd Year Annual/Re-appear University\", \"type\": \"circular\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-16T14:23:25+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"841b680b52\", \"points\": [], \"posted\": {\"app\": \"2026-12-16T14:23:29+05:30\"}, \"published_at\": \"2026-12-16T14:23:29+05:30\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Paramedical-Notice.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Notice regarding Revised Schedule for B.Sc. Paramedical (MLT) 2nd & 3rd Year Annual/Re-appear University\", \"title\": \"Notice regarding Revised Schedule for B.Sc. Paramedical (MLT) 2nd & 3rd Year Annual/Re-appear University\", \"type\": \"circular\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-16T14:23:29+05:30"
   }
  },
