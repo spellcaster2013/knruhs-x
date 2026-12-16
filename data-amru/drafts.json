@@ -1,5 +1,80 @@
 [
   {
+    "title": "Revised Datesheet for B.Sc. Paramedical (MLT) Courses 2nd year Annual/Reappear Examinations December 2026",
+    "summary": "Revised Datesheet for B.Sc. Paramedical (MLT) Courses 2nd year Annual/Reappear Examinations December 2026",
+    "points": [],
+    "stream": "allied",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "e89af500_Revised_Datesheet_Paramedical_2nd_Year.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://amruhp.ac.in/wp-content/uploads/2026/12/Revised-Datesheet-Paramedical-2nd-Year.pdf",
+      "published": "2026-12-16T14:17:07+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-16T14:23:29+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/e89af500_Revised_Datesheet_Paramedical_2nd_Year.pdf"
+    }
+  },
+  {
+    "title": "Revised Datesheet for B.Sc. Paramedical (MLT) Courses 3rd year Annual/Reappear Examinations December 2026",
+    "summary": "Revised Datesheet for B.Sc. Paramedical (MLT) Courses 3rd year Annual/Reappear Examinations December 2026",
+    "points": [],
+    "stream": "allied",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "b1b18556_Revised_Date_sheet_3rd_Year.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://amruhp.ac.in/wp-content/uploads/2026/12/Revised-Date-sheet-3rd-Year.pdf",
+      "published": "2026-12-16T14:17:01+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-16T14:23:27+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/b1b18556_Revised_Date_sheet_3rd_Year.pdf"
+    }
+  },
+  {
+    "title": "Notice regarding Revised Schedule for B.Sc. Paramedical (MLT) 2nd & 3rd Year Annual/Re-appear University",
+    "summary": "Notice regarding Revised Schedule for B.Sc. Paramedical (MLT) 2nd & 3rd Year Annual/Re-appear University",
+    "points": [],
+    "stream": "allied",
+    "type": "circular",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "83b2e639_Paramedical_Notice.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://amruhp.ac.in/wp-content/uploads/2026/12/Paramedical-Notice.pdf",
+      "published": "2026-12-16T14:16:55+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-16T14:23:25+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/83b2e639_Paramedical_Notice.pdf"
+    }
+  },
+  {
     "title": "Schedule for Retotalling of BDS 1st Year Annual & Supplementary Examination held in the month of August ,2026",
     "summary": "Application for Retotaling shall remain open from 16-12-2026 to 18-12-2026. Fee for retotaling is Rs.600/- per subject. (Dr. jesh Kumar)",
     "points": [],
