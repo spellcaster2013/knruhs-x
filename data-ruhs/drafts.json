@@ -1,5 +1,31 @@
 [
   {
+    "title": "Notification for Lateral Entry-2026-27 Dated 16-12-2026",
+    "summary": "Notification for Lateral Entry-2026-27 Dated 16-12-2026",
+    "points": [],
+    "stream": "general",
+    "type": "circular",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://old.ruhsraj.org/cms/uploads/2026/12/Notification_for_Lateral_Entry_2026_27_dated_16_12_2026_final_3099.pdf",
+      "published": "2026-12-01T12:00:00+05:30",
+      "confidence": 0.0,
+      "flags": [
+        "stream-unsure",
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-16T18:06:52+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
     "title": "Time table BSC nursing i sem to viii sem exam FEB. 2027",
     "summary": "Time table BSC nursing i sem to viii sem exam FEB. 2027",
     "points": [],

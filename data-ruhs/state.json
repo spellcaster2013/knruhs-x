@@ -311,6 +311,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-08T12:52:43+05:30\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"7657483db0\", \"points\": [], \"posted\": {\"app\": \"2026-12-08T12:52:43+05:30\"}, \"published_at\": \"2026-12-08T12:52:43+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://old.ruhsraj.org/cms/uploads/2026/12/MSC_NURSING_PRE_AND_FINAL_SUPP._EXAM_FEB.2027_1347.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Time table MSC nursing pre and final (supp.) exam feb 2027\", \"title\": \"Time table MSC nursing pre and final (supp.) exam feb 2027\", \"type\": \"exam\", \"university\": \"ruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-08T12:52:43+05:30"
+  },
+  "51afade019": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-16T18:06:52+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"link-only\"], \"id\": \"51afade019\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://old.ruhsraj.org/cms/uploads/2026/12/Notification_for_Lateral_Entry_2026_27_dated_16_12_2026_final_3099.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Notification for Lateral Entry-2026-27 Dated 16-12-2026\", \"title\": \"Notification for Lateral Entry-2026-27 Dated 16-12-2026\", \"type\": \"circular\", \"university\": \"ruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-16T18:06:52+05:30"
   }
  },
  "auto": {
@@ -322,7 +335,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797424612.641302
+  ],
   "target_since": {
    "app": 1795585631.6630006
   },
