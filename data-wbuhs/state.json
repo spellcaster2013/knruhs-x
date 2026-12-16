@@ -662,6 +662,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-15T14:35:32+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"99ecf0e955\", \"points\": [\"COE/UHS/ 2027 /1(12)/2026 Date : 14.12.2026 Copy forwarded for favour of information & necessary action to : 1.\"], \"posted\": {\"app\": \"2026-12-15T14:35:32+05:30\"}, \"published_at\": \"2026-12-15T14:35:32+05:30\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Venue-of-Post-Graduate-Degree-Diploma-Oral-and-Practical-Examinations-February-2027.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Sub : Schedule of venue of Post Graduate Degree & Diploma Oral & Practical Examinations February,2027. Sir/Madam, I am sending herewith Schedule of Venue of the Post Graduate Degree & Diploma Oral & Practical Examinations February,2027 for wide circulation amongst all concerned.\", \"title\": \"Schedule of venue of Post Graduate Degree & Diploma Oral & Practical February,2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-15T14:35:32+05:30"
+  },
+  "e8bb61b1dc": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-16T14:12:16+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"e8bb61b1dc\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Submission-of-Dissertation-of-Master-of-Public-Health-for-academic-year-2023-2026.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Submission of Dissertation of Master of Public Health for academic year 2023-2026\", \"title\": \"Submission of Dissertation of Master of Public Health for academic year 2023-2026\", \"type\": \"circular\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-16T14:12:16+05:30"
   }
  },
  "auto": {
@@ -673,7 +686,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797410536.7875562
+  ],
   "target_since": {
    "app": 1795586684.093776
   },
