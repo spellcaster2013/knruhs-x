@@ -322,7 +322,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"link-only\"], \"id\": \"51afade019\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://old.ruhsraj.org/cms/uploads/2026/12/Notification_for_Lateral_Entry_2026_27_dated_16_12_2026_final_3099.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Notification for Lateral Entry-2026-27 Dated 16-12-2026\", \"title\": \"Notification for Lateral Entry-2026-27 Dated 16-12-2026\", \"type\": \"circular\", \"university\": \"ruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.0, \"deadline\": 0, \"detected_at\": \"2026-12-16T18:06:52+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"link-only\"], \"id\": \"51afade019\", \"points\": [], \"posted\": {\"app\": \"2026-12-16T18:06:52+05:30\"}, \"published_at\": \"2026-12-16T18:06:52+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://old.ruhsraj.org/cms/uploads/2026/12/Notification_for_Lateral_Entry_2026_27_dated_16_12_2026_final_3099.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Notification for Lateral Entry-2026-27 Dated 16-12-2026\", \"title\": \"Notification for Lateral Entry-2026-27 Dated 16-12-2026\", \"type\": \"circular\", \"university\": \"ruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-16T18:06:52+05:30"
   }
  },
