@@ -5628,6 +5628,37 @@
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1797481800000, \"detected_at\": \"2026-12-16T15:18:56+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"022d606a88\", \"points\": [\"From 03.30 PM on 16.12.2026 to 10.00 AM on 17.12.2026.\", \"Candidates are advised to complete the online registration and upload the required certificates within the stipulated time.\"], \"posted\": {\"facebook\": \"2026-12-16T15:22:12+05:30\", \"instagram\": \"2026-12-16T15:22:52+05:30\", \"telegram\": \"2026-12-16T15:22:04+05:30\"}, \"published_at\": \"2026-12-16T15:22:04+05:30\", \"published_day\": \"16 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/022d606a88/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/022d606a88/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/022d606a88/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/022d606a88/slide-4.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BHMS-MQ-REOPENING-OF-REGISTRATIONS-26-27-dec-16.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Those who have already registered need not to register. For other details regarding eligibility criteria, required certificates and admission procedures, candidates are advised to refer to the earlier notification and prospectus available on the University website.\", \"title\": \"BHMS course admissions under management quota for the academic year 2026-27-notification for reopening of online registrations\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "admin_alerted": true,
    "pushed": "2026-12-16T15:22:52+05:30"
+  },
+  "a423acb2e4": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      880,
+      881,
+      882,
+      883,
+      884,
+      885
+     ],
+     "at": "2026-12-16T16:07:36+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122116355739554374",
+     "at": "2026-12-16T16:07:51+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18103859561653958",
+     "at": "2026-12-16T16:08:44+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.8, \"deadline\": 1797532140000, \"detected_at\": \"2026-12-16T16:04:27+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"a423acb2e4\", \"points\": [\"The University fee once paid shall not be refunded under any circumstances.\", \"There is no limit to the number of options. c) Candidates are informed that they have to exercise web options to the course and colleges in which\\u2026\", \"The pass word consists of SIX letter code with English capital A to Z. (For details read instructions to the candidates before exercising web\\u2026\", \"Candidates are directed to login to check their allotment status on Website https://tsmdayushaiq.tsche.in/ without fail.\"], \"posted\": {\"facebook\": \"2026-12-16T16:07:51+05:30\", \"instagram\": \"2026-12-16T16:08:44+05:30\", \"telegram\": \"2026-12-16T16:07:36+05:30\"}, \"published_at\": \"2026-12-16T16:07:36+05:30\", \"published_day\": \"16 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a423acb2e4/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a423acb2e4/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a423acb2e4/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a423acb2e4/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a423acb2e4/slide-5.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a423acb2e4/slide-6.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AYUSH-AIQ-MOP-UP-PHASE-WEBOPTIONS-NOTIFICATION-2026-27.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Candidates who were allotted a seat in the previous phases of counselling but did not join the course and who joined and subsequently discontinued the course, shall not be eligible to exercise web options in the Mop up phase of counselling. 2. UNIVERSITY FEE: Allotted Candidates have to pay\\u2026\", \"title\": \"MD homoeopathy course admissions under all india quota for the academic year 2026-27-notification for exercising web options for mop up phase of web c\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2026-12-16T16:08:45+05:30"
   }
  },
  "auto": {
@@ -5642,7 +5673,8 @@
    "instagram"
   ],
   "log": [
-   1797414721.0213182
+   1797414721.0213182,
+   1797417452.0464926
   ],
   "all": true,
   "target_since": {
