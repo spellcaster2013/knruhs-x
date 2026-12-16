@@ -253,7 +253,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"7c02172d00\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://rguhs.ac.in/uploads/notifications/1797416452640-118850937.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Publication of Fee Notification and timetable for appearing to Post Graduate Diploma Supplementary Theory Examinations during February-2027\", \"title\": \"Publication of Fee Notification and timetable for appearing to Post Graduate Diploma Supplementary Theory Examinations during February-2027\", \"type\": \"exam\", \"university\": \"rguhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-16T17:18:12+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"7c02172d00\", \"points\": [], \"posted\": {\"app\": \"2026-12-16T17:18:12+05:30\"}, \"published_at\": \"2026-12-16T17:18:12+05:30\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://rguhs.ac.in/uploads/notifications/1797416452640-118850937.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Publication of Fee Notification and timetable for appearing to Post Graduate Diploma Supplementary Theory Examinations during February-2027\", \"title\": \"Publication of Fee Notification and timetable for appearing to Post Graduate Diploma Supplementary Theory Examinations during February-2027\", \"type\": \"exam\", \"university\": \"rguhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-16T17:18:12+05:30"
   }
  },
