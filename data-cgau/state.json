@@ -610,6 +610,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-15T16:26:32+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"6b0dbc4cb6\", \"points\": [], \"posted\": {\"app\": \"2026-12-15T16:26:34+05:30\"}, \"published_at\": \"2026-12-15T16:26:34+05:30\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1797331887_IGJ1orlY.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Witheld Result of B.A.M.S. First (1st) Professional Examination April/May-2026 (R.No. 24210025, 23217974)\", \"type\": \"result\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-15T16:26:34+05:30"
+  },
+  "c4025ef498": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-16T15:43:07+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"c4025ef498\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1797415439_mfPu2st0.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Witheld Result of M.B.B.S. Second (2nd) Year Examination Sep-2026 (R.No. 23016388, 24011415)\", \"type\": \"result\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-16T15:43:07+05:30"
   }
  },
  "auto": {
@@ -621,7 +634,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797415987.8814886
+  ],
   "target_since": {
    "app": 1795589751.5500526
   },
