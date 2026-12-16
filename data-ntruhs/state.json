@@ -1546,6 +1546,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1797586200000, \"detected_at\": \"2026-12-16T15:55:22+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"f757988d91\", \"points\": [], \"posted\": {\"app\": \"2026-12-16T15:55:22+05:30\"}, \"published_at\": \"2026-12-16T15:55:22+05:30\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261216154212673.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"UG AYUSH Courses 2026-27 - CQ - Special Stray Vacancy Round College Wise Allotments\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-16T15:55:22+05:30"
+  },
+  "4249aeddd3": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-16T17:49:56+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.8, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"4249aeddd3\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261216173918210.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Allied and Healthcare Courses 2026-27 - CQ - List of Not-Reported Candidates after Phase-II of Counselling\", \"title\": \"Allied and Healthcare Courses 2026-27 - CQ - List of Not-Reported Candidates after Phase-II of Counselling\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-16T17:49:56+05:30"
   }
  },
  "auto": {
@@ -1557,7 +1570,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797423596.858758
+  ],
   "target_since": {
    "app": 1795534573.20719
   },
