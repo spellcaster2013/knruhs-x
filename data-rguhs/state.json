@@ -242,6 +242,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.95, \"deadline\": 1801852140000, \"detected_at\": \"2026-12-15T17:38:53+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"3674bed447\", \"points\": [\"Students are required to pay the PDC and convocation fee along with the examination fees. 2.\", \"The failed students [repeaters] need not pay the PDC fee and convocation fee as it has been paid by the students in the earlier examinations.\", \"Change of Examination centre is not permitted. 5.\", \"Only neutral expression \\u2022 Eyes: Open and looking directly at camera \\u2022 Dimensions and size (pixels): 10KB to 50KB for pixels: 130 X 160 Minimum and\\u2026\"], \"posted\": {\"app\": \"2026-12-15T17:38:55+05:30\"}, \"published_at\": \"2026-12-15T17:38:55+05:30\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://rguhs.ac.in/uploads/notifications/1797329519659-664905361.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"The Fellowship/Certificate Course Examinations are scheduled to be held on 17.02.2027 and 18.02.2027. The dates for submission of examination application form and payment of Exam Fee are notified as follows.\", \"title\": \"Conduct of Examinations for Fellowship/Certificate Courses during February-2027. The Fellowship/Certificate Course Examinations are scheduled to be he\", \"type\": \"exam\", \"university\": \"rguhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-15T17:38:55+05:30"
+  },
+  "7c02172d00": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-16T17:18:12+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"7c02172d00\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://rguhs.ac.in/uploads/notifications/1797416452640-118850937.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Publication of Fee Notification and timetable for appearing to Post Graduate Diploma Supplementary Theory Examinations during February-2027\", \"title\": \"Publication of Fee Notification and timetable for appearing to Post Graduate Diploma Supplementary Theory Examinations during February-2027\", \"type\": \"exam\", \"university\": \"rguhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-16T17:18:12+05:30"
   }
  },
  "auto": {
@@ -253,7 +266,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797421692.8815756
+  ],
   "target_since": {
    "app": 1795550743.5431905
   },
