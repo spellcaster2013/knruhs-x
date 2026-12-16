@@ -1,5 +1,53 @@
 [
   {
+    "title": "Publication of fee structure of Private Dental Universties/ Private Dental Colleges for shifting/adjustment of PDM Dental College students",
+    "summary": "Publication of fee structure of Private Dental Universties/ Private Dental Colleges for shifting/adjustment of PDM Dental College students",
+    "points": [],
+    "stream": "bds",
+    "type": "circular",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "64aa40f3_fee_strucutre_of_various_private_dental_colleges_and_universties.pdf",
+    "pages": 16,
+    "meta": {
+      "source_url": "https://uhsr.ac.in/sites/default/files/2026-12/fee-strucutre-of-various-private-dental-colleges-and-universties.pdf",
+      "published": "2026-12-16T19:33:25+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-16T19:36:52+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/64aa40f3_fee_strucutre_of_various_private_dental_colleges_and_universties.pdf"
+    }
+  },
+  {
+    "title": "Result gazette of B.SC. nursing first semester (supplementary) EXAM. OCT.-2025",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "nursing",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "ba906f77_result_gazette_of_b.sc_nursing_i_semester_supplementary_exam_oct_2025.pdf",
+    "pages": 32,
+    "meta": {
+      "source_url": "https://uhsr.ac.in/sites/default/files/2026-12/result-gazette-of-b.sc-nursing-i-semester-supplementary%29-exam-oct-2025.pdf",
+      "published": "2026-12-16T19:34:57+05:30",
+      "confidence": 0.67,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-16T19:36:47+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/ba906f77_result_gazette_of_b.sc_nursing_i_semester_supplementary_exam_oct_2025.pdf"
+    }
+  },
+  {
     "title": "Result gazette of B.P.T. first year (supplementary) EXAM. FEB.-2026",
     "summary": "Result list released. Open the PDF and search for your register number.",
     "points": [],
