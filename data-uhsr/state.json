@@ -855,7 +855,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"4a3acc0fd0\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/fee-strucutre-of-various-private-dental-colleges-and-universties.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Publication of fee structure of Private Dental Universties/ Private Dental Colleges for shifting/adjustment of PDM Dental College students\", \"title\": \"Publication of fee structure of Private Dental Universties/ Private Dental Colleges for shifting/adjustment of PDM Dental College students\", \"type\": \"circular\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-16T19:36:52+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"4a3acc0fd0\", \"points\": [], \"posted\": {\"app\": \"2026-12-16T19:36:52+05:30\"}, \"published_at\": \"2026-12-16T19:36:52+05:30\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/fee-strucutre-of-various-private-dental-colleges-and-universties.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Publication of fee structure of Private Dental Universties/ Private Dental Colleges for shifting/adjustment of PDM Dental College students\", \"title\": \"Publication of fee structure of Private Dental Universties/ Private Dental Colleges for shifting/adjustment of PDM Dental College students\", \"type\": \"circular\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-16T19:36:52+05:30"
   },
   "d44085c371": {
@@ -868,7 +868,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.67, \"deadline\": 0, \"detected_at\": \"2026-12-16T19:36:47+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"d44085c371\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/result-gazette-of-b.sc-nursing-i-semester-supplementary%29-exam-oct-2025.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result gazette of B.SC. nursing first semester (supplementary) EXAM. OCT.-2025\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.67, \"deadline\": 0, \"detected_at\": \"2026-12-16T19:36:47+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"d44085c371\", \"points\": [], \"posted\": {\"app\": \"2026-12-16T19:36:52+05:30\"}, \"published_at\": \"2026-12-16T19:36:52+05:30\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/result-gazette-of-b.sc-nursing-i-semester-supplementary%29-exam-oct-2025.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result gazette of B.SC. nursing first semester (supplementary) EXAM. OCT.-2025\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-16T19:36:52+05:30"
   }
  },
