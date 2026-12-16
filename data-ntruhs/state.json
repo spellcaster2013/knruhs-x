@@ -1533,6 +1533,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-15T19:33:49+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"4eb44fcf38\", \"points\": [], \"posted\": {\"app\": \"2026-12-15T19:33:51+05:30\"}, \"published_at\": \"2026-12-15T19:33:51+05:30\", \"published_day\": \"15 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261215191904380.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"MBBS 2025-26 First Year Pass Percentage\", \"type\": \"result\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-15T19:33:51+05:30"
+  },
+  "f757988d91": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-16T15:55:22+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1797586200000, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"f757988d91\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261216154212673.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"UG AYUSH Courses 2026-27 - CQ - Special Stray Vacancy Round College Wise Allotments\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-16T15:55:22+05:30"
   }
  },
  "auto": {
@@ -1544,7 +1557,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797416722.9206545
+  ],
   "target_since": {
    "app": 1795534573.20719
   },

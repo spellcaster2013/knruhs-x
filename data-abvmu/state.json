@@ -441,6 +441,201 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-10T14:08:30+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"bc7de39281\", \"points\": [], \"posted\": {\"app\": \"2026-12-10T14:08:30+05:30\"}, \"published_at\": \"2026-12-10T14:08:30+05:30\", \"published_day\": \"10 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/21776.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Scrutiny Fee Notice for Bachelor of Paramedical 6th Semester Supplementary Exam (BOTT, B.ASLP, BMLS, BMRIT, BOT, B.OPTOM, BPT) - Batch 2022\", \"title\": \"Scrutiny Fee Notice for Bachelor of Paramedical 6th Semester Supplementary Exam (BOTT, B.ASLP, BMLS, BMRIT, BOT, B.OPTOM, BPT) - Batch 2022\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-10T14:08:30+05:30"
+  },
+  "10d5d4a178": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-16T15:56:07+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"10d5d4a178\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/22327.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Fee Notice Regarding B.Sc Nursing 8th Semester Batch - 2021-22 Supplementary Exam\", \"title\": \"Fee Notice Regarding B.Sc Nursing 8th Semester Batch - 2021-22 Supplementary Exam\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-16T15:56:07+05:30"
+  },
+  "ea52a46d75": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-16T15:56:07+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"ea52a46d75\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/22324.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Fee Notice Regarding B.Sc Nursing 1st Semester Batch - 2025-26 Main Ex-Exam\", \"title\": \"Fee Notice Regarding B.Sc Nursing 1st Semester Batch - 2025-26 Main Ex-Exam\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-16T15:56:07+05:30"
+  },
+  "644487881b": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-16T15:56:07+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-16T15:56:06+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"644487881b\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/22323000.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Fee Notice Regarding B.Sc Nursing 1st Semester Batch - 2021-22, 2022-23, 2023-24 2024-25 & 2025-26 Supplementary Exam\", \"title\": \"Fee Notice Regarding B.Sc Nursing 1st Semester Batch - 2021-22, 2022-23, 2023-24 2024-25 & 2025-26 Supplementary Exam\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-16T15:56:07+05:30"
+  },
+  "f80e91f8d9": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-16T15:56:07+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-16T15:56:06+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"f80e91f8d9\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/22326.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Fee Notice Regarding B.Sc Nursing 8th Semester Batch - 2021-22 Main Ex-Exam\", \"title\": \"Fee Notice Regarding B.Sc Nursing 8th Semester Batch - 2021-22 Main Ex-Exam\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-16T15:56:07+05:30"
+  },
+  "d64a439b9e": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-16T15:56:07+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-16T15:56:05+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"d64a439b9e\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/22331.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Fee Notice Regarding B.Sc Nursing 7th Semester Batch - 2021-22 & 2022-23 Supplementary Exam\", \"title\": \"Fee Notice Regarding B.Sc Nursing 7th Semester Batch - 2021-22 & 2022-23 Supplementary Exam\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-16T15:56:07+05:30"
+  },
+  "9eb45408c3": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-16T15:56:07+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-16T15:56:05+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"9eb45408c3\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/22328.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Fee Notice Regarding B.Sc Nursing 1st Semester Batch - 2026-27 Regular Exam\", \"title\": \"Fee Notice Regarding B.Sc Nursing 1st Semester Batch - 2026-27 Regular Exam\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-16T15:56:07+05:30"
+  },
+  "00803b95a2": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-16T15:56:07+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-16T15:56:05+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"00803b95a2\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/22325.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Fee Notice Regarding B.Sc Nursing 8th Semester Batch - 2022-23 Regular Exam\", \"title\": \"Fee Notice Regarding B.Sc Nursing 8th Semester Batch - 2022-23 Regular Exam\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-16T15:56:07+05:30"
+  },
+  "4e6b9a6459": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-16T15:56:07+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-16T15:56:04+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"4e6b9a6459\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/22334.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Fee Notice Regarding B.Sc Nursing 5th Semester Batch - 2021-22 & 2022-23 & 2023-24 Supplementary Exam\", \"title\": \"Fee Notice Regarding B.Sc Nursing 5th Semester Batch - 2021-22 & 2022-23 & 2023-24 Supplementary Exam\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-16T15:56:07+05:30"
+  },
+  "ddebf96af1": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-16T15:56:07+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-16T15:56:04+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"ddebf96af1\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/22329.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Fee Notice Regarding B.Sc Nursing 7th Semester Batch - 2023-24 Regular Exam\", \"title\": \"Fee Notice Regarding B.Sc Nursing 7th Semester Batch - 2023-24 Regular Exam\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-16T15:56:07+05:30"
+  },
+  "cf2cd2ca3e": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-16T15:56:07+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-16T15:56:04+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"cf2cd2ca3e\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/22330.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Fee Notice Regarding B.Sc Nursing 7th Semester Batch - 2022-23 Main Ex-Exam\", \"title\": \"Fee Notice Regarding B.Sc Nursing 7th Semester Batch - 2022-23 Main Ex-Exam\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-16T15:56:07+05:30"
+  },
+  "f899682fa5": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-16T15:56:07+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-16T15:56:03+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"f899682fa5\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/22337.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Fee Notice Regarding B.Sc Nursing 3rd Semester Batch - 2021-22, 2022-23, 2023-24 & 2024-25 Supplementary Exam\", \"title\": \"Fee Notice Regarding B.Sc Nursing 3rd Semester Batch - 2021-22, 2022-23, 2023-24 & 2024-25 Supplementary Exam\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-16T15:56:07+05:30"
+  },
+  "5a638668b8": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-16T15:56:07+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-16T15:56:03+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"5a638668b8\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/22332.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Fee Notice Regarding B.Sc Nursing 5th Semester Batch - 2024-25 Regular Exam\", \"title\": \"Fee Notice Regarding B.Sc Nursing 5th Semester Batch - 2024-25 Regular Exam\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-16T15:56:07+05:30"
+  },
+  "e9ff2800ca": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-16T15:56:07+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-16T15:56:03+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"e9ff2800ca\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/22333.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Fee Notice Regarding B.Sc Nursing 5th Semester Batch - 2023-24 Main Ex-Exam\", \"title\": \"Fee Notice Regarding B.Sc Nursing 5th Semester Batch - 2023-24 Main Ex-Exam\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-16T15:56:07+05:30"
+  },
+  "504c6d77fa": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-16T15:56:07+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-16T15:56:02+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"504c6d77fa\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/22335.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Fee Notice Regarding B.Sc Nursing 3rd Semester Batch - 2025-26 Regular Exam\", \"title\": \"Fee Notice Regarding B.Sc Nursing 3rd Semester Batch - 2025-26 Regular Exam\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-16T15:56:07+05:30"
+  },
+  "c4cb8d7843": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-16T15:56:07+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-16T15:56:02+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"c4cb8d7843\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/22336.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Fee Notice Regarding B.Sc Nursing 3rd Semester Batch - 2024-25 Main Ex-Exam\", \"title\": \"Fee Notice Regarding B.Sc Nursing 3rd Semester Batch - 2024-25 Main Ex-Exam\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-16T15:56:07+05:30"
   }
  },
  "auto": {
@@ -452,7 +647,23 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797416767.7231476,
+   1797416767.724398,
+   1797416767.7256906,
+   1797416767.726964,
+   1797416767.7282236,
+   1797416767.729514,
+   1797416767.7308726,
+   1797416767.7322056,
+   1797416767.733454,
+   1797416767.7347124,
+   1797416767.7360451,
+   1797416767.7372963,
+   1797416767.738572,
+   1797416767.739875,
+   1797416767.7411747
+  ],
   "target_since": {
    "app": 1795585000.6786623
   },
