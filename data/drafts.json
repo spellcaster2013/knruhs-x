@@ -1,5 +1,51 @@
 [
   {
+    "title": "PG ayush admissions under competent authority quota for the AY 2026-27 - final college wise allotments in second phase of counselling",
+    "summary": "List released. Open the PDF and search for your name or roll number.",
+    "points": [],
+    "stream": "ayush",
+    "type": "counselling",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "ebbec1ce_pg-ayush-College_Wise_P2.pdf",
+    "pages": 10,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/pg-ayush-College_Wise_P2.pdf",
+      "published": "2026-12-16T13:56:23+05:30",
+      "confidence": 0.83,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-16T14:04:42+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/ebbec1ce_pg-ayush-College_Wise_P2.pdf"
+    }
+  },
+  {
+    "title": "MD homoeopathy course admissions under management quota for the academic year 2026-27-college wise allotments list in second phase",
+    "summary": "List released. Open the PDF and search for your name or roll number.",
+    "points": [],
+    "stream": "ayush",
+    "type": "counselling",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "2ab4f50c_MQ-College_Wise_P2-Copy.pdf",
+    "pages": 3,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MQ-College_Wise_P2-Copy.pdf",
+      "published": "2026-12-16T13:59:15+05:30",
+      "confidence": 0.56,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-16T14:04:40+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/2ab4f50c_MQ-College_Wise_P2-Copy.pdf"
+    }
+  },
+  {
     "title": "Admissions into MSC nursing course under competent authority quota for the academic year 2026-27 - pwd applied candidates list",
     "summary": "Admissions into MSC nursing course under competent authority quota for the academic year 2026-27 - pwd applied candidates list",
     "points": [],
