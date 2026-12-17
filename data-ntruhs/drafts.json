@@ -1,5 +1,106 @@
 [
   {
+    "title": "BDS MQ 2026-27 security deposit",
+    "summary": "NEET Rank Name of the Candidate Refund amount Rs/- Payment Gateway Reference No. NEET Rank Name of the Candidate Refund amount Rs/- Payment Gateway Reference No.",
+    "points": [
+      "NEET Rank Name of the Candidate Refund amount Rs/- Payment Gateway Reference No."
+    ],
+    "stream": "bds",
+    "type": "admission",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "23e9b980_040.pdf",
+    "pages": 9,
+    "meta": {
+      "source_url": "https://drntr.uhsap.in/index/notification/20261217162133040.pdf",
+      "published": "2026-12-17T16:21:33+05:30",
+      "confidence": 1.0,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-17T16:42:43+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/23e9b980_040.pdf"
+    }
+  },
+  {
+    "title": "BDS CQ 2026-27 security deposit",
+    "summary": "NEET Rank Name of the Candidate Refund amount Rs/- Payment Gateway Reference No. NEET Rank Name of the Candidate Refund amount Rs/- Payment Gateway Reference No.",
+    "points": [
+      "NEET Rank Name of the Candidate Refund amount Rs/- Payment Gateway Reference No.",
+      "Refund ARN/RRN Number 958 UG26CQ01015814 1216105179 537221 DASARI VISWANADH 10000 EBDC1910C1B2C3BA8 75503726343044064911405"
+    ],
+    "stream": "bds",
+    "type": "admission",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "8a9ee13a_057.pdf",
+    "pages": 28,
+    "meta": {
+      "source_url": "https://drntr.uhsap.in/index/notification/20261217162133057.pdf",
+      "published": "2026-12-17T16:21:33+05:30",
+      "confidence": 1.0,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-17T16:42:40+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/8a9ee13a_057.pdf"
+    }
+  },
+  {
+    "title": "MBBS CQ 2026-27 security deposit",
+    "summary": "NEET Rank Name of the Candidate Refund amount Rs/- Payment Gateway Reference No. NEET Rank Name of the Candidate Refund amount Rs/- Payment Gateway Reference No.",
+    "points": [
+      "NEET Rank Name of the Candidate Refund amount Rs/- Payment Gateway Reference No."
+    ],
+    "stream": "mbbs",
+    "type": "admission",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "8f6bbfd5_557.pdf",
+    "pages": 96,
+    "meta": {
+      "source_url": "https://drntr.uhsap.in/index/notification/20261217162141557.pdf",
+      "published": "2026-12-17T16:21:41+05:30",
+      "confidence": 1.0,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-17T16:42:18+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/8f6bbfd5_557.pdf"
+    }
+  },
+  {
+    "title": "MBBS MQ 2026-27 security deposit",
+    "summary": "NEET Rank Name of the Candidate Refund amount Rs/- Payment Gateway Reference No. NEET Rank Name of the Candidate Refund amount Rs/- Payment Gateway Reference No.",
+    "points": [
+      "NEET Rank Name of the Candidate Refund amount Rs/- Payment Gateway Reference No."
+    ],
+    "stream": "mbbs",
+    "type": "admission",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "37acc297_570.pdf",
+    "pages": 36,
+    "meta": {
+      "source_url": "https://drntr.uhsap.in/index/notification/20261217162141570.pdf",
+      "published": "2026-12-17T16:21:41+05:30",
+      "confidence": 1.0,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-17T16:41:43+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/37acc297_570.pdf"
+    }
+  },
+  {
     "title": "Second professional mbbs(ns) january 2027 - supplementary exams",
     "summary": "Second professional mbbs(ns) january 2027 - supplementary exams",
     "points": [],
