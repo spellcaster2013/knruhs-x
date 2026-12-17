@@ -1663,6 +1663,32 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-17T16:41:43+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"cffe2e3d3f\", \"points\": [\"NEET Rank Name of the Candidate Refund amount Rs/- Payment Gateway Reference No.\"], \"posted\": {\"app\": \"2026-12-17T16:42:43+05:30\"}, \"published_at\": \"2026-12-17T16:42:43+05:30\", \"published_day\": \"17 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261217162141570.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"NEET Rank Name of the Candidate Refund amount Rs/- Payment Gateway Reference No. NEET Rank Name of the Candidate Refund amount Rs/- Payment Gateway Reference No.\", \"title\": \"MBBS MQ 2026-27 security deposit\", \"type\": \"admission\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-17T16:42:43+05:30"
+  },
+  "ab730f87af": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-17T17:19:19+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1797665400000, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"ab730f87af\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"17 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261217170358200.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"UG AYUSH Courses 2026-27 - AIQ - Special Stray Vacancy Round College Wise Allotments\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-17T17:19:19+05:30"
+  },
+  "a32f5cb244": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-17T17:19:19+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1797665400000, \"detected_at\": \"2026-12-17T17:19:00+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"a32f5cb244\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"17 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261217170358230.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"UG AYUSH Courses 2026-27 - MQ - Special Stray Vacancy Round College Wise Allotments\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-17T17:19:19+05:30"
   }
  },
  "auto": {
@@ -1678,7 +1704,9 @@
    1797505963.2396429,
    1797505963.2443962,
    1797505963.2490988,
-   1797505963.253764
+   1797505963.253764,
+   1797508159.1085205,
+   1797508159.1124053
   ],
   "target_since": {
    "app": 1795534573.20719
