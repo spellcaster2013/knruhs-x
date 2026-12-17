@@ -1572,6 +1572,45 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1797496200000, \"detected_at\": \"2026-12-16T18:05:52+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"05e90b0504\", \"points\": [\"In continuation of earlier notifications dated 17.09.2026 & 26.11.2026 the University hereby notifies the Special Stray Vacancy Round of web-based\\u2026\", \"Date of issue of Notification for exercising web options. 16.12.2026 2.\", \"Exercising of web options for MQ website: https://apuhs- ugadmissions.aptonline.in/UGAYUSHMQ/ From 06.00 PM on 16.12.2026 to 02.00 PM on 17.12.2026 3.\", \"As notified by AACCC, New Delhi, Vide Ref. 1/2/2026-AACCC, dt.28.10.2026, 13.11.2026 & 20.11.2026 and if any, notified before allotments of\\u2026\"], \"posted\": {\"app\": \"2026-12-16T18:05:52+05:30\"}, \"published_at\": \"2026-12-16T18:05:52+05:30\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261216175423713.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"\\u075e .\\u0c2f\\u07e4.\\u073d.\\u0c06\\u085b. \\u0c06\\u0857\\u0c17\\u0919 \\u0891\\u0709\\u0925 \\u0c28 \\u0891\\u0c36\\u091b \\u07b3\\u0891\\u0919 \\u0c32\\u0c2f\\u0c02, \\u0891\\u0c1c\\u0c2f\\u0890\\u0c21 Dr. Notification for exercising web options for Special Stray Vacancy Round of web-based counseling for admission into BHMS Course under Management Quota and All India Quota Seats in Private Un-aided Non-Minority BHMS colleges under Dr.\", \"title\": \"UG AYUSH Courses 2026-27 - AIQ & MQ - Special Stray Vacancy Round Web Options Notification\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-16T18:05:52+05:30"
+  },
+  "5dcaaa9b91": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-17T11:51:08+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-17T11:51:07+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"5dcaaa9b91\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"17 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261217114024170.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Second professional mbbs(ns) january 2027 - supplementary exams\", \"title\": \"Second professional mbbs(ns) january 2027 - supplementary exams\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-17T11:51:08+05:30"
+  },
+  "08e2fb00d6": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-17T11:51:08+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-17T11:51:02+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"08e2fb00d6\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"17 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261217114029810.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Third professional mbbs(ns) part-i january 2027 - supplementary exams\", \"title\": \"Third professional mbbs(ns) part-i january 2027 - supplementary exams\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-17T11:51:08+05:30"
+  },
+  "3aaf9dab4c": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-17T11:51:08+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-17T11:51:00+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"3aaf9dab4c\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"17 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261217114034153.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Final MBBS part-i(or) january 2027 - supplementary exams\", \"title\": \"Final MBBS part-i(or) january 2027 - supplementary exams\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-17T11:51:08+05:30"
   }
  },
  "auto": {
@@ -1583,7 +1622,11 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797488467.9979908,
+   1797488468.0048904,
+   1797488468.0091498
+  ],
   "target_since": {
    "app": 1795534573.20719
   },
