@@ -1193,7 +1193,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.9, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"fe351579a2\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"17 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Schedule-for-BHMS-special-Stray-round-Counselling-2026-n.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"AMRU/(COE)-Admission-131/2026-27(BAMS/BHMS)-8197 Dated:17.12.2026 Copy forwarded to the following for information: 1. The Director, Medical Education & Research, H.\", \"title\": \"Schedule for BHMS special Stray round Counselling 2026 n\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.9, \"deadline\": 0, \"detected_at\": \"2026-12-17T14:50:34+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"fe351579a2\", \"points\": [], \"posted\": {\"app\": \"2026-12-17T14:50:34+05:30\"}, \"published_at\": \"2026-12-17T14:50:34+05:30\", \"published_day\": \"17 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Schedule-for-BHMS-special-Stray-round-Counselling-2026-n.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"AMRU/(COE)-Admission-131/2026-27(BAMS/BHMS)-8197 Dated:17.12.2026 Copy forwarded to the following for information: 1. The Director, Medical Education & Research, H.\", \"title\": \"Schedule for BHMS special Stray round Counselling 2026 n\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-17T14:50:34+05:30"
   }
  },
