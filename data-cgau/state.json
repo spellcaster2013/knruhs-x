@@ -623,6 +623,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-16T15:43:07+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"c4025ef498\", \"points\": [], \"posted\": {\"app\": \"2026-12-16T15:43:07+05:30\"}, \"published_at\": \"2026-12-16T15:43:07+05:30\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1797415439_mfPu2st0.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Witheld Result of M.B.B.S. Second (2nd) Year Examination Sep-2026 (R.No. 23016388, 24011415)\", \"type\": \"result\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-16T15:43:07+05:30"
+  },
+  "820632e194": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-17T14:35:47+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"820632e194\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"17 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/timetable/1797497862_jcSMYSlb.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"BPT Time Table 1st 2nd Main Exam & 3rd, 4th Supply Exam January 2026\", \"title\": \"BPT Time Table 1st 2nd Main Exam & 3rd, 4th Supply Exam January 2026\", \"type\": \"exam\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-17T14:35:47+05:30"
   }
  },
  "auto": {
@@ -634,7 +647,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797498347.2749708
+  ],
   "target_since": {
    "app": 1795589751.5500526
   },
