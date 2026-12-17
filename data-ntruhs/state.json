@@ -1689,6 +1689,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1797665400000, \"detected_at\": \"2026-12-17T17:19:00+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"a32f5cb244\", \"points\": [], \"posted\": {\"app\": \"2026-12-17T17:19:19+05:30\"}, \"published_at\": \"2026-12-17T17:19:19+05:30\", \"published_day\": \"17 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261217170358230.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"UG AYUSH Courses 2026-27 - MQ - Special Stray Vacancy Round College Wise Allotments\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-17T17:19:19+05:30"
+  },
+  "037b1c7529": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-17T21:56:17+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1797582600000, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"037b1c7529\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"17 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261217214305300.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"OF MANAGEMENT QUOTA, 2026-27 As per the MCC Notification Dt.09.12.2026 and in continuation to this office notification dt:11-12-2026, the Competent Authority hereby notifies the schedule for exercising web options for available vacancy under Category-C (NRI Lapsed) seat of MBBS course under\\u2026\", \"title\": \"MBBS - 2026-27 - MQ - Notification for web options under Second Stray Round-2\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-17T21:56:17+05:30"
   }
  },
  "auto": {
@@ -1700,7 +1713,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797524777.9187636
+  ],
   "target_since": {
    "app": 1795534573.20719
   },
