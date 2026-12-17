@@ -1182,6 +1182,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.67, \"deadline\": 0, \"detected_at\": \"2026-12-16T16:11:59+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"4a1cd9f8f4\", \"points\": [], \"posted\": {\"app\": \"2026-12-16T16:11:59+05:30\"}, \"published_at\": \"2026-12-16T16:11:59+05:30\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Post-basic-nursing-2nd-result-notification-.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result Notification in respect of Post Basic Nursing 2nd Year University Annual & Supplementary Examination held in the month of September ,2026. [Dat\", \"type\": \"result\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-16T16:11:59+05:30"
+  },
+  "fe351579a2": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-17T14:50:34+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.9, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"fe351579a2\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"17 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Schedule-for-BHMS-special-Stray-round-Counselling-2026-n.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"AMRU/(COE)-Admission-131/2026-27(BAMS/BHMS)-8197 Dated:17.12.2026 Copy forwarded to the following for information: 1. The Director, Medical Education & Research, H.\", \"title\": \"Schedule for BHMS special Stray round Counselling 2026 n\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-17T14:50:34+05:30"
   }
  },
  "auto": {
@@ -1193,7 +1206,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797499234.0360737
+  ],
   "target_since": {
    "app": 1795589839.0614133
   },
