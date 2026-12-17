@@ -1,5 +1,30 @@
 [
   {
+    "title": "Notification Regarding the Interview Scheduled on 19/12/2026 at RUHS College of Physiotherapy",
+    "summary": "Notification Regarding the Interview Scheduled on 19/12/2026 at RUHS College of Physiotherapy",
+    "points": [],
+    "stream": "allied",
+    "type": "circular",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://old.ruhsraj.org/cms/uploads/2026/12/10063_Interview_date_Notificatoin_7813.pdf",
+      "published": "2026-12-01T12:00:00+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-17T12:06:09+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
     "title": "Notification for Lateral Entry-2026-27 Dated 16-12-2026",
     "summary": "Notification for Lateral Entry-2026-27 Dated 16-12-2026",
     "points": [],
