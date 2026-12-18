@@ -699,7 +699,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"6a62057229\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-BHA-2nd-Sem-January-2027-Exam.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Schedule of Bachelor in Hospital Administration 2nd Semester January, 2027 Examination\", \"title\": \"Schedule of Bachelor in Hospital Administration 2nd Semester January, 2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-18T15:57:41+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"6a62057229\", \"points\": [], \"posted\": {\"app\": \"2026-12-18T15:57:41+05:30\"}, \"published_at\": \"2026-12-18T15:57:41+05:30\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-BHA-2nd-Sem-January-2027-Exam.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Schedule of Bachelor in Hospital Administration 2nd Semester January, 2027 Examination\", \"title\": \"Schedule of Bachelor in Hospital Administration 2nd Semester January, 2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-18T15:57:41+05:30"
   },
   "d52a7b857a": {
@@ -712,7 +712,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-18T15:57:33+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"d52a7b857a\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-M.Sc-MLT-Microbiology-Biochemistry-Pathology-Part-I-January-2027-Exam.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Schedule of M.Sc MLT Microbiology, Biochemistry & Pathology Part-I January, 2027 Examination\", \"title\": \"Schedule of M.Sc MLT Microbiology, Biochemistry & Pathology Part-I January, 2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-18T15:57:33+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"d52a7b857a\", \"points\": [], \"posted\": {\"app\": \"2026-12-18T15:57:41+05:30\"}, \"published_at\": \"2026-12-18T15:57:41+05:30\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-M.Sc-MLT-Microbiology-Biochemistry-Pathology-Part-I-January-2027-Exam.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Schedule of M.Sc MLT Microbiology, Biochemistry & Pathology Part-I January, 2027 Examination\", \"title\": \"Schedule of M.Sc MLT Microbiology, Biochemistry & Pathology Part-I January, 2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-18T15:57:41+05:30"
   },
   "7e43c164d1": {
@@ -725,7 +725,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-18T15:57:25+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"7e43c164d1\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-M.Sc-Medical-Biochemistry-Part-I-Part-II-January-2027-Exam.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Schedule of M.Sc Medical Biochemistry Part-I & Part-II January, 2027 Examination\", \"title\": \"Schedule of M.Sc Medical Biochemistry Part-I & Part-II January, 2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-18T15:57:25+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"7e43c164d1\", \"points\": [], \"posted\": {\"app\": \"2026-12-18T15:57:41+05:30\"}, \"published_at\": \"2026-12-18T15:57:41+05:30\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-M.Sc-Medical-Biochemistry-Part-I-Part-II-January-2027-Exam.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Schedule of M.Sc Medical Biochemistry Part-I & Part-II January, 2027 Examination\", \"title\": \"Schedule of M.Sc Medical Biochemistry Part-I & Part-II January, 2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-18T15:57:41+05:30"
   },
   "82bc3bd83d": {
@@ -738,7 +738,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-18T15:57:17+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"82bc3bd83d\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-M.Sc-Medical-Microbiology-Part-I-Part-II-January-2027-Exam.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Schedule of M.Sc Medical Microbiology Part-I & Part-II January, 2027 Examination\", \"title\": \"Schedule of M.Sc Medical Microbiology Part-I & Part-II January, 2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-18T15:57:17+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"82bc3bd83d\", \"points\": [], \"posted\": {\"app\": \"2026-12-18T15:57:41+05:30\"}, \"published_at\": \"2026-12-18T15:57:41+05:30\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-M.Sc-Medical-Microbiology-Part-I-Part-II-January-2027-Exam.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Schedule of M.Sc Medical Microbiology Part-I & Part-II January, 2027 Examination\", \"title\": \"Schedule of M.Sc Medical Microbiology Part-I & Part-II January, 2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-18T15:57:41+05:30"
   },
   "7dd5a00f8c": {
@@ -751,7 +751,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-18T15:57:09+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"7dd5a00f8c\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-M.Sc-LT-Immunohaematology-Blood-Banking-Part-I-January-2027-Exam.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Schedule of M.Sc LT (Immunohaematology & Blood Banking) Part-I January, 2027 Examination\", \"title\": \"Schedule of M.Sc LT (Immunohaematology & Blood Banking) Part-I January, 2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-18T15:57:09+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"7dd5a00f8c\", \"points\": [], \"posted\": {\"app\": \"2026-12-18T15:57:41+05:30\"}, \"published_at\": \"2026-12-18T15:57:41+05:30\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-M.Sc-LT-Immunohaematology-Blood-Banking-Part-I-January-2027-Exam.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Schedule of M.Sc LT (Immunohaematology & Blood Banking) Part-I January, 2027 Examination\", \"title\": \"Schedule of M.Sc LT (Immunohaematology & Blood Banking) Part-I January, 2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-18T15:57:41+05:30"
   },
   "f2df272298": {
@@ -764,7 +764,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-18T15:57:04+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"f2df272298\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-MHA-2nd-Sem-January-2027-Exam.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Schedule of MHA 2nd Semester January, 2027 Examination\", \"title\": \"Schedule of MHA 2nd Semester January, 2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-18T15:57:04+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"f2df272298\", \"points\": [], \"posted\": {\"app\": \"2026-12-18T15:57:41+05:30\"}, \"published_at\": \"2026-12-18T15:57:41+05:30\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-MHA-2nd-Sem-January-2027-Exam.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Schedule of MHA 2nd Semester January, 2027 Examination\", \"title\": \"Schedule of MHA 2nd Semester January, 2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-18T15:57:41+05:30"
   }
  },
