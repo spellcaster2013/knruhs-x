@@ -1206,7 +1206,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.69, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"3c9d387f16\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Schedule-for-MD-MS-AYurved-Stray-round-Counselling-2026.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"AMRU/(COE)-Admission-112 /2026-27(PG MD/MS Ayu.)-8210 Dated: 18.12.2026 Copy forwarded to the following for information: 1. The Director, Medical Education & Research, H.\", \"title\": \"Schedule for MD MS AYurved Stray round Counselling 2026\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.69, \"deadline\": 0, \"detected_at\": \"2026-12-18T15:42:07+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"3c9d387f16\", \"points\": [], \"posted\": {\"app\": \"2026-12-18T15:42:07+05:30\"}, \"published_at\": \"2026-12-18T15:42:07+05:30\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Schedule-for-MD-MS-AYurved-Stray-round-Counselling-2026.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"AMRU/(COE)-Admission-112 /2026-27(PG MD/MS Ayu.)-8210 Dated: 18.12.2026 Copy forwarded to the following for information: 1. The Director, Medical Education & Research, H.\", \"title\": \"Schedule for MD MS AYurved Stray round Counselling 2026\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-18T15:42:07+05:30"
   }
  },

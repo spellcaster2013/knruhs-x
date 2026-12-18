@@ -1,5 +1,160 @@
 [
   {
+    "title": "Schedule of Bachelor in Hospital Administration 2nd Semester January, 2027 Examination",
+    "summary": "Schedule of Bachelor in Hospital Administration 2nd Semester January, 2027 Examination",
+    "points": [],
+    "stream": "general",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "f5ecf5f2_Schedule_of_BHA_2nd_Sem_January_2027_Exam.pdf",
+    "pages": 3,
+    "meta": {
+      "source_url": "https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-BHA-2nd-Sem-January-2027-Exam.pdf",
+      "published": "2026-12-18T15:43:56+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "stream-unsure",
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-18T15:57:41+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/f5ecf5f2_Schedule_of_BHA_2nd_Sem_January_2027_Exam.pdf"
+    }
+  },
+  {
+    "title": "Schedule of M.Sc MLT Microbiology, Biochemistry & Pathology Part-I January, 2027 Examination",
+    "summary": "Schedule of M.Sc MLT Microbiology, Biochemistry & Pathology Part-I January, 2027 Examination",
+    "points": [],
+    "stream": "allied",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "9e628d4d_Schedule_of_M.Sc_MLT_Microbiology_Biochemistry_Pathology_Part_I_January_2027_Exam.pdf",
+    "pages": 3,
+    "meta": {
+      "source_url": "https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-M.Sc-MLT-Microbiology-Biochemistry-Pathology-Part-I-January-2027-Exam.pdf",
+      "published": "2026-12-18T15:50:55+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-18T15:57:33+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/9e628d4d_Schedule_of_M.Sc_MLT_Microbiology_Biochemistry_Pathology_Part_I_January_2027_Exam.pdf"
+    }
+  },
+  {
+    "title": "Schedule of M.Sc Medical Biochemistry Part-I & Part-II January, 2027 Examination",
+    "summary": "Schedule of M.Sc Medical Biochemistry Part-I & Part-II January, 2027 Examination",
+    "points": [],
+    "stream": "general",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "4b9c2fe5_Schedule_of_M.Sc_Medical_Biochemistry_Part_I_Part_II_January_2027_Exam.pdf",
+    "pages": 3,
+    "meta": {
+      "source_url": "https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-M.Sc-Medical-Biochemistry-Part-I-Part-II-January-2027-Exam.pdf",
+      "published": "2026-12-18T15:48:57+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "stream-unsure",
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-18T15:57:25+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/4b9c2fe5_Schedule_of_M.Sc_Medical_Biochemistry_Part_I_Part_II_January_2027_Exam.pdf"
+    }
+  },
+  {
+    "title": "Schedule of M.Sc Medical Microbiology Part-I & Part-II January, 2027 Examination",
+    "summary": "Schedule of M.Sc Medical Microbiology Part-I & Part-II January, 2027 Examination",
+    "points": [],
+    "stream": "general",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "3acd3546_Schedule_of_M.Sc_Medical_Microbiology_Part_I_Part_II_January_2027_Exam.pdf",
+    "pages": 3,
+    "meta": {
+      "source_url": "https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-M.Sc-Medical-Microbiology-Part-I-Part-II-January-2027-Exam.pdf",
+      "published": "2026-12-18T15:54:05+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "stream-unsure",
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-18T15:57:17+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/3acd3546_Schedule_of_M.Sc_Medical_Microbiology_Part_I_Part_II_January_2027_Exam.pdf"
+    }
+  },
+  {
+    "title": "Schedule of M.Sc LT (Immunohaematology & Blood Banking) Part-I January, 2027 Examination",
+    "summary": "Schedule of M.Sc LT (Immunohaematology & Blood Banking) Part-I January, 2027 Examination",
+    "points": [],
+    "stream": "general",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "c9a21d9e_Schedule_of_M.Sc_LT_Immunohaematology_Blood_Banking_Part_I_January_2027_Exam.pdf",
+    "pages": 2,
+    "meta": {
+      "source_url": "https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-M.Sc-LT-Immunohaematology-Blood-Banking-Part-I-January-2027-Exam.pdf",
+      "published": "2026-12-18T15:55:09+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "stream-unsure",
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-18T15:57:09+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/c9a21d9e_Schedule_of_M.Sc_LT_Immunohaematology_Blood_Banking_Part_I_January_2027_Exam.pdf"
+    }
+  },
+  {
+    "title": "Schedule of MHA 2nd Semester January, 2027 Examination",
+    "summary": "Schedule of MHA 2nd Semester January, 2027 Examination",
+    "points": [],
+    "stream": "general",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "75a95d3f_Schedule_of_MHA_2nd_Sem_January_2027_Exam.pdf",
+    "pages": 3,
+    "meta": {
+      "source_url": "https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-MHA-2nd-Sem-January-2027-Exam.pdf",
+      "published": "2026-12-18T15:52:29+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "stream-unsure",
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-18T15:57:04+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/75a95d3f_Schedule_of_MHA_2nd_Sem_January_2027_Exam.pdf"
+    }
+  },
+  {
     "title": "Review/Scrutiny Result of B.Sc. in Medical Laboratory Technology 3rd Year August – September, 2026 Examination",
     "summary": "Result list released. Open the PDF and search for your register number.",
     "points": [],
