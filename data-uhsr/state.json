@@ -881,7 +881,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.7, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"11901a5ecb\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/1812268sem.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"(pass in rl lower) result gazette of b. pharmacy viii semester EXAM. JUL.-2026\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.7, \"deadline\": 0, \"detected_at\": \"2026-12-18T17:52:39+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"11901a5ecb\", \"points\": [], \"posted\": {\"app\": \"2026-12-18T17:52:39+05:30\"}, \"published_at\": \"2026-12-18T17:52:39+05:30\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/1812268sem.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"(pass in rl lower) result gazette of b. pharmacy viii semester EXAM. JUL.-2026\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-18T17:52:39+05:30"
   },
   "18d56e683e": {
@@ -894,7 +894,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.81, \"deadline\": 0, \"detected_at\": \"2026-12-18T17:52:37+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"18d56e683e\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/%28pass-in-rl-lower%29-result-gazette-of-bachelor-of-pharmacy-eighth-semester-july-2025-17-dec-2026-1%29.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"(pass in rl lower) result gazette of bachelor of pharmacy eighth semester july-2025-17-dec-2026\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.81, \"deadline\": 0, \"detected_at\": \"2026-12-18T17:52:37+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"18d56e683e\", \"points\": [], \"posted\": {\"app\": \"2026-12-18T17:52:39+05:30\"}, \"published_at\": \"2026-12-18T17:52:39+05:30\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/%28pass-in-rl-lower%29-result-gazette-of-bachelor-of-pharmacy-eighth-semester-july-2025-17-dec-2026-1%29.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"(pass in rl lower) result gazette of bachelor of pharmacy eighth semester july-2025-17-dec-2026\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-18T17:52:39+05:30"
   }
  },
