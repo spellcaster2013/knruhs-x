@@ -1,5 +1,51 @@
 [
   {
+    "title": "Admissions into M.Sc. nursing course under competent authority quota for the academic year 2026-27- provisional merit list of eligible candidates",
+    "summary": "List released. Open the PDF and search for your name or roll number.",
+    "points": [],
+    "stream": "nursing",
+    "type": "counselling",
+    "urgent": true,
+    "early": 0,
+    "deadline": 1797766200000,
+    "ref": "",
+    "pdf": "fa903a92_MSC_nursing_provisional_merit_list_eligible_1.pdf",
+    "pages": 17,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MSC-NURSING-PROVISIONAL-MERIT-LIST-ELIGIBLE-1.pdf",
+      "published": "2026-12-18T15:45:03+05:30",
+      "confidence": 0.9,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-18T15:50:09+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/fa903a92_MSC_nursing_provisional_merit_list_eligible_1.pdf"
+    }
+  },
+  {
+    "title": "Admissions into M.Sc. nursing course under competent authority quota for the academic year 2026-27- provisional merit list of not eligible candidates",
+    "summary": "List released. Open the PDF and search for your name or roll number.",
+    "points": [],
+    "stream": "nursing",
+    "type": "admission",
+    "urgent": true,
+    "early": 0,
+    "deadline": 1797766200000,
+    "ref": "",
+    "pdf": "9b378aaf_MSC_nursing_provisional_merit_list_not_eligible_1.pdf",
+    "pages": 7,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MSC-NURSING-PROVISIONAL-MERIT-LIST-NOT-ELIGIBLE-1.pdf",
+      "published": "2026-12-18T15:44:39+05:30",
+      "confidence": 0.93,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-18T15:50:06+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/9b378aaf_MSC_nursing_provisional_merit_list_not_eligible_1.pdf"
+    }
+  },
+  {
     "title": "BHMS course admissions under management quota for the academic year 2026-27-college wise allotment list in special stray vacancy phase of counseling",
     "summary": "List released. Open the PDF and search for your name or roll number.",
     "points": [],

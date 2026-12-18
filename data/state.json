@@ -6479,6 +6479,66 @@
    "fs_sig": "{\"confidence\": 0.88, \"deadline\": 0, \"detected_at\": \"2026-12-18T15:22:09+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"1f8e3c0ee8\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-18T15:25:29+05:30\", \"instagram\": \"2026-12-18T15:26:27+05:30\", \"telegram\": \"2026-12-18T15:25:17+05:30\"}, \"published_at\": \"2026-12-18T15:25:17+05:30\", \"published_day\": \"18 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/1f8e3c0ee8/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/1f8e3c0ee8/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/1f8e3c0ee8/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/1f8e3c0ee8/slide-4.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BMHS-CQ-College_Wise_P6.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"BHMS course admissions under management quota for the academic year 2026-27-college wise allotment list in special stray vacancy phase of counseling\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "admin_alerted": true,
    "pushed": "2026-12-18T15:26:28+05:30"
+  },
+  "ef02a5a636": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1011,
+      1012,
+      1013,
+      1014,
+      1015
+     ],
+     "at": "2026-12-18T15:54:20+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122117058279554374",
+     "at": "2026-12-18T15:54:34+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18115753100081165",
+     "at": "2026-12-18T15:55:22+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.9, \"deadline\": 1797766200000, \"detected_at\": \"2026-12-18T15:50:09+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"ef02a5a636\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-18T15:54:34+05:30\", \"instagram\": \"\", \"telegram\": \"2026-12-18T15:54:20+05:30\"}, \"published_at\": \"2026-12-18T15:54:20+05:30\", \"published_day\": \"18 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ef02a5a636/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ef02a5a636/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ef02a5a636/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ef02a5a636/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ef02a5a636/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MSC-NURSING-PROVISIONAL-MERIT-LIST-ELIGIBLE-1.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"Admissions into M.Sc. nursing course under competent authority quota for the academic year 2026-27- provisional merit list of eligible candidates\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2026-12-18T15:55:22+05:30"
+  },
+  "df1ee4c710": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1006,
+      1007,
+      1008,
+      1009,
+      1010
+     ],
+     "at": "2026-12-18T15:53:17+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122117057697554374",
+     "at": "2026-12-18T15:53:31+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18428671504086007",
+     "at": "2026-12-18T15:54:17+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.93, \"deadline\": 1797766200000, \"detected_at\": \"2026-12-18T15:50:06+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"df1ee4c710\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-18T15:53:31+05:30\", \"instagram\": \"2026-12-18T15:54:17+05:30\", \"telegram\": \"2026-12-18T15:53:17+05:30\"}, \"published_at\": \"2026-12-18T15:53:17+05:30\", \"published_day\": \"18 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/df1ee4c710/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/df1ee4c710/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/df1ee4c710/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/df1ee4c710/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/df1ee4c710/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MSC-NURSING-PROVISIONAL-MERIT-LIST-NOT-ELIGIBLE-1.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"Admissions into M.Sc. nursing course under competent authority quota for the academic year 2026-27- provisional merit list of not eligible candidates\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2026-12-18T15:55:22+05:30"
   }
  },
  "auto": {
@@ -6493,7 +6553,9 @@
    "instagram"
   ],
   "log": [
-   1797587714.0443666
+   1797587714.0443666,
+   1797589394.0370786,
+   1797589457.5595438
   ],
   "all": true,
   "target_since": {
