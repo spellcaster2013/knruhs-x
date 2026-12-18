@@ -1,5 +1,83 @@
 [
   {
+    "title": "Examinations results of MPH first year examinations september 2026 backlog candidates",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "general",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "81751b8d_Examinations_results_of_MPH_first_year_examinations_september_2026_backlog_candidates.pdf",
+    "pages": 2,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-MPH-FIRST-YEAR-EXAMINATIONS-SEPTEMBER-2026-BACKLOG-CANDIDATES.pdf",
+      "published": "2026-12-18T16:36:13+05:30",
+      "confidence": 0.25,
+      "flags": [
+        "stream-unsure"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-18T16:57:28+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/81751b8d_Examinations_results_of_MPH_first_year_examinations_september_2026_backlog_candidates.pdf"
+    }
+  },
+  {
+    "title": "PG ayush admissions under competent authority quota for the AY 2026-27- notification for free exit",
+    "summary": "Candidates are permitted to discontinue from the course on application to the Principal for discontinuation from the course without penalty. Candidates are further informed that if they discontinue from the course after 03.00PM on 19- 12-2026, they shall be liable to pay a penalty of ₹1,00,000/-…",
+    "points": [
+      "All the Principals of AYUSH Colleges are hereby instructed to relieve the candidates admitted under the Competent Authority Quota (CQ), who submit…",
+      "Further, it is informed to return the Original Certificates, Bonds and Tuition fee without any penalty and upload the discontinued candidates data…"
+    ],
+    "stream": "ayush",
+    "type": "counselling",
+    "urgent": true,
+    "early": 0,
+    "deadline": 1797674400000,
+    "ref": "",
+    "pdf": "8c0960fc_PG_AYUSH_CQ_free_exit_notification_2026_27.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AYUSH-CQ-free-exit-notification-2026-27.pdf",
+      "published": "2026-12-18T16:51:59+05:30",
+      "confidence": 0.76,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-18T16:57:26+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/8c0960fc_PG_AYUSH_CQ_free_exit_notification_2026_27.pdf"
+    }
+  },
+  {
+    "title": "MD homoeopathy course admissions under management quota for the academic year 2026-27-notification for free exit",
+    "summary": "Candidates are permitted to discontinue from the course on application to the Principal for discontinuation from the course without penalty. However, candidates are hereby informed that, upon discontinuation from the course, they shall not be eligible to participate in any subsequent rounds of…",
+    "points": [
+      "All the Principals of AYUSH Colleges are hereby instructed to relieve the candidates admitted under the Management Quota (MQ), who submit written…",
+      "Candidates are further informed that if they discontinue from the course after 03.00PM on 19- 12-2026, they shall be liable to pay a penalty of…",
+      "Further, it is informed to return the Original Certificates, Bonds and Tuition fee without any penalty and upload the discontinued candidates data…"
+    ],
+    "stream": "ayush",
+    "type": "counselling",
+    "urgent": true,
+    "early": 0,
+    "deadline": 1797672600000,
+    "ref": "",
+    "pdf": "7ecd8576_pg_AYUSH_MQ_free_exit_notification_2026_27.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/pg-AYUSH-MQ-free-exit-notification-2026-27.pdf",
+      "published": "2026-12-18T16:56:30+05:30",
+      "confidence": 0.72,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-18T16:57:24+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/7ecd8576_pg_AYUSH_MQ_free_exit_notification_2026_27.pdf"
+    }
+  },
+  {
     "title": "Admissions into M.Sc. nursing course under competent authority quota for the academic year 2026-27- provisional merit list of eligible candidates",
     "summary": "List released. Open the PDF and search for your name or roll number.",
     "points": [],

@@ -6539,6 +6539,93 @@
    "fs_sig": "{\"confidence\": 0.93, \"deadline\": 1797766200000, \"detected_at\": \"2026-12-18T15:50:06+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"df1ee4c710\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-18T15:53:31+05:30\", \"instagram\": \"2026-12-18T15:54:17+05:30\", \"telegram\": \"2026-12-18T15:53:17+05:30\"}, \"published_at\": \"2026-12-18T15:53:17+05:30\", \"published_day\": \"18 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/df1ee4c710/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/df1ee4c710/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/df1ee4c710/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/df1ee4c710/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/df1ee4c710/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MSC-NURSING-PROVISIONAL-MERIT-LIST-NOT-ELIGIBLE-1.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"Admissions into M.Sc. nursing course under competent authority quota for the academic year 2026-27- provisional merit list of not eligible candidates\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "admin_alerted": true,
    "pushed": "2026-12-18T15:55:22+05:30"
+  },
+  "955aefb70c": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1024,
+      1025,
+      1026,
+      1027
+     ],
+     "at": "2026-12-18T17:02:12+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122117075607554374",
+     "at": "2026-12-18T17:02:20+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18126133288949470",
+     "at": "2026-12-18T17:02:59+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.25, \"deadline\": 0, \"detected_at\": \"2026-12-18T16:57:28+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\"], \"id\": \"955aefb70c\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-18T17:02:20+05:30\", \"instagram\": \"2026-12-18T17:02:59+05:30\", \"telegram\": \"2026-12-18T17:02:12+05:30\"}, \"published_at\": \"2026-12-18T17:02:12+05:30\", \"published_day\": \"18 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/955aefb70c/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/955aefb70c/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/955aefb70c/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/955aefb70c/slide-4.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-MPH-FIRST-YEAR-EXAMINATIONS-SEPTEMBER-2026-BACKLOG-CANDIDATES.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Examinations results of MPH first year examinations september 2026 backlog candidates\", \"type\": \"result\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-18T17:03:01+05:30"
+  },
+  "ad8e2754c8": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1020,
+      1021,
+      1022,
+      1023
+     ],
+     "at": "2026-12-18T17:01:24+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122117075037554374",
+     "at": "2026-12-18T17:01:33+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18143469376725068",
+     "at": "2026-12-18T17:02:10+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.76, \"deadline\": 1797674400000, \"detected_at\": \"2026-12-18T16:57:26+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"ad8e2754c8\", \"points\": [\"All the Principals of AYUSH Colleges are hereby instructed to relieve the candidates admitted under the Competent Authority Quota (CQ), who submit\\u2026\", \"Further, it is informed to return the Original Certificates, Bonds and Tuition fee without any penalty and upload the discontinued candidates data\\u2026\"], \"posted\": {\"facebook\": \"2026-12-18T17:01:33+05:30\", \"instagram\": \"2026-12-18T17:02:10+05:30\", \"telegram\": \"2026-12-18T17:01:24+05:30\"}, \"published_at\": \"2026-12-18T17:01:24+05:30\", \"published_day\": \"18 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ad8e2754c8/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ad8e2754c8/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ad8e2754c8/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ad8e2754c8/slide-4.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AYUSH-CQ-free-exit-notification-2026-27.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Candidates are permitted to discontinue from the course on application to the Principal for discontinuation from the course without penalty. Candidates are further informed that if they discontinue from the course after 03.00PM on 19- 12-2026, they shall be liable to pay a penalty of \\u20b91,00,000/-\\u2026\", \"title\": \"PG ayush admissions under competent authority quota for the AY 2026-27- notification for free exit\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2026-12-18T17:03:01+05:30"
+  },
+  "b1293d4127": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1016,
+      1017,
+      1018,
+      1019
+     ],
+     "at": "2026-12-18T17:00:36+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122117074527554374",
+     "at": "2026-12-18T17:00:45+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "17955760509357195",
+     "at": "2026-12-18T17:01:22+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.72, \"deadline\": 1797672600000, \"detected_at\": \"2026-12-18T16:57:24+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"b1293d4127\", \"points\": [\"All the Principals of AYUSH Colleges are hereby instructed to relieve the candidates admitted under the Management Quota (MQ), who submit written\\u2026\", \"Candidates are further informed that if they discontinue from the course after 03.00PM on 19- 12-2026, they shall be liable to pay a penalty of\\u2026\", \"Further, it is informed to return the Original Certificates, Bonds and Tuition fee without any penalty and upload the discontinued candidates data\\u2026\"], \"posted\": {\"facebook\": \"2026-12-18T17:00:45+05:30\", \"instagram\": \"2026-12-18T17:01:22+05:30\", \"telegram\": \"2026-12-18T17:00:36+05:30\"}, \"published_at\": \"2026-12-18T17:00:36+05:30\", \"published_day\": \"18 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/b1293d4127/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/b1293d4127/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/b1293d4127/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/b1293d4127/slide-4.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/pg-AYUSH-MQ-free-exit-notification-2026-27.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Candidates are permitted to discontinue from the course on application to the Principal for discontinuation from the course without penalty. However, candidates are hereby informed that, upon discontinuation from the course, they shall not be eligible to participate in any subsequent rounds of\\u2026\", \"title\": \"MD homoeopathy course admissions under management quota for the academic year 2026-27-notification for free exit\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2026-12-18T17:03:01+05:30"
   }
  },
  "auto": {
@@ -6553,8 +6640,9 @@
    "instagram"
   ],
   "log": [
-   1797589394.0370786,
-   1797589457.5595438
+   1797593433.0252676,
+   1797593482.062069,
+   1797593530.3070674
   ],
   "all": true,
   "target_since": {
