@@ -870,6 +870,32 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.67, \"deadline\": 0, \"detected_at\": \"2026-12-16T19:36:47+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"d44085c371\", \"points\": [], \"posted\": {\"app\": \"2026-12-16T19:36:52+05:30\"}, \"published_at\": \"2026-12-16T19:36:52+05:30\", \"published_day\": \"16 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/result-gazette-of-b.sc-nursing-i-semester-supplementary%29-exam-oct-2025.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result gazette of B.SC. nursing first semester (supplementary) EXAM. OCT.-2025\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-16T19:36:52+05:30"
+  },
+  "11901a5ecb": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-18T17:52:39+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.7, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"11901a5ecb\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/1812268sem.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"(pass in rl lower) result gazette of b. pharmacy viii semester EXAM. JUL.-2026\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-18T17:52:39+05:30"
+  },
+  "18d56e683e": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-18T17:52:39+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.81, \"deadline\": 0, \"detected_at\": \"2026-12-18T17:52:37+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"18d56e683e\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/%28pass-in-rl-lower%29-result-gazette-of-bachelor-of-pharmacy-eighth-semester-july-2025-17-dec-2026-1%29.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"(pass in rl lower) result gazette of bachelor of pharmacy eighth semester july-2025-17-dec-2026\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-18T17:52:39+05:30"
   }
  },
  "auto": {
@@ -881,7 +907,10 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797596559.7022011,
+   1797596559.7047405
+  ],
   "target_since": {
    "app": 1795588683.4377007
   },
