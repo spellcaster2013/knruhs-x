@@ -1271,7 +1271,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"bfe338bedd\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/exam-date-sheet/#bfuhs_datesheet-3768\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Date sheets of 1-7 Semesters of B. Pharmacy for session May/June 2026\", \"title\": \"Date sheets of 1-7 Semesters of B. Pharmacy for session May/June 2026\", \"type\": \"exam\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-18T11:00:44+05:30\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"bfe338bedd\", \"points\": [], \"posted\": {\"app\": \"2026-12-18T11:00:44+05:30\"}, \"published_at\": \"2026-12-18T11:00:44+05:30\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/exam-date-sheet/#bfuhs_datesheet-3768\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Date sheets of 1-7 Semesters of B. Pharmacy for session May/June 2026\", \"title\": \"Date sheets of 1-7 Semesters of B. Pharmacy for session May/June 2026\", \"type\": \"exam\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-18T11:00:44+05:30"
   }
  },
