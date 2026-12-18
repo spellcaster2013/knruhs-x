@@ -1741,6 +1741,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1797586200000, \"detected_at\": \"2026-12-18T16:21:08+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"574b3ac5f7\", \"points\": [\"Fresh options will be obtained from all the eligible candidates for Phase-II/ Final Phase of counselling. 3.\", \"Reported Phase-I candidate can upgrade from Phase- I to Phase- II/Final Phase of Counselling Candidates getting upgraded in Phase-II shall not\\u2026\", \"If a candidate is allotted a seat in MPT courses as per his/her options and does not join the course under the Competent Authority Quota Phase-I\\u2026\", \"Candidates Allotted in the course are not eligible for further phases of counselling if any. 9.\"], \"posted\": {\"app\": \"2026-12-18T16:21:08+05:30\"}, \"published_at\": \"2026-12-18T16:21:08+05:30\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261218160943197.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"\\u012c\\u0082. \\u0c2f\\u0234.\\u0c1f\\u008f.\\u0c06\\u023b. \\u0c06\\u0138\\u0106\\u0c17\\u016a \\u0207\\u0c1c\\u0087\\u015a \\u0c28 \\u0207\\u0c36\\u0175\\u0207\\u0130\\u0082\\u016a\\u0c32\\u0c2f\\u0c02, \\u0207\\u0c1c\\u0c2f\\u013a\\u0c3e\\u0c21 Dr. In continuation of earlier notifications, dated 08.12.2026 this University hereby notifies the Phase-II/Final web-based counselling for MPT courses for the academic year 2026-27 in the colleges affiliated to Dr.\", \"title\": \"MPT Phase-II & Final Web options Notification 2026-27 (1)\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-18T16:21:08+05:30"
+  },
+  "bdd14b0f5c": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-18T17:03:37+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1797931800000, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"bdd14b0f5c\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261218165036520.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"Allied and Healthcare Courses 2026-27 - CQ - Mop-Up Round (Phase-III) College Wise Allotments\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-18T17:03:37+05:30"
   }
  },
  "auto": {
@@ -1753,7 +1766,8 @@
    "app"
   ],
   "log": [
-   1797591068.9190636
+   1797591068.9190636,
+   1797593617.3904972
   ],
   "target_since": {
    "app": 1795534573.20719
