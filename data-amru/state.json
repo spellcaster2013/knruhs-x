@@ -1195,6 +1195,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.9, \"deadline\": 0, \"detected_at\": \"2026-12-17T14:50:34+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"fe351579a2\", \"points\": [], \"posted\": {\"app\": \"2026-12-17T14:50:34+05:30\"}, \"published_at\": \"2026-12-17T14:50:34+05:30\", \"published_day\": \"17 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Schedule-for-BHMS-special-Stray-round-Counselling-2026-n.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"AMRU/(COE)-Admission-131/2026-27(BAMS/BHMS)-8197 Dated:17.12.2026 Copy forwarded to the following for information: 1. The Director, Medical Education & Research, H.\", \"title\": \"Schedule for BHMS special Stray round Counselling 2026 n\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-17T14:50:34+05:30"
+  },
+  "3c9d387f16": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-18T15:42:07+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.69, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"3c9d387f16\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Schedule-for-MD-MS-AYurved-Stray-round-Counselling-2026.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"AMRU/(COE)-Admission-112 /2026-27(PG MD/MS Ayu.)-8210 Dated: 18.12.2026 Copy forwarded to the following for information: 1. The Director, Medical Education & Research, H.\", \"title\": \"Schedule for MD MS AYurved Stray round Counselling 2026\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-18T15:42:07+05:30"
   }
  },
  "auto": {
@@ -1206,7 +1219,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797588727.6562512
+  ],
   "target_since": {
    "app": 1795589839.0614133
   },
