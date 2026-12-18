@@ -1,5 +1,51 @@
 [
   {
+    "title": "Final final seat allocation of BHMS Special stray round 2026",
+    "summary": "List released. Open the PDF and search for your name or roll number.",
+    "points": [],
+    "stream": "ayush",
+    "type": "counselling",
+    "urgent": true,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "b8c915c6_Final_final_seat_allocation_of_BHMS_Special_stray_round_2026.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://amruhp.ac.in/wp-content/uploads/2026/12/Final-final-seat-allocation-of-BHMS-Special-stray-round-2026.pdf",
+      "published": "2026-12-18T16:47:41+05:30",
+      "confidence": 0.84,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-18T17:29:16+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/b8c915c6_Final_final_seat_allocation_of_BHMS_Special_stray_round_2026.pdf"
+    }
+  },
+  {
+    "title": "Result Notification of BDS 4th Year University Annual & Supplementary Examination held in the month of September, 2026 [Date of Result -18-12-2026]",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "bds",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "08a7838b_BDS_4th_year_resulr_notification.pdf",
+    "pages": 7,
+    "meta": {
+      "source_url": "https://amruhp.ac.in/wp-content/uploads/2026/12/BDS-4th-year-resulr-notification-.pdf",
+      "published": "2026-12-18T16:59:15+05:30",
+      "confidence": 0.78,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-18T17:29:15+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/08a7838b_BDS_4th_year_resulr_notification.pdf"
+    }
+  },
+  {
     "title": "Schedule for MD MS AYurved Stray round Counselling 2026",
     "summary": "AMRU/(COE)-Admission-112 /2026-27(PG MD/MS Ayu.)-8210 Dated: 18.12.2026 Copy forwarded to the following for information: 1. The Director, Medical Education & Research, H.",
     "points": [],
