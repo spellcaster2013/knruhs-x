@@ -1,5 +1,53 @@
 [
   {
+    "title": "Examinations results of mpt first year examinations october 2026 backlog candidates",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "allied",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "1a3f6612_Examinations_results_of_mpt_first_year_examinations_october_2026_backlog_candidates.pdf",
+    "pages": 2,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-MPT-FIRST-YEAR-EXAMINATIONS-OCTOBER-2026-BACKLOG-CANDIDATES.pdf",
+      "published": "2026-12-19T17:05:07+05:30",
+      "confidence": 0.75,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-19T17:06:19+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/1a3f6612_Examinations_results_of_mpt_first_year_examinations_october_2026_backlog_candidates.pdf"
+    }
+  },
+  {
+    "title": "Tender for Printing and supply of Secured items for the Examinations Wing of KNRUHS, TG, Warangal - Intimation",
+    "summary": "Phone No. 0870-2454555, Email Id: knruhswgl15@gmail.com No.8289/E2/KNRUHS/2021 Date:19.12.2026. In this regard, it is informed that, the pre-bid meeting which is scheduled to be held on 21.12.2026 is hereby postponed and the date will be intimated later.",
+    "points": [],
+    "stream": "general",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "5aa1e7c8_Intimation_TENDERS_1.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Intimation-TENDERS-1.pdf",
+      "published": "2026-12-19T16:51:59+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "stream-unsure"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-19T17:06:17+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/5aa1e7c8_Intimation_TENDERS_1.pdf"
+    }
+  },
+  {
     "title": "Examinations notification for BAMS first year old regulations examinations january 2027",
     "summary": "Examinations notification for BAMS first year old regulations examinations january 2027",
     "points": [],
