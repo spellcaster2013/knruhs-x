@@ -209,6 +209,13 @@ def clean_name(url):
 
 
 GENERIC_ANCHOR = re.compile(r"^(pdf|view( document)?|download|click here|read more|more)$", re.I)
+# Tenders, quotations, auctions and EOIs are for suppliers, never for students. Checked for every university
+# (on top of each config's own "exclude"), so a new university is covered without remembering to add it.
+# Kept specific: "supply of photocopies of answer scripts" and "supplementary" are student notices and must pass.
+PROCUREMENT = re.compile(r"\bTENDERS?\b|\bTENDAR|E-?TENDER|PRE-?BID|\bBIDDERS?\b|\bQUOTATIONS?\b|E-?PROCUREMENT|\bNIT\b|"
+                         r"NOTICE INVITING|EXPRESSION OF INTEREST|\bEOI\b|RATE CONTRACT|E-?AUCTION|\bAUCTION\b|PRINTING (?:AND|&) SUPPLY|"
+                         r"SUPPLY,? (?:AND )?INSTALLATION|REQUEST FOR PROPOSAL|\bRFP\b|"
+                         r"SELECTION OF (?:THE )?(?:SERVICE PROVIDER|AGENCY|VENDOR|FIRM)", re.I)
 
 
 RGUHS_COURSES = {"medical": "mbbs", "dental": "bds", "nursing": "nursing", "ayurveda": "ayush", "unani": "ayush", "homeopathy": "ayush",
@@ -415,7 +422,8 @@ def discover(cfg):
     # a source with "include" keeps only notices whose link text matches it (NMC posts much that is not for students)
     # and "exclude" drops notices meant for colleges, not students (affiliation applications and the like)
     items = [i for i in found.values() if (not i.get("include") or re.search(i["include"], i["anchor"] or "", re.I))
-             and not (i.get("exclude") and re.search(i["exclude"], (i["anchor"] or "") + " " + clean_name(i["url"]), re.I))]
+             and not (i.get("exclude") and re.search(i["exclude"], (i["anchor"] or "") + " " + clean_name(i["url"]), re.I))
+             and not PROCUREMENT.search((i["anchor"] or "") + " " + clean_name(i["url"]))]
     floor = datetime.min.replace(tzinfo=IST)
     items.sort(key=lambda l: file_stamp(l["url"]) or l["hint"] or floor, reverse=True)
     return items
@@ -813,6 +821,11 @@ def run_once(cfg, args):
             # result PDFs are tables of students; a summary cut from them would print a student's name and marks
             post["summary"] = "Result list released. Open the PDF and search for your register number."
             post["points"] = []
+        if PROCUREMENT.search((post["title"] or "") + " " + (post.get("summary") or "")[:400]):
+            # a tender, quotation or EOI whose link text didn't say so: the title or the opening lines of the PDF do
+            log("   a tender / quotation for suppliers, not for students, skipping")
+            db.execute("INSERT INTO seen VALUES(?,?,?,?,?,1)", (item["url"], sha, datetime.now(IST).isoformat(), post["title"], pdf_path)); db.commit()
+            continue
         if item.get("exclude") and re.search(item["exclude"], post["title"] or "", re.I):
             # the link only said "Download", so the exclude list is checked again once the PDF gave us a real title
             log("   not for students (matched the exclude list by its title), skipping")
