@@ -6873,6 +6873,91 @@
    "fs_sig": "{\"confidence\": 0.98, \"deadline\": 1798014600000, \"detected_at\": \"2026-12-19T17:35:41+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"c2facc0b68\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-19T17:39:06+05:30\", \"instagram\": \"2026-12-19T17:39:54+05:30\", \"telegram\": \"2026-12-19T17:38:53+05:30\"}, \"published_at\": \"2026-12-19T17:38:53+05:30\", \"published_day\": \"19 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c2facc0b68/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c2facc0b68/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c2facc0b68/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c2facc0b68/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c2facc0b68/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/College_Wise_P2.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Admissions into BSC allied and health sciences including BPT and BSC MLS courses under competent authority quota for the academic year 2026-27- colleg\", \"title\": \"Admissions into BSC allied and health sciences including BPT and BSC MLS courses under competent authority quota for the academic year 2026-27- colleg\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "admin_alerted": true,
    "pushed": "2026-12-19T17:40:53+05:30"
+  },
+  "73c5e84165": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1075,
+      1076,
+      1077
+     ],
+     "at": "2026-12-19T18:10:50+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122117425875554374",
+     "at": "2026-12-19T18:10:58+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18143958751736905",
+     "at": "2026-12-19T18:11:36+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.56, \"deadline\": 0, \"detected_at\": \"2026-12-19T18:05:50+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"73c5e84165\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-19T18:10:58+05:30\", \"instagram\": \"2026-12-19T18:11:36+05:30\", \"telegram\": \"2026-12-19T18:10:50+05:30\"}, \"published_at\": \"2026-12-19T18:10:50+05:30\", \"published_day\": \"19 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/73c5e84165/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/73c5e84165/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/73c5e84165/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-AYURVEDA-P3-VACANT-SEATS.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"MD ayurveda admissions under competent authority quota for the A.Y. 2026-27 - list of vacant seats for mop up phase\", \"title\": \"MD ayurveda admissions under competent authority quota for the A.Y. 2026-27 - list of vacant seats for mop up phase\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-19T18:11:38+05:30"
+  },
+  "d3fc571404": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1071,
+      1072,
+      1073,
+      1074
+     ],
+     "at": "2026-12-19T18:10:01+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122117425359554374",
+     "at": "2026-12-19T18:10:11+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18423566353085351",
+     "at": "2026-12-19T18:10:48+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.59, \"deadline\": 0, \"detected_at\": \"2026-12-19T18:05:49+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"d3fc571404\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-19T18:10:11+05:30\", \"instagram\": \"2026-12-19T18:10:48+05:30\", \"telegram\": \"2026-12-19T18:10:01+05:30\"}, \"published_at\": \"2026-12-19T18:10:01+05:30\", \"published_day\": \"19 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/d3fc571404/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/d3fc571404/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/d3fc571404/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/d3fc571404/slide-4.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-UNANI-p3-Vacant-SEATS.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Sl.No College Service-OC BCA BCB BCC BCD BCE SC-G1 SC-G2 SC-G3 ST 1 GNTC 1 1 1 1 Sl.No College Service -OC BCA BCB BCC BCD BCE SC-G1 SC-G2 SC-G3 ST 2 GNTC 1 1 1 1 1 Sl.No College Service -OC BCA BCB BCC BCD BCE SC-G1 SC-G2 SC-G3 ST 3 GNTC 1 1 Sl.No College Service -OC BCA BCB BCC BCD BCE SC-G1\\u2026\", \"title\": \"MD unani admissions under competent authority quota for the A.Y. 2026-27 - list of vacant seats for mop up phase\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-19T18:11:38+05:30"
+  },
+  "7587871bb5": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1068,
+      1069,
+      1070
+     ],
+     "at": "2026-12-19T18:08:57+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122117424825554374",
+     "at": "2026-12-19T18:09:09+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18021218036994849",
+     "at": "2026-12-19T18:09:58+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.64, \"deadline\": 0, \"detected_at\": \"2026-12-19T18:05:47+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"7587871bb5\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-19T18:09:09+05:30\", \"instagram\": \"2026-12-19T18:09:58+05:30\", \"telegram\": \"2026-12-19T18:08:57+05:30\"}, \"published_at\": \"2026-12-19T18:08:57+05:30\", \"published_day\": \"19 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/7587871bb5/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/7587871bb5/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/7587871bb5/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-HOMOEO-P3-VACANT-SEATS.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"MD homoeopathy admissions under competent authority quota for the A.Y. 2026-27 - list of vacant seats for mop up phase\", \"title\": \"MD homoeopathy admissions under competent authority quota for the A.Y. 2026-27 - list of vacant seats for mop up phase\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-19T18:11:38+05:30"
   }
  },
  "auto": {
@@ -6890,7 +6975,10 @@
    1797680364.0351224,
    1797680365.706039,
    1797682129.0350566,
-   1797682194.0542824
+   1797682194.0542824,
+   1797683935.05715,
+   1797683998.3394945,
+   1797684048.561004
   ],
   "all": true,
   "target_since": {
