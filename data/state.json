@@ -6626,6 +6626,37 @@
    "fs_sig": "{\"confidence\": 0.72, \"deadline\": 1797672600000, \"detected_at\": \"2026-12-18T16:57:24+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"b1293d4127\", \"points\": [\"All the Principals of AYUSH Colleges are hereby instructed to relieve the candidates admitted under the Management Quota (MQ), who submit written\\u2026\", \"Candidates are further informed that if they discontinue from the course after 03.00PM on 19- 12-2026, they shall be liable to pay a penalty of\\u2026\", \"Further, it is informed to return the Original Certificates, Bonds and Tuition fee without any penalty and upload the discontinued candidates data\\u2026\"], \"posted\": {\"facebook\": \"2026-12-18T17:00:45+05:30\", \"instagram\": \"2026-12-18T17:01:22+05:30\", \"telegram\": \"2026-12-18T17:00:36+05:30\"}, \"published_at\": \"2026-12-18T17:00:36+05:30\", \"published_day\": \"18 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/b1293d4127/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/b1293d4127/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/b1293d4127/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/b1293d4127/slide-4.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/pg-AYUSH-MQ-free-exit-notification-2026-27.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Candidates are permitted to discontinue from the course on application to the Principal for discontinuation from the course without penalty. However, candidates are hereby informed that, upon discontinuation from the course, they shall not be eligible to participate in any subsequent rounds of\\u2026\", \"title\": \"MD homoeopathy course admissions under management quota for the academic year 2026-27-notification for free exit\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "admin_alerted": true,
    "pushed": "2026-12-18T17:03:01+05:30"
+  },
+  "d12cb80670": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1028,
+      1029,
+      1030,
+      1031,
+      1032,
+      1033
+     ],
+     "at": "2026-12-19T14:23:53+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122117363679554374",
+     "at": "2026-12-19T14:24:06+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18103615391545629",
+     "at": "2026-12-19T14:25:12+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.95, \"deadline\": 1797678000000, \"detected_at\": \"2026-12-19T14:20:45+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"d12cb80670\", \"points\": [\"Candidates who were allotted seats in PG AYUSH courses under the Competent Authority Quota (CQ) during the previous phases of counselling but have\\u2026\", \"Candidates who have already paid the University fee need not to pay again.\", \"The University fee once paid shall not be refunded under any circumstances.\", \"Therefore, candidates are informed to exercise web options carefully for sliding with awareness of this fact. 6) One time pass word will be sent\\u2026\"], \"posted\": {\"facebook\": \"2026-12-19T14:24:06+05:30\", \"instagram\": \"\", \"telegram\": \"2026-12-19T14:23:53+05:30\"}, \"published_at\": \"2026-12-19T14:23:53+05:30\", \"published_day\": \"19 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/d12cb80670/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/d12cb80670/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/d12cb80670/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/d12cb80670/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/d12cb80670/slide-5.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/d12cb80670/slide-6.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AYUSH-CQ-MOP-UP-phase-web-options-notification-2026-27.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Candidates who have registered online and whose names are notified in the course wise final merit list on the KNRUHS website are informed to exercise web- options online from computer with internet connection subject to the following conditions: 1. Candidates who are admitted into PG AYUSH\\u2026\", \"title\": \"PG ayush admissions under competent authority quota for the A.Y. 2026-27 - notification for exercising web options for mop up phase of counseling\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2026-12-19T14:25:12+05:30"
   }
  },
  "auto": {
@@ -6639,7 +6670,9 @@
    "facebook",
    "instagram"
   ],
-  "log": [],
+  "log": [
+   1797670430.0350828
+  ],
   "all": true,
   "target_since": {
    "telegram": 0,
