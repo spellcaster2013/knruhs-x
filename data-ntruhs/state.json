@@ -1767,6 +1767,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1797676200000, \"detected_at\": \"2026-12-18T17:35:42+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"ca98ab1971\", \"points\": [], \"posted\": {\"app\": \"2026-12-18T17:35:42+05:30\"}, \"published_at\": \"2026-12-18T17:35:42+05:30\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261218173530747.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"MBBS26_MQ_SECOND STRAY ROUND-2 SeatAllotment_CollegeWise\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-18T17:35:42+05:30"
+  },
+  "3192de592e": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-21T17:24:04+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.98, \"deadline\": 1798093800000, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"3192de592e\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"21 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261221171954767.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"MPT Phase-II College wise Allotments 2026-27\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-21T17:24:04+05:30"
   }
  },
  "auto": {
@@ -1778,7 +1791,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797854044.3872898
+  ],
   "target_since": {
    "app": 1795534573.20719
   },
