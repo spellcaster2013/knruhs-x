@@ -6983,9 +6983,68 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-21T15:42:08+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"0133beb12f\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-21T15:45:26+05:30\", \"instagram\": \"\", \"telegram\": \"2026-12-21T15:45:15+05:30\"}, \"published_at\": \"2026-12-21T15:45:15+05:30\", \"published_day\": \"21 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0133beb12f/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0133beb12f/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0133beb12f/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/pg-ayush-cq-p2-nr.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"PG ayush admissions under competent authority quota for the A.Y. 2026-27 -list of not reported candidates in second phase\", \"title\": \"PG ayush admissions under competent authority quota for the A.Y. 2026-27 -list of not reported candidates in second phase\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-21T15:42:08+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"0133beb12f\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-21T15:45:26+05:30\", \"instagram\": \"2026-12-21T15:45:58+05:30\", \"telegram\": \"2026-12-21T15:45:15+05:30\"}, \"published_at\": \"2026-12-21T15:45:15+05:30\", \"published_day\": \"21 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0133beb12f/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0133beb12f/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0133beb12f/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/pg-ayush-cq-p2-nr.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"PG ayush admissions under competent authority quota for the A.Y. 2026-27 -list of not reported candidates in second phase\", \"title\": \"PG ayush admissions under competent authority quota for the A.Y. 2026-27 -list of not reported candidates in second phase\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "admin_alerted": true,
    "pushed": "2026-12-21T15:45:58+05:30"
+  },
+  "75f19b355c": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1084,
+      1085,
+      1086,
+      1087,
+      1088,
+      1089
+     ],
+     "at": "2026-12-21T15:57:49+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122118061647554374",
+     "at": "2026-12-21T15:58:00+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18364124470169242",
+     "at": "2026-12-21T15:59:11+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.82, \"deadline\": 1797964140000, \"detected_at\": \"2026-12-21T15:53:55+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"75f19b355c\", \"points\": [\"MQ 1 Management Quota sub category 1: Rs.25,000/- MQ2 (NRI) & MQ3 (Institutional Quota) : Rs.40,000/- The University fee once paid shall not be\\u2026\", \"Candidates who have already paid the fee in the previous phases need not to pay again.\", \"Therefore, candidates are informed to exercise web options carefully for sliding with awareness of this fact. 4.\", \"Candidates are informed that they have to exercise web options to the course and colleges in which they are interested to join.\"], \"posted\": {\"facebook\": \"2026-12-21T15:58:00+05:30\", \"instagram\": \"2026-12-21T15:59:11+05:30\", \"telegram\": \"2026-12-21T15:57:49+05:30\"}, \"published_at\": \"2026-12-21T15:57:49+05:30\", \"published_day\": \"21 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/75f19b355c/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/75f19b355c/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/75f19b355c/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/75f19b355c/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/75f19b355c/slide-5.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/75f19b355c/slide-6.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-HOMOEO-MQ-PHASE-3-NOTIFICATION-2026-27-sd.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"The Management of the colleges shall send the nomination letter for admission into Management Quota sub category III quota (MQ3) seats from eligible AIAPGET-2026 qualified candidates from the Management Quota final merit list notified on the website by the University. Candidates shall submit an\\u2026\", \"title\": \"MD homoeopathy course admissions under management quota for the academic year 2026-27-notification for exercising web options for mop up phase of coun\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2026-12-21T15:59:12+05:30"
+  },
+  "7a82ef42cf": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1081,
+      1082,
+      1083
+     ],
+     "at": "2026-12-21T15:57:02+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122118061047554374",
+     "at": "2026-12-21T15:57:12+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18138395287826863",
+     "at": "2026-12-21T15:57:47+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.53, \"deadline\": 0, \"detected_at\": \"2026-12-21T15:53:53+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"7a82ef42cf\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-21T15:57:12+05:30\", \"instagram\": \"2026-12-21T15:57:47+05:30\", \"telegram\": \"2026-12-21T15:57:02+05:30\"}, \"published_at\": \"2026-12-21T15:57:02+05:30\", \"published_day\": \"21 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/7a82ef42cf/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/7a82ef42cf/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/7a82ef42cf/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-MQ-Vacancies_for_P3.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"MD homoeopathy course admissions under management quota for the academic year 2026-27-list of vacant seats for mop up phase\", \"title\": \"MD homoeopathy course admissions under management quota for the academic year 2026-27-list of vacant seats for mop up phase\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-21T15:59:12+05:30"
   }
  },
  "auto": {
@@ -7000,7 +7059,9 @@
    "instagram"
   ],
   "log": [
-   1797848113.035933
+   1797848113.035933,
+   1797848820.025346,
+   1797848867.1249323
   ],
   "all": true,
   "target_since": {
