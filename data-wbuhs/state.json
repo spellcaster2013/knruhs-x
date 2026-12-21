@@ -792,6 +792,58 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-18T17:04:56+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"a58aa9fbc3\", \"points\": [], \"posted\": {\"app\": \"2026-12-18T17:04:58+05:30\"}, \"published_at\": \"2026-12-18T17:04:58+05:30\", \"published_day\": \"18 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-MD-Homoeopathy-Part-I-New-Regulation-CBDC-January-2027-Session-2024-2027-Practical-including-Oral-Examination.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Schedule of MD Homoeopathy Part I (New Regulation) (CBDC) January, 2027 Practical including Oral Examination (Session 2024-2027)\", \"title\": \"Schedule of MD Homoeopathy Part I (New Regulation) (CBDC) January, 2027 Practical including Oral Examination (Session 2024-2027)\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-18T17:04:58+05:30"
+  },
+  "d7574ef052": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-21T15:48:25+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"d7574ef052\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"21 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-M.Sc-Medical-Biochemistry-Part-I-Part-II-January-2027-Exam-1.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Schedule of M.Sc Medical Biochemistry Part-I & Part-II January, 2027 Examination\", \"title\": \"Schedule of M.Sc Medical Biochemistry Part-I & Part-II January, 2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-21T15:48:25+05:30"
+  },
+  "820d8ff902": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-21T15:48:25+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-21T15:48:17+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"820d8ff902\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"21 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-M.Sc-Medical-Microbiology-Part-I-Part-II-January-2027-Exam-1.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Schedule of M.Sc Medical Microbiology Part-I & Part-II January, 2027 Examination\", \"title\": \"Schedule of M.Sc Medical Microbiology Part-I & Part-II January, 2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-21T15:48:25+05:30"
+  },
+  "e65041e8cd": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-21T15:48:25+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-21T15:48:10+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"e65041e8cd\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"21 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-MHA-2nd-Sem-January-2027-Exam-1.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Schedule of MHA 2nd Semester January, 2027 Examination\", \"title\": \"Schedule of MHA 2nd Semester January, 2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-21T15:48:25+05:30"
+  },
+  "56d2f92855": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-21T15:48:25+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-21T15:47:50+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"56d2f92855\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"21 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-M.Sc-MLT-Microbiology-Biochemistry-Pathology-Part-I-January-2027-Exam-1.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Schedule of M.Sc MLT Microbiology, Biochemistry & Pathology Part-I January, 2027 Examination\", \"title\": \"Schedule of M.Sc MLT Microbiology, Biochemistry & Pathology Part-I January, 2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-21T15:48:25+05:30"
   }
  },
  "auto": {
@@ -803,7 +855,12 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797848305.4824893,
+   1797848305.4868793,
+   1797848305.4900792,
+   1797848305.4931164
+  ],
   "target_since": {
    "app": 1795586684.093776
   },

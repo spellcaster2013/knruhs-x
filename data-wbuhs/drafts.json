@@ -1,5 +1,107 @@
 [
   {
+    "title": "Schedule of M.Sc Medical Biochemistry Part-I & Part-II January, 2027 Examination",
+    "summary": "Schedule of M.Sc Medical Biochemistry Part-I & Part-II January, 2027 Examination",
+    "points": [],
+    "stream": "general",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "fc33899a_Schedule_of_M.Sc_Medical_Biochemistry_Part_I_Part_II_January_2027_Exam_1.pdf",
+    "pages": 3,
+    "meta": {
+      "source_url": "https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-M.Sc-Medical-Biochemistry-Part-I-Part-II-January-2027-Exam-1.pdf",
+      "published": "2026-12-21T15:32:52+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "stream-unsure",
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-21T15:48:25+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/fc33899a_Schedule_of_M.Sc_Medical_Biochemistry_Part_I_Part_II_January_2027_Exam_1.pdf"
+    }
+  },
+  {
+    "title": "Schedule of M.Sc Medical Microbiology Part-I & Part-II January, 2027 Examination",
+    "summary": "Schedule of M.Sc Medical Microbiology Part-I & Part-II January, 2027 Examination",
+    "points": [],
+    "stream": "general",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "fd6a0f80_Schedule_of_M.Sc_Medical_Microbiology_Part_I_Part_II_January_2027_Exam_1.pdf",
+    "pages": 3,
+    "meta": {
+      "source_url": "https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-M.Sc-Medical-Microbiology-Part-I-Part-II-January-2027-Exam-1.pdf",
+      "published": "2026-12-21T15:32:02+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "stream-unsure",
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-21T15:48:17+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/fd6a0f80_Schedule_of_M.Sc_Medical_Microbiology_Part_I_Part_II_January_2027_Exam_1.pdf"
+    }
+  },
+  {
+    "title": "Schedule of MHA 2nd Semester January, 2027 Examination",
+    "summary": "Schedule of MHA 2nd Semester January, 2027 Examination",
+    "points": [],
+    "stream": "allied",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "202406de_Schedule_of_MHA_2nd_Sem_January_2027_Exam_1.pdf",
+    "pages": 3,
+    "meta": {
+      "source_url": "https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-MHA-2nd-Sem-January-2027-Exam-1.pdf",
+      "published": "2026-12-21T15:35:16+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-21T15:48:10+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/202406de_Schedule_of_MHA_2nd_Sem_January_2027_Exam_1.pdf"
+    }
+  },
+  {
+    "title": "Schedule of M.Sc MLT Microbiology, Biochemistry & Pathology Part-I January, 2027 Examination",
+    "summary": "Schedule of M.Sc MLT Microbiology, Biochemistry & Pathology Part-I January, 2027 Examination",
+    "points": [],
+    "stream": "allied",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "1c728f39_Schedule_of_M.Sc_MLT_Microbiology_Biochemistry_Pathology_Part_I_January_2027_Exam_1.pdf",
+    "pages": 3,
+    "meta": {
+      "source_url": "https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-M.Sc-MLT-Microbiology-Biochemistry-Pathology-Part-I-January-2027-Exam-1.pdf",
+      "published": "2026-12-21T15:34:17+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-21T15:47:50+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/1c728f39_Schedule_of_M.Sc_MLT_Microbiology_Biochemistry_Pathology_Part_I_January_2027_Exam_1.pdf"
+    }
+  },
+  {
     "title": "Schedule of MD Homoeopathy Part II (New Regulation) January, 2027 Practical including Oral Examination (Session 2023-2026)",
     "summary": "Schedule of MD Homoeopathy Part II (New Regulation) January, 2027 Practical including Oral Examination (Session 2023-2026)",
     "points": [],
