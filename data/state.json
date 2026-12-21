@@ -6958,6 +6958,34 @@
    "fs_sig": "{\"confidence\": 0.64, \"deadline\": 0, \"detected_at\": \"2026-12-19T18:05:47+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"7587871bb5\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-19T18:09:09+05:30\", \"instagram\": \"2026-12-19T18:09:58+05:30\", \"telegram\": \"2026-12-19T18:08:57+05:30\"}, \"published_at\": \"2026-12-19T18:08:57+05:30\", \"published_day\": \"19 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/7587871bb5/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/7587871bb5/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/7587871bb5/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-HOMOEO-P3-VACANT-SEATS.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"MD homoeopathy admissions under competent authority quota for the A.Y. 2026-27 - list of vacant seats for mop up phase\", \"title\": \"MD homoeopathy admissions under competent authority quota for the A.Y. 2026-27 - list of vacant seats for mop up phase\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "admin_alerted": true,
    "pushed": "2026-12-19T18:11:38+05:30"
+  },
+  "0133beb12f": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1078,
+      1079,
+      1080
+     ],
+     "at": "2026-12-21T15:45:15+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122118057657554374",
+     "at": "2026-12-21T15:45:26+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18663928066019443",
+     "at": "2026-12-21T15:45:58+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-21T15:42:08+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"0133beb12f\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-21T15:45:26+05:30\", \"instagram\": \"\", \"telegram\": \"2026-12-21T15:45:15+05:30\"}, \"published_at\": \"2026-12-21T15:45:15+05:30\", \"published_day\": \"21 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0133beb12f/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0133beb12f/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0133beb12f/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/pg-ayush-cq-p2-nr.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"PG ayush admissions under competent authority quota for the A.Y. 2026-27 -list of not reported candidates in second phase\", \"title\": \"PG ayush admissions under competent authority quota for the A.Y. 2026-27 -list of not reported candidates in second phase\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-21T15:45:58+05:30"
   }
  },
  "auto": {
@@ -6971,7 +6999,9 @@
    "facebook",
    "instagram"
   ],
-  "log": [],
+  "log": [
+   1797848113.035933
+  ],
   "all": true,
   "target_since": {
    "telegram": 0,
