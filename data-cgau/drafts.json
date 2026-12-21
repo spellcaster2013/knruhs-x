@@ -1,5 +1,30 @@
 [
   {
+    "title": "BPT Time Table 1st 2nd 3rd, Main Exam & 4th Supply Exam January 2027. Revised Time Table",
+    "summary": "BPT Time Table 1st 2nd 3rd, Main Exam & 4th Supply Exam January 2027. Revised Time Table",
+    "points": [],
+    "stream": "allied",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "487f7fa3_1797842091_RxinM5Mo.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://results.ddumhsaucg.ac.in/storage/files/timetable/1797842091_RxinM5Mo.pdf",
+      "published": "2026-12-21T14:04:51+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-21T14:08:16+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/487f7fa3_1797842091_RxinM5Mo.pdf"
+    }
+  },
+  {
     "title": "BPT Time Table 1st 2nd Main Exam & 3rd, 4th Supply Exam January 2026",
     "summary": "BPT Time Table 1st 2nd Main Exam & 3rd, 4th Supply Exam January 2026",
     "points": [],

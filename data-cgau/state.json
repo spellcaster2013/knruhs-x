@@ -636,6 +636,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-17T14:35:47+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"820632e194\", \"points\": [], \"posted\": {\"app\": \"2026-12-17T14:35:47+05:30\"}, \"published_at\": \"2026-12-17T14:35:47+05:30\", \"published_day\": \"17 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/timetable/1797497862_jcSMYSlb.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"BPT Time Table 1st 2nd Main Exam & 3rd, 4th Supply Exam January 2026\", \"title\": \"BPT Time Table 1st 2nd Main Exam & 3rd, 4th Supply Exam January 2026\", \"type\": \"exam\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-17T14:35:47+05:30"
+  },
+  "f1cbac2ce7": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-21T14:08:16+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"f1cbac2ce7\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"21 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/timetable/1797842091_RxinM5Mo.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"BPT Time Table 1st 2nd 3rd, Main Exam & 4th Supply Exam January 2027. Revised Time Table\", \"title\": \"BPT Time Table 1st 2nd 3rd, Main Exam & 4th Supply Exam January 2027. Revised Time Table\", \"type\": \"exam\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-21T14:08:16+05:30"
   }
  },
  "auto": {
@@ -647,7 +660,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797842296.6144347
+  ],
   "target_since": {
    "app": 1795589751.5500526
   },
