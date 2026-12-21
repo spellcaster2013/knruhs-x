@@ -1,5 +1,51 @@
 [
   {
+    "title": "PG ayush admissions under competent authority quota for the A.Y. 2026-27 -list of not reported candidates in second phase and candidates who availed f",
+    "summary": "PG ayush admissions under competent authority quota for the A.Y. 2026-27 -list of not reported candidates in second phase and candidates who availed f",
+    "points": [],
+    "stream": "ayush",
+    "type": "admission",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "dd6fa048_pg_ayush_cq_p2_nr_1.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/pg-ayush-cq-p2-nr-1.pdf",
+      "published": "2026-12-21T15:59:58+05:30",
+      "confidence": 0.9,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-21T16:22:20+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/dd6fa048_pg_ayush_cq_p2_nr_1.pdf"
+    }
+  },
+  {
+    "title": "MD homoeopathy course admissions under management quota for the academic year 2026-27-list of not reported candidates in second phase and candidates w",
+    "summary": "MD homoeopathy course admissions under management quota for the academic year 2026-27-list of not reported candidates in second phase and candidates w",
+    "points": [],
+    "stream": "mdms",
+    "type": "admission",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "b7f8a4fe_TS_PG_Ayush_2026_MQ_nr.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/TS_PG_Ayush_2026_MQ_nr_.pdf",
+      "published": "2026-12-21T15:57:09+05:30",
+      "confidence": 0.65,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-21T16:22:19+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/b7f8a4fe_TS_PG_Ayush_2026_MQ_nr.pdf"
+    }
+  },
+  {
     "title": "MD homoeopathy course admissions under management quota for the academic year 2026-27-notification for exercising web options for mop up phase of coun",
     "summary": "The Management of the colleges shall send the nomination letter for admission into Management Quota sub category III quota (MQ3) seats from eligible AIAPGET-2026 qualified candidates from the Management Quota final merit list notified on the website by the University. Candidates shall submit an…",
     "points": [
