@@ -1,5 +1,55 @@
 [
   {
+    "title": "Notification for BSC nursing (new regulations) sixth semester regular examinations - january 2027",
+    "summary": "Notification for BSC nursing (new regulations) sixth semester regular examinations - january 2027",
+    "points": [],
+    "stream": "nursing",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "80018bea_Examinations_notification_for_BSC_nursing_new_regulations_sixth_semester_regular_examinati.pdf",
+    "pages": 3,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-NOTIFICATION-FOR-BSC-NURSING-NEW-REGULATIONS-SIXTH-SEMESTER-REGULAR-EXAMINATIONS-JANUARY-2027.pdf",
+      "published": "2026-12-21T16:51:11+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-21T17:10:22+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/80018bea_Examinations_notification_for_BSC_nursing_new_regulations_sixth_semester_regular_examinati.pdf"
+    }
+  },
+  {
+    "title": "Notification for BSC nursing (new regulations) seventh semester supplementary examinations - january 2027",
+    "summary": "Notification for BSC nursing (new regulations) seventh semester supplementary examinations - january 2027",
+    "points": [],
+    "stream": "nursing",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "de48ff57_Examinations_notification_for_BSC_nursing_new_regulations_seventh_semester_supplementary_e.pdf",
+    "pages": 3,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-NOTIFICATION-FOR-BSC-NURSING-NEW-REGULATIONS-SEVENTH-SEMESTER-SUPPLEMENTARY-EXAMINATIONS-JANUARY-2027.pdf",
+      "published": "2026-12-21T16:51:21+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-21T17:10:20+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/de48ff57_Examinations_notification_for_BSC_nursing_new_regulations_seventh_semester_supplementary_e.pdf"
+    }
+  },
+  {
     "title": "PG ayush admissions under competent authority quota for the A.Y. 2026-27 -list of not reported candidates in second phase and candidates who availed f",
     "summary": "PG ayush admissions under competent authority quota for the A.Y. 2026-27 -list of not reported candidates in second phase and candidates who availed f",
     "points": [],

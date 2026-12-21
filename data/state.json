@@ -7101,6 +7101,66 @@
    "fs_sig": "{\"confidence\": 0.65, \"deadline\": 0, \"detected_at\": \"2026-12-21T16:22:19+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"6b53783a8e\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-21T16:25:37+05:30\", \"instagram\": \"2026-12-21T16:26:21+05:30\", \"telegram\": \"2026-12-21T16:25:27+05:30\"}, \"published_at\": \"2026-12-21T16:25:27+05:30\", \"published_day\": \"21 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/6b53783a8e/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/6b53783a8e/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/6b53783a8e/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/TS_PG_Ayush_2026_MQ_nr_.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"MD homoeopathy course admissions under management quota for the academic year 2026-27-list of not reported candidates in second phase and candidates w\", \"title\": \"MD homoeopathy course admissions under management quota for the academic year 2026-27-list of not reported candidates in second phase and candidates w\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "admin_alerted": true,
    "pushed": "2026-12-21T16:27:12+05:30"
+  },
+  "5683377733": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1101,
+      1102,
+      1103,
+      1104,
+      1105
+     ],
+     "at": "2026-12-21T17:14:37+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122118081105554374",
+     "at": "2026-12-21T17:14:50+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "17913269415356578",
+     "at": "2026-12-21T17:15:49+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-21T17:10:22+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"5683377733\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-21T17:14:50+05:30\", \"instagram\": \"2026-12-21T17:15:49+05:30\", \"telegram\": \"2026-12-21T17:14:37+05:30\"}, \"published_at\": \"2026-12-21T17:14:37+05:30\", \"published_day\": \"21 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/5683377733/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/5683377733/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/5683377733/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/5683377733/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/5683377733/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-NOTIFICATION-FOR-BSC-NURSING-NEW-REGULATIONS-SIXTH-SEMESTER-REGULAR-EXAMINATIONS-JANUARY-2027.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Notification for BSC nursing (new regulations) sixth semester regular examinations - january 2027\", \"title\": \"Notification for BSC nursing (new regulations) sixth semester regular examinations - january 2027\", \"type\": \"exam\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-21T17:15:51+05:30"
+  },
+  "1824d19f11": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1096,
+      1097,
+      1098,
+      1099,
+      1100
+     ],
+     "at": "2026-12-21T17:13:30+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122118080283554374",
+     "at": "2026-12-21T17:13:41+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18028670804713080",
+     "at": "2026-12-21T17:14:35+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-21T17:10:20+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"1824d19f11\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-21T17:13:41+05:30\", \"instagram\": \"2026-12-21T17:14:35+05:30\", \"telegram\": \"2026-12-21T17:13:30+05:30\"}, \"published_at\": \"2026-12-21T17:13:30+05:30\", \"published_day\": \"21 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/1824d19f11/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/1824d19f11/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/1824d19f11/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/1824d19f11/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/1824d19f11/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-NOTIFICATION-FOR-BSC-NURSING-NEW-REGULATIONS-SEVENTH-SEMESTER-SUPPLEMENTARY-EXAMINATIONS-JANUARY-2027.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Notification for BSC nursing (new regulations) seventh semester supplementary examinations - january 2027\", \"title\": \"Notification for BSC nursing (new regulations) seventh semester supplementary examinations - january 2027\", \"type\": \"exam\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-21T17:15:51+05:30"
   }
  },
  "auto": {
@@ -7115,10 +7175,10 @@
    "instagram"
   ],
   "log": [
-   1797848820.025346,
-   1797848867.1249323,
    1797850525.0588531,
-   1797850581.392721
+   1797850581.392721,
+   1797853407.0257823,
+   1797853475.074587
   ],
   "all": true,
   "target_since": {
