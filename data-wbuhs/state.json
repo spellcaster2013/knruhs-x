@@ -855,7 +855,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1800592200000, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"f1193e36b5\", \"points\": [\"Those who are unable to complete the online registration during the above mentioned time for them the portal will be available till 22/03/2027\\u2026\", \"Mere payment of registration processing fee does not entitle a student to have registration with WBUHS.\", \"If all the relevant documents are not in order or if there is any falsification then registration number will not be provided and registration\\u2026\", \"All concerned are requested to refer to the \\\"I Need Help Section\\\" available online on the same page, before proceeding with the form fill-up /\\u2026\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"21 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Notice-regarding-registration-portal-opening-for-UG-Ayush-2026.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Candidates are instructed to complete the online registration without late fee during the above mentioned time. Simultaneously, college approval can be done by the college authorities.\", \"title\": \"Notice Regarding Registration Portal Opening for UG Ayush 2026\", \"type\": \"admission\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1800592200000, \"detected_at\": \"2026-12-21T16:37:45+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"f1193e36b5\", \"points\": [\"Those who are unable to complete the online registration during the above mentioned time for them the portal will be available till 22/03/2027\\u2026\", \"Mere payment of registration processing fee does not entitle a student to have registration with WBUHS.\", \"If all the relevant documents are not in order or if there is any falsification then registration number will not be provided and registration\\u2026\", \"All concerned are requested to refer to the \\\"I Need Help Section\\\" available online on the same page, before proceeding with the form fill-up /\\u2026\"], \"posted\": {\"app\": \"2026-12-21T16:37:45+05:30\"}, \"published_at\": \"2026-12-21T16:37:45+05:30\", \"published_day\": \"21 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Notice-regarding-registration-portal-opening-for-UG-Ayush-2026.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Candidates are instructed to complete the online registration without late fee during the above mentioned time. Simultaneously, college approval can be done by the college authorities.\", \"title\": \"Notice Regarding Registration Portal Opening for UG Ayush 2026\", \"type\": \"admission\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-21T16:37:45+05:30"
   }
  },
@@ -869,10 +869,6 @@
    "app"
   ],
   "log": [
-   1797848305.4824893,
-   1797848305.4868793,
-   1797848305.4900792,
-   1797848305.4931164,
    1797851265.7649102
   ],
   "target_since": {
