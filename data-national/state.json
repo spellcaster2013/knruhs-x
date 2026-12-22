@@ -121,6 +121,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1800383400000, \"detected_at\": \"2026-12-07T21:36:56+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"96f9d57455\", \"points\": [\"The online application portal for Part A (Primary Application) shall remain open from 08.12.2026 at 11:59 PM to 20.01.2027 at 11:59 PM. 4.2.\", \"The last date and time for submission of Part A of the application, along with the prescribed application fee, shall be 20.01.2027 at 11:59 PM.\", \"In case the application fee has been paid by the applicant but is not credited to the NMC account, the last date and time for payment\\u2026\", \"The online application portal for Part B (Compliance to MSR and Assessment Requirements) shall be available from 20.12.2026 at 12:00 AM to\\u2026\"], \"posted\": {\"app\": \"2026-12-07T21:36:56+05:30\"}, \"published_at\": \"2026-12-07T21:36:56+05:30\", \"published_day\": \"7 Dec 2026\", \"slides\": [], \"source_url\": \"https://nmc.org.in/whats-new/download/1895\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"All the concerned Medical colleges/institutions and stakeholders are requested to take note of instructions indicating the complete application process in the above referred Public Notice and go through all the attachments carefully. \\u0921\\u0949. \\u0930\\u093e\\u0918\\u0935 \\u0932\\u0902\\u0917\\u0930/ Dr. Raghav Langer \\u0938\\u093f\\u091a\\u0935/ Secretary Encl : As\\u2026\", \"title\": \"Invitation of Online Application for (i) \\\"Establishment of New Post Graduate (Standalone PG) Medical Institution\\\" (ii) Starting new PG Course(s) in an\", \"type\": \"admission\", \"university\": \"national\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-07T21:36:56+05:30"
+  },
+  "e40022393b": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-22T10:37:03+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.96, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"deadline-words-but-no-date\"], \"id\": \"e40022393b\", \"points\": [\"Pocket- 14, Sector- 8, Dwarka, New Delhi-77 22-12-2026 To Director/Principal/Dean, All Medical Colleges/Institutions under NMC Subject: Online\\u2026\", \"The portal for submission of student admission details shall remain open until 08 January 2027.\", \"Accordingly, admissions to Super-Specialty courses (DM/M.Ch.) shall be made in accordance with the NMC Regulations and applicable judicial\\u2026\", \"All Medical Colleges/Institutions are required to ensure that admissions to Super-Specialty courses are made in accordance with the applicable\\u2026\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"22 Dec 2026\", \"slides\": [], \"source_url\": \"https://nmc.org.in/whats-new/download/1899\", \"status\": \"published\", \"stream\": \"ss\", \"summary\": \"N-P018(20)/1/2024-PGMEB-NMC-Part(2) (e8418424) Government of India National Medical Commission (O/o Secretary)\", \"title\": \"Online submission of admission details of students admitted to DM/M.Ch. courses through NEET-SS 2025 for the academic year 2025\\u201326\", \"type\": \"admission\", \"university\": \"national\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-22T10:37:03+05:30"
   }
  },
  "auto": {
@@ -132,7 +145,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797916023.5014575
+  ],
   "target_since": {
    "app": 1795535767.1764092
   },
