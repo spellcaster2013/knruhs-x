@@ -1780,6 +1780,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.98, \"deadline\": 1798093800000, \"detected_at\": \"2026-12-21T17:24:04+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"3192de592e\", \"points\": [], \"posted\": {\"app\": \"2026-12-21T17:24:04+05:30\"}, \"published_at\": \"2026-12-21T17:24:04+05:30\", \"published_day\": \"21 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261221171954767.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"MPT Phase-II College wise Allotments 2026-27\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-21T17:24:04+05:30"
+  },
+  "8e3446213b": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-22T15:05:24+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"8e3446213b\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"22 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261222150058133.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"DEGREE EXAMINATION \\u2013 NOVEMBER, 2026 FIRST PROFESSIONAL M.B.B.S. (NS) EXAMINATION (SUPPLEMENTARY) DEGREE EXAMINATION \\u2013 NOVEMBER, 2026 FIRST PROFESSIONAL M.B.B.S. (NS) EXAMINATION (SUPPLEMENTARY)\", \"title\": \"First Professional MBBS (NS) November -2026 Supplementary Examinations - Final Key\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-22T15:05:24+05:30"
   }
  },
  "auto": {
@@ -1791,7 +1804,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797932124.1497958
+  ],
   "target_since": {
    "app": 1795534573.20719
   },
