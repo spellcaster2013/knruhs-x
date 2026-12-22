@@ -1286,6 +1286,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-19T16:38:30+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\"], \"id\": \"55586697ea\", \"points\": [], \"posted\": {\"app\": \"2026-12-19T16:38:34+05:30\"}, \"published_at\": \"2026-12-19T16:38:34+05:30\", \"published_day\": \"19 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Msc-2nd-year-Retotalling-notification-.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"AMRU/COE/EXAM/EVAL/M.ScNur/2025(24-26) 823 0 \\\"NOTIFICATION\\\" Dated: (3-12-2026 It is for information to all candidates who want to apply for the Retotalling of Evaluated Answer Scripts of M.Sc Final Year Annual Examination for batch 2024 held in the month of September, 2026 may apply on portal\\u2026\", \"title\": \"Schedule for Retotalling of M.Sc 2nd year Annual Examination held in the month of September,2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-19T16:38:34+05:30"
+  },
+  "6bd377a30d": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-22T11:52:59+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.66, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"6bd377a30d\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"22 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Merit-list-of-MD-MS-ayurved-Stray-Round-COunselling-2026-merged.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"Merit list of MD MS ayurved Stray Round COunselling 2026 merged\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-22T11:52:59+05:30"
   }
  },
  "auto": {
@@ -1297,7 +1310,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797920579.5110104
+  ],
   "target_since": {
    "app": 1795589839.0614133
   },
