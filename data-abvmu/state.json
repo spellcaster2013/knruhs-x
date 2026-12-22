@@ -649,6 +649,45 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-19T14:36:52+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"786bde0c93\", \"points\": [], \"posted\": {\"app\": \"2026-12-19T14:36:52+05:30\"}, \"published_at\": \"2026-12-19T14:36:52+05:30\", \"published_day\": \"19 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/4292-Dt-19-12-2026.pdf\", \"status\": \"published\", \"stream\": \"jobs\", \"summary\": \"Application for the vacant post of Dean/Professor, Associate Professor, Assistant Professor in Various Positions of ABVMUUP on Deputation Basis & Cont\", \"title\": \"Application for the vacant post of Dean/Professor, Associate Professor, Assistant Professor in Various Positions of ABVMUUP on Deputation Basis & Cont\", \"type\": \"recruitment\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-19T14:36:52+05:30"
+  },
+  "5630b53a06": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-22T18:41:41+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"5630b53a06\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"22 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/22566.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Fee Notice for Allied & Healthcare 8th Semester Main Ex-Exam (BPT, BOT & B.OPTOM) - Batch 2021-22\", \"title\": \"Fee Notice for Allied & Healthcare 8th Semester Main Ex-Exam (BPT, BOT & B.OPTOM) - Batch 2021-22\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-22T18:41:41+05:30"
+  },
+  "dd0b18dbde": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-22T18:41:41+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-22T18:41:40+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"dd0b18dbde\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"22 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/22565.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Fee Notice for Allied & Healthcare 8th Semester Regular Exam (BPT, BOT & B.OPTOM) - Batch 2021-22\", \"title\": \"Fee Notice for Allied & Healthcare 8th Semester Regular Exam (BPT, BOT & B.OPTOM) - Batch 2021-22\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-22T18:41:41+05:30"
+  },
+  "8a4943acb1": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-22T18:41:41+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-22T18:41:40+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"8a4943acb1\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"22 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/22567.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Fee Notice for Allied & Healthcare 8th Semester Supplementary Exam (BPT, BOT & B.OPTOM) - Batch 2021-22\", \"title\": \"Fee Notice for Allied & Healthcare 8th Semester Supplementary Exam (BPT, BOT & B.OPTOM) - Batch 2021-22\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-22T18:41:41+05:30"
   }
  },
  "auto": {
@@ -660,7 +699,11 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1797945101.0926983,
+   1797945101.095785,
+   1797945101.0983074
+  ],
   "target_since": {
    "app": 1795585000.6786623
   },
