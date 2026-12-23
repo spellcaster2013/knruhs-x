@@ -1,5 +1,155 @@
 [
   {
+    "title": "BSc Nursing (new scheme) 5th Semester result, ND-25 session (notification 8)",
+    "summary": "BSc Nursing (new scheme) 5th Semester result, ND-25 session (notification 8)",
+    "points": [],
+    "stream": "nursing",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5133",
+      "published": "2026-12-23T12:00:00+05:30",
+      "confidence": 0.75,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-23T16:06:17+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
+    "title": "BSc Nursing (new scheme) 4th Semester result, ND-25 session (notification 6)",
+    "summary": "BSc Nursing (new scheme) 4th Semester result, ND-25 session (notification 6)",
+    "points": [],
+    "stream": "nursing",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5132",
+      "published": "2026-12-23T12:00:00+05:30",
+      "confidence": 0.75,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-23T16:06:17+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
+    "title": "BSc Nursing (new scheme) 3rd Semester result, ND-25 session (notification 11)",
+    "summary": "BSc Nursing (new scheme) 3rd Semester result, ND-25 session (notification 11)",
+    "points": [],
+    "stream": "nursing",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5131",
+      "published": "2026-12-23T12:00:00+05:30",
+      "confidence": 0.75,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-23T16:06:17+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
+    "title": "BSc Nursing (new scheme) 2nd Semester result, ND-25 session (notification 6)",
+    "summary": "BSc Nursing (new scheme) 2nd Semester result, ND-25 session (notification 6)",
+    "points": [],
+    "stream": "nursing",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5130",
+      "published": "2026-12-23T12:00:00+05:30",
+      "confidence": 0.75,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-23T16:06:17+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
+    "title": "BSc Nursing (new scheme) 1st Semester result, ND-25 session (notification 12)",
+    "summary": "BSc Nursing (new scheme) 1st Semester result, ND-25 session (notification 12)",
+    "points": [],
+    "stream": "nursing",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5129",
+      "published": "2026-12-23T12:00:00+05:30",
+      "confidence": 0.75,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-23T16:06:17+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
+    "title": "BSc Nursing (Post Basic) 2nd Year result, ND-25 session (notification 13)",
+    "summary": "BSc Nursing (Post Basic) 2nd Year result, ND-25 session (notification 13)",
+    "points": [],
+    "stream": "nursing",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5128",
+      "published": "2026-12-23T12:00:00+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-23T16:06:17+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
     "title": "PG Medical Final Year result, ND-26 session (notification 9)",
     "summary": "PG Medical Final Year result, ND-26 session (notification 9)",
     "points": [],
