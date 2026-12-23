@@ -1559,6 +1559,32 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-23T14:56:35+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"95716c55c5\", \"points\": [\"HFW-B(B) 15-2/2019 (28073) dated 12.12.2026.\", \"The Principals of all affiliated Medical Colleges shall ensure that the above directions are implemented in letter and spirit.\", \"Further, the fee applicable to the 5Uiyear shall be redUced to 50% (i.e. half) of the annual applicable fee for the academic session 2026-27 js\\u2026\"], \"posted\": {\"app\": \"2026-12-23T14:56:35+05:30\"}, \"published_at\": \"2026-12-23T14:56:35+05:30\", \"published_day\": \"23 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Compliance-with-Govt-directions-regarding-charging-of-MBBS-for-4-and-half-year-instead-of-5-years-14-Dec-2026.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Medical College & Hospital Campus, Nerchowk, Distt. AMRU/Acad/Med/MBBS/2023/- -C9 Dated: 2 (-12- -20 26 Subject:\", \"title\": \"Circular: Compliance of directions regarding charging of course fee for 41/2 years instead of 5 years as per Govt of Himachal Pradesh-DMER- 14.12.2026\", \"type\": \"circular\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-23T14:56:35+05:30"
+  },
+  "d7d5b5184e": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-23T17:05:41+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.77, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"d7d5b5184e\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"23 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Provisional-Seat-Vacancy-for-PG-MD-MS-Ayurved-Stray-round-counselling-2026.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Therefore, it is advised that candidates select their choices/preferences based on their choices/preference, not just on displayed seat vacancy status 1 Shiva Ayurvedic Medical College and Hospital Village Luhanoo Kanetain P O Chandpur Bilaspur HP - M.D.(Ayurveda) Ayurveda Samhita & Siddhanta 3\\u2026\", \"title\": \"Provisional Seat Vacancy for PG MD MS Ayurved Stray round counselling 2026\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-23T17:05:41+05:30"
+  },
+  "52466b5503": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-23T17:05:41+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1798223340000, \"detected_at\": \"2026-12-23T17:05:39+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"52466b5503\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"23 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/schedule-for-retotaling-.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"AMRU/COE/Exam/BDS-2/2023- 1 Dated: 2? '2 - \\\"NOTIFICATION\\\" It is for information to all candidates who want to apply for the Retotalling of Evaluated Answer Scripts of BDS 4th Year University Annual & Supplementary Examination held in the month of September, 2026 may apply on portal\\u2026\", \"title\": \"Schedule for Retotaling of BDS Final Year in respect of University Annual/Supplementary Examination Held in the month of September 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-23T17:05:41+05:30"
   }
  },
  "auto": {
@@ -1570,7 +1596,10 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798025741.728606,
+   1798025741.7319312
+  ],
   "target_since": {
    "app": 1795589839.0614133
   },
