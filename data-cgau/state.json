@@ -686,7 +686,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.25, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"fe51b0d432\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"23 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1798025376_KdANhxUl.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Revised Result of B.D.S. Final Year Examination Oct-2026 (R.No. 23115830)\", \"type\": \"result\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.25, \"deadline\": 0, \"detected_at\": \"2026-12-23T17:04:45+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"fe51b0d432\", \"points\": [], \"posted\": {\"app\": \"2026-12-23T17:04:45+05:30\"}, \"published_at\": \"2026-12-23T17:04:45+05:30\", \"published_day\": \"23 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1798025376_KdANhxUl.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Revised Result of B.D.S. Final Year Examination Oct-2026 (R.No. 23115830)\", \"type\": \"result\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-23T17:04:45+05:30"
   },
   "efcaaa8282": {
@@ -699,7 +699,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-23T17:04:44+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"efcaaa8282\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"23 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1798025508_wQdl77xk.pdf\", \"status\": \"published\", \"stream\": \"mds\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Revised Result of M.D.S. Part-I Examination Sep/Oct-2026 (R.No. 261110963, 261110975, 261110994)\", \"type\": \"result\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-23T17:04:44+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"efcaaa8282\", \"points\": [], \"posted\": {\"app\": \"2026-12-23T17:04:45+05:30\"}, \"published_at\": \"2026-12-23T17:04:45+05:30\", \"published_day\": \"23 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1798025508_wQdl77xk.pdf\", \"status\": \"published\", \"stream\": \"mds\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Revised Result of M.D.S. Part-I Examination Sep/Oct-2026 (R.No. 261110963, 261110975, 261110994)\", \"type\": \"result\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-23T17:04:45+05:30"
   }
  },
