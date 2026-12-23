@@ -1,10 +1,12 @@
 {
  "digest_day": "2026-12-22",
- "page_alerted": {},
+ "page_alerted": {
+  "page-bfuhs-5dcdd90ba9": "could not connect (URLError: <urlopen error [Errno 101] Network is unreachable>)"
+ },
  "sent": {
-  "page-bfuhs-5dcdd90ba9": 1797644613.4058208,
+  "page-bfuhs-5dcdd90ba9": 1798017084.5964494,
   "quiet-national": 1797881572.5958266,
-  "quiet-tnmgrmu": 1797958459.9135182,
+  "quiet-tnmgrmu": 1798017084.5964494,
   "run-49918129513": 1797462376.2428086,
   "run-50029272988": 1797503829.0255332,
   "run-50092337084": 1797526683.0792723,
