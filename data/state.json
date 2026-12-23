@@ -7374,6 +7374,36 @@
    "fs_sig": "{\"confidence\": 0.93, \"deadline\": 1798741740000, \"detected_at\": \"2026-12-23T11:49:40+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"a1ab34e4a4\", \"points\": [\"By 8:00 AM sharp. 5 Provisional Answer Key 29.01.2027 6 Last date for submitting objections on key, if any (through online only) 29.01.2027 to\\u2026\", \"From 06.01.2027 10.00 AM To 16.01.2027, up to 5.00 PM. e.\", \"Medium of Question Paper: \\u201cEnglish\\u201d medium only Date of Examination: 25/01/2027 Exam Sessions: Single day/Single session.\", \"A separate Notification will be issued for submitting online application for admission into MPT courses under competent authority quota for the\\u2026\"], \"posted\": {\"facebook\": \"2026-12-23T11:53:03+05:30\", \"instagram\": \"2026-12-23T11:54:07+05:30\", \"telegram\": \"2026-12-23T11:52:50+05:30\"}, \"published_at\": \"2026-12-23T11:52:50+05:30\", \"published_day\": \"23 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a1ab34e4a4/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a1ab34e4a4/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a1ab34e4a4/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a1ab34e4a4/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a1ab34e4a4/slide-5.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a1ab34e4a4/slide-6.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MPT-ENTRANCE-TEST-PROSPECTUS-2026-27.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Description Page No. 1-4 INTRODUCTION 4 5. DOCUMENTS & DATA TO BE UPLOADED THROUGH ONLINE 7 12.\", \"title\": \"Nruhs- admissions into mpt course under competent authority quota and management quota for the academic year 2026-27 - entrance test prospectus\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "admin_alerted": true,
    "pushed": "2026-12-23T11:55:27+05:30"
+  },
+  "22b03b4934": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1144,
+      1145,
+      1146,
+      1147,
+      1148
+     ],
+     "at": "2026-12-23T14:52:07+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122118733641554374",
+     "at": "2026-12-23T14:52:18+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18095922551243057",
+     "at": "2026-12-23T14:53:11+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.88, \"deadline\": 0, \"detected_at\": \"2026-12-23T14:48:58+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"22b03b4934\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-23T14:52:18+05:30\", \"instagram\": \"\", \"telegram\": \"2026-12-23T14:52:07+05:30\"}, \"published_at\": \"2026-12-23T14:52:07+05:30\", \"published_day\": \"23 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/22b03b4934/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/22b03b4934/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/22b03b4934/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/22b03b4934/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/22b03b4934/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AYUSH-CQCollege_wise_P3_Re.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"PG ayush admissions under competent authority quota for the A.Y. 2026-27 - final college wise allotments in mop up phase of counselling\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-23T14:53:11+05:30"
   }
  },
  "auto": {
@@ -7387,7 +7417,9 @@
    "facebook",
    "instagram"
   ],
-  "log": [],
+  "log": [
+   1798017723.0386615
+  ],
   "all": true,
   "target_since": {
    "telegram": 0,
