@@ -7312,6 +7312,68 @@
    "fs_sig": "{\"confidence\": 0.73, \"deadline\": 0, \"detected_at\": \"2026-12-22T18:35:23+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"37b8ea0057\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-22T18:38:45+05:30\", \"instagram\": \"2026-12-22T18:39:36+05:30\", \"telegram\": \"2026-12-22T18:38:33+05:30\"}, \"published_at\": \"2026-12-22T18:38:33+05:30\", \"published_day\": \"22 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/37b8ea0057/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/37b8ea0057/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/37b8ea0057/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/37b8ea0057/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/37b8ea0057/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MSC-NURSING-SEAT-MATRIX-MALE-2026-27.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Admissions into M.Sc. nursing course under competent authority quota for the academic year 2026-27 - male seat matrix\", \"title\": \"Admissions into M.Sc. nursing course under competent authority quota for the academic year 2026-27 - male seat matrix\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "admin_alerted": true,
    "pushed": "2026-12-22T18:40:38+05:30"
+  },
+  "ada13b350c": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1138,
+      1139,
+      1140,
+      1141,
+      1142,
+      1143
+     ],
+     "at": "2026-12-23T11:54:10+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122118693735554374",
+     "at": "2026-12-23T11:54:21+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "17915516622396469",
+     "at": "2026-12-23T11:55:27+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1798741740000, \"detected_at\": \"2026-12-23T11:49:42+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"ada13b350c\", \"points\": [\"Schedule Category Fee Perticulers From 10:00 AM 06.01.2027 to 16.01.2027 up to 05:00 PM OC/BC Rs.1500/- Bank charges extra SC/ST Rs.1000/- Bank\\u2026\", \"Eligibility for admission into M.P.T Courses **Application and Processing Fee once paid will not be refunded under any circumstances 3.\", \"Both Male and Female candidates are eligible for MPT courses.\", \"Minimum Educational Qualifications: i) The candidate should have passed BPT Course are only eligible to appear the MPTCET-2026 Age: There is no\\u2026\"], \"posted\": {\"facebook\": \"2026-12-23T11:54:21+05:30\", \"instagram\": \"\", \"telegram\": \"2026-12-23T11:54:10+05:30\"}, \"published_at\": \"2026-12-23T11:54:10+05:30\", \"published_day\": \"23 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ada13b350c/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ada13b350c/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ada13b350c/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ada13b350c/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ada13b350c/slide-5.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/ada13b350c/slide-6.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MPT-ENTRANCE-TEST-NOTIFICATION-2026-27.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Date of MPT Common Entrance Test 25-01-2027 Duration of the Course: The MPT Course shall be Two-Year full-time regular mode program. 1. Application and Processing fee for appearing the MPTCET-2026:\", \"title\": \"Admissions into mpt course under competent authority quota and management quota for the academic year 2026-27 - entrace test notification\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-23T11:55:27+05:30"
+  },
+  "a1ab34e4a4": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1132,
+      1133,
+      1134,
+      1135,
+      1136,
+      1137
+     ],
+     "at": "2026-12-23T11:52:50+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122118692517554374",
+     "at": "2026-12-23T11:53:03+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18110451194529815",
+     "at": "2026-12-23T11:54:07+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.93, \"deadline\": 1798741740000, \"detected_at\": \"2026-12-23T11:49:40+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"a1ab34e4a4\", \"points\": [\"By 8:00 AM sharp. 5 Provisional Answer Key 29.01.2027 6 Last date for submitting objections on key, if any (through online only) 29.01.2027 to\\u2026\", \"From 06.01.2027 10.00 AM To 16.01.2027, up to 5.00 PM. e.\", \"Medium of Question Paper: \\u201cEnglish\\u201d medium only Date of Examination: 25/01/2027 Exam Sessions: Single day/Single session.\", \"A separate Notification will be issued for submitting online application for admission into MPT courses under competent authority quota for the\\u2026\"], \"posted\": {\"facebook\": \"2026-12-23T11:53:03+05:30\", \"instagram\": \"2026-12-23T11:54:07+05:30\", \"telegram\": \"2026-12-23T11:52:50+05:30\"}, \"published_at\": \"2026-12-23T11:52:50+05:30\", \"published_day\": \"23 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a1ab34e4a4/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a1ab34e4a4/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a1ab34e4a4/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a1ab34e4a4/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a1ab34e4a4/slide-5.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a1ab34e4a4/slide-6.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MPT-ENTRANCE-TEST-PROSPECTUS-2026-27.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Description Page No. 1-4 INTRODUCTION 4 5. DOCUMENTS & DATA TO BE UPLOADED THROUGH ONLINE 7 12.\", \"title\": \"Nruhs- admissions into mpt course under competent authority quota and management quota for the academic year 2026-27 - entrance test prospectus\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2026-12-23T11:55:27+05:30"
   }
  },
  "auto": {
@@ -7325,7 +7387,10 @@
    "facebook",
    "instagram"
   ],
-  "log": [],
+  "log": [
+   1798006967.032241,
+   1798007047.9622371
+  ],
   "all": true,
   "target_since": {
    "telegram": 0,
