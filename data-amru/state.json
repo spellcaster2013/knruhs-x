@@ -1546,6 +1546,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-23T12:59:55+05:30\", \"errors\": {}, \"flags\": [\"deadline-words-but-no-date\"], \"id\": \"82f3106a08\", \"points\": [\"HFW-B-BOI 5/11/2023-Health-B dated 13.03.2026 (Annexure D), \\\"As per the provisions of the Resident Doctor Policy, Job Trainees are not entitled to\\u2026\", \"HFW-H(l)B(3)263/2002-66, dated 02-01-2026, on the subject cited above and to clarify that only regular fin-service GDOs and direct candidates are\\u2026\", \"Generated from eOffice by Inderjeet, Consultant(Inderjeet)-PC-NMC, CONSULTANT, NMC on 07/07/2025 11:25 am 22 THE GAZETTE OF INDIA : EXTRAORDINARY\\u2026\", \"All selections made pursuant to this Notice shall remain subject to the final outcome of pending or ongoing litigation, if any, before the Hon'ble\\u2026\"], \"posted\": {\"app\": \"2026-12-23T13:00:29+05:30\"}, \"published_at\": \"2026-12-23T13:00:29+05:30\", \"published_day\": \"22 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Merged-senior-resident-notice-for-website-for-cycle-III-and-I.pdf\", \"status\": \"published\", \"stream\": \"jobs\", \"summary\": \"Phone No. 01905-243967, Fax: 01905-243964 Email: coemedicaluniv.mnndiQ mail.com website: www.amruh .ac.in No. HEW-B- B015/11/2023 dated 10.10.2025.\", \"title\": \"Merged senior resident notice for website for cycle III and I\", \"type\": \"recruitment\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-23T13:00:29+05:30"
+  },
+  "95716c55c5": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-23T14:56:35+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"95716c55c5\", \"points\": [\"HFW-B(B) 15-2/2019 (28073) dated 12.12.2026.\", \"The Principals of all affiliated Medical Colleges shall ensure that the above directions are implemented in letter and spirit.\", \"Further, the fee applicable to the 5Uiyear shall be redUced to 50% (i.e. half) of the annual applicable fee for the academic session 2026-27 js\\u2026\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"23 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Compliance-with-Govt-directions-regarding-charging-of-MBBS-for-4-and-half-year-instead-of-5-years-14-Dec-2026.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Medical College & Hospital Campus, Nerchowk, Distt. AMRU/Acad/Med/MBBS/2023/- -C9 Dated: 2 (-12- -20 26 Subject:\", \"title\": \"Circular: Compliance of directions regarding charging of course fee for 41/2 years instead of 5 years as per Govt of Himachal Pradesh-DMER- 14.12.2026\", \"type\": \"circular\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-23T14:56:35+05:30"
   }
  },
  "auto": {
@@ -1558,25 +1571,7 @@
    "app"
   ],
   "log": [
-   1798011029.0990002,
-   1798011029.1024182,
-   1798011029.1057844,
-   1798011029.1091216,
-   1798011029.1146963,
-   1798011029.1181347,
-   1798011029.121515,
-   1798011029.1248682,
-   1798011029.1282675,
-   1798011029.1316555,
-   1798011029.1350927,
-   1798011029.1384764,
-   1798011029.1418722,
-   1798011029.145298,
-   1798011029.1486583,
-   1798011029.1520832,
-   1798011029.1555736,
-   1798011029.1591477,
-   1798011029.1625197
+   1798017995.6719122
   ],
   "target_since": {
    "app": 1795589839.0614133
