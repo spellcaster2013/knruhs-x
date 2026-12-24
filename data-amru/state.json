@@ -1585,6 +1585,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1798223340000, \"detected_at\": \"2026-12-23T17:05:39+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"52466b5503\", \"points\": [], \"posted\": {\"app\": \"2026-12-23T17:05:41+05:30\"}, \"published_at\": \"2026-12-23T17:05:41+05:30\", \"published_day\": \"23 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/schedule-for-retotaling-.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"AMRU/COE/Exam/BDS-2/2023- 1 Dated: 2? '2 - \\\"NOTIFICATION\\\" It is for information to all candidates who want to apply for the Retotalling of Evaluated Answer Scripts of BDS 4th Year University Annual & Supplementary Examination held in the month of September, 2026 may apply on portal\\u2026\", \"title\": \"Schedule for Retotaling of BDS Final Year in respect of University Annual/Supplementary Examination Held in the month of September 2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-23T17:05:41+05:30"
+  },
+  "74eff7b67e": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-24T13:31:59+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.69, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"74eff7b67e\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"24 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/BDS-1st-Year-Retotalling-Result-Notification.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result Notification pertaining to Retotalling of BDS 1st Year University Annual/ Supplementary Examination held in the month of August, 2026 [Date of\", \"type\": \"result\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-24T13:31:59+05:30"
   }
  },
  "auto": {
@@ -1596,7 +1609,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798099319.121708
+  ],
   "target_since": {
    "app": 1795589839.0614133
   },
