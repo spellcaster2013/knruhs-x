@@ -337,6 +337,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-17T12:06:09+05:30\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"6c43f2c2a2\", \"points\": [], \"posted\": {\"app\": \"2026-12-17T12:06:09+05:30\"}, \"published_at\": \"2026-12-17T12:06:09+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://old.ruhsraj.org/cms/uploads/2026/12/10063_Interview_date_Notificatoin_7813.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Notification Regarding the Interview Scheduled on 19/12/2026 at RUHS College of Physiotherapy\", \"title\": \"Notification Regarding the Interview Scheduled on 19/12/2026 at RUHS College of Physiotherapy\", \"type\": \"circular\", \"university\": \"ruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-17T12:06:09+05:30"
+  },
+  "02c76ec4d9": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-24T18:21:07+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"link-only\"], \"id\": \"02c76ec4d9\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://old.ruhsraj.org/cms/uploads/2026/12/Prayagraj%20University%20VC%20Appointment.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Prayagraj University VC Appointment\", \"title\": \"Prayagraj University VC Appointment\", \"type\": \"circular\", \"university\": \"ruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-24T18:21:07+05:30"
   }
  },
  "auto": {
@@ -348,7 +361,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798116667.1331317
+  ],
   "target_since": {
    "app": 1795585631.6630006
   },

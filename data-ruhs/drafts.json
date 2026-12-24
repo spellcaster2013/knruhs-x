@@ -1,5 +1,31 @@
 [
   {
+    "title": "Prayagraj University VC Appointment",
+    "summary": "Prayagraj University VC Appointment",
+    "points": [],
+    "stream": "general",
+    "type": "circular",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://old.ruhsraj.org/cms/uploads/2026/12/Prayagraj%20University%20VC%20Appointment.pdf",
+      "published": "2026-12-01T12:00:00+05:30",
+      "confidence": 0.0,
+      "flags": [
+        "stream-unsure",
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-24T18:21:07+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
     "title": "Notification Regarding the Interview Scheduled on 19/12/2026 at RUHS College of Physiotherapy",
     "summary": "Notification Regarding the Interview Scheduled on 19/12/2026 at RUHS College of Physiotherapy",
     "points": [],
