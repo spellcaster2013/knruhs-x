@@ -1609,7 +1609,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.89, \"deadline\": 1798111800000, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"05d732d4fa\", \"points\": [\"All eligible candidates are advised to submit their online application forms within the extended timeline.\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"24 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Choice-filling-date-extend-noting-for-Stray-round-counselling-2026-Copy.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"AMRU/(COE)-Admission-135/2026-27/PG(MD/MS Ayu.)8277 Dated:24-12-2026 Notice It is hereby informed to all concerned that one Unreserved In-service seat in Shalya Tantra has become vacant as on 24.12.2026. Accordingly, the last date for submission/revision of online choices/preferences for the\\u2026\", \"title\": \"Choice filling date extend noting for Stray round counselling 2026 Copy\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": true}",
+   "fs_sig": "{\"confidence\": 0.89, \"deadline\": 1798111800000, \"detected_at\": \"2026-12-24T14:24:18+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"05d732d4fa\", \"points\": [\"All eligible candidates are advised to submit their online application forms within the extended timeline.\"], \"posted\": {\"app\": \"2026-12-24T14:24:18+05:30\"}, \"published_at\": \"2026-12-24T14:24:18+05:30\", \"published_day\": \"24 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Choice-filling-date-extend-noting-for-Stray-round-counselling-2026-Copy.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"AMRU/(COE)-Admission-135/2026-27/PG(MD/MS Ayu.)8277 Dated:24-12-2026 Notice It is hereby informed to all concerned that one Unreserved In-service seat in Shalya Tantra has become vacant as on 24.12.2026. Accordingly, the last date for submission/revision of online choices/preferences for the\\u2026\", \"title\": \"Choice filling date extend noting for Stray round counselling 2026 Copy\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-24T14:24:18+05:30"
   }
  },
@@ -1623,7 +1623,6 @@
    "app"
   ],
   "log": [
-   1798099319.121708,
    1798102458.2594438
   ],
   "target_since": {
