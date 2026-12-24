@@ -909,6 +909,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-24T14:08:29+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"cb96512a9f\", \"points\": [], \"posted\": {\"app\": \"2026-12-24T14:08:38+05:30\"}, \"published_at\": \"2026-12-24T14:08:38+05:30\", \"published_day\": \"24 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Revised-Schedule-of-M.Sc_.-Medical-Microbiology-Part-I-Part-II-January-2027-Exam.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Revised Schedule of M.Sc. Medical Microbiology Part-I & Part-II January, 2027 Examination\", \"title\": \"Revised Schedule of M.Sc. Medical Microbiology Part-I & Part-II January, 2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-24T14:08:38+05:30"
+  },
+  "2fe49e873f": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-24T16:37:59+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.3, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\"], \"id\": \"2fe49e873f\", \"points\": [\"Venue: University Premises It is further notified that nobody will be allowed to participate in counselling after 01:30 p.m. sharp.\", \"Candidates appearing for verification of documents are required to bring the following in original: 1.\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"24 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/COUNSELLING-FOR-ADMISSION-TO-PDF-PDCC-COURSES-2026.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"OG/WBUHS/2026/1924 Date: 24.12.2026 NOTICE COUNSELLING FOR ADMISSION TO PDF / PDCC COURSES 2026 In continuation to the WBUHS Memo No. The names of the candidates are arranged in descending order of the marks obtained in the entrance test they had appeared in.\", \"title\": \"Counselling for admission to PDF / PDCC courses 2026\", \"type\": \"counselling\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-24T16:37:59+05:30"
   }
  },
  "auto": {
@@ -920,7 +933,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798110479.36398
+  ],
   "target_since": {
    "app": 1795586684.093776
   },
