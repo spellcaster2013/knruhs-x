@@ -173,7 +173,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\"], \"id\": \"a68f8245fe\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"24 Dec 2026\", \"slides\": [], \"source_url\": \"https://www.tnmgrmu.ac.in/wp-content/uploads/2026/12/39th-convocation-notification.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"The Ph.D. candidates and the recipients of Medals / Awards shall receive their Degrees / Medals \\u201cIn-Person\\u201d during the Convocation. All other candidates will receive their degrees \\u201cIn-Absentia\\u201d.\", \"title\": \"39th convocation notification\", \"type\": \"circular\", \"university\": \"tnmgrmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.0, \"deadline\": 0, \"detected_at\": \"2026-12-24T15:21:28+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\"], \"id\": \"a68f8245fe\", \"points\": [], \"posted\": {\"app\": \"2026-12-24T15:21:28+05:30\"}, \"published_at\": \"2026-12-24T15:21:28+05:30\", \"published_day\": \"24 Dec 2026\", \"slides\": [], \"source_url\": \"https://www.tnmgrmu.ac.in/wp-content/uploads/2026/12/39th-convocation-notification.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"The Ph.D. candidates and the recipients of Medals / Awards shall receive their Degrees / Medals \\u201cIn-Person\\u201d during the Convocation. All other candidates will receive their degrees \\u201cIn-Absentia\\u201d.\", \"title\": \"39th convocation notification\", \"type\": \"circular\", \"university\": \"tnmgrmu\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-24T15:21:28+05:30"
   }
  },
