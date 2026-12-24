@@ -1598,6 +1598,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.69, \"deadline\": 0, \"detected_at\": \"2026-12-24T13:31:59+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"74eff7b67e\", \"points\": [], \"posted\": {\"app\": \"2026-12-24T13:31:59+05:30\"}, \"published_at\": \"2026-12-24T13:31:59+05:30\", \"published_day\": \"24 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/BDS-1st-Year-Retotalling-Result-Notification.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result Notification pertaining to Retotalling of BDS 1st Year University Annual/ Supplementary Examination held in the month of August, 2026 [Date of\", \"type\": \"result\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-24T13:31:59+05:30"
+  },
+  "05d732d4fa": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-24T14:24:18+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.89, \"deadline\": 1798111800000, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"05d732d4fa\", \"points\": [\"All eligible candidates are advised to submit their online application forms within the extended timeline.\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"24 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Choice-filling-date-extend-noting-for-Stray-round-counselling-2026-Copy.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"AMRU/(COE)-Admission-135/2026-27/PG(MD/MS Ayu.)8277 Dated:24-12-2026 Notice It is hereby informed to all concerned that one Unreserved In-service seat in Shalya Tantra has become vacant as on 24.12.2026. Accordingly, the last date for submission/revision of online choices/preferences for the\\u2026\", \"title\": \"Choice filling date extend noting for Stray round counselling 2026 Copy\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-24T14:24:18+05:30"
   }
  },
  "auto": {
@@ -1610,7 +1623,8 @@
    "app"
   ],
   "log": [
-   1798099319.121708
+   1798099319.121708,
+   1798102458.2594438
   ],
   "target_since": {
    "app": 1795589839.0614133
