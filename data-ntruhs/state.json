@@ -1806,6 +1806,32 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-24T11:43:21+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"d31e06284a\", \"points\": [], \"posted\": {\"app\": \"2026-12-24T11:43:21+05:30\"}, \"published_at\": \"2026-12-24T11:43:21+05:30\", \"published_day\": \"24 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261224113430457.pdf\", \"status\": \"published\", \"stream\": \"jobs\", \"summary\": \"WEB NOTE for Date of Joining of the Data Entry Operator on Outsourcing basis\", \"title\": \"WEB NOTE for Date of Joining of the Data Entry Operator on Outsourcing basis\", \"type\": \"recruitment\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-24T11:43:21+05:30"
+  },
+  "ddc9f442f1": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-24T16:49:54+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-24T16:49:53+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"ddc9f442f1\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"24 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261224164849197.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Registration ID MPT Rank Candidate Name Gender Category Region Selected Seat 46 PG26CQ15000277 404 GORANTLA JYOTHI F BCD AU APUCPU - ORT - AU - BCC - G - CON --- 10 47 PG26CQ15000297 424 Sangani Rohit Kumar Swamy M BCA AU SVPO - SPM - AU - BCA - G --- 3 Dt.24.12.2026\", \"title\": \"MPT List of Not Reported candidates after Phase-II\", \"type\": \"admission\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-24T16:49:54+05:30"
+  },
+  "40b4c5fba4": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-24T16:49:54+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1798309740000, \"detected_at\": \"2026-12-24T16:49:51+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"40b4c5fba4\", \"points\": [\"Date of issue of Notification for exercising web options 24.12.2026 Exercising of web options\\u2026\", \"Who are eligible to Participate in MOP-UP Round Counselling:- The candidates who were not allotted a seat either in Phase-I or Phase-II/Final\\u2026\", \"Who are not eligible to Participate in MOP-UP Round Counselling:- The candidates who are allotted seat in any Phase of counsellings are not\\u2026\", \"Fresh options will be obtained from all the eligible candidates. 3.\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"24 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261224164854607.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"\\u012c\\u0082. \\u0c2f\\u0234.\\u0c1f\\u008f.\\u0c06\\u023b. \\u0c06\\u0138\\u0106\\u0c17\\u016a \\u0207\\u0c1c\\u0087\\u015a \\u0c28 \\u0207\\u0c36\\u0175\\u0207\\u0130\\u0082\\u016a\\u0c32\\u0c2f\\u0c02, \\u0207\\u0c1c\\u0c2f\\u013a\\u0c3e\\u0c21 Dr. In continuation to the earlier notifications, dated 08.12.2026 & 18.12.2026, this University hereby notify the MOP-UP Round of web-based counselling for MPT courses for the academic year 2026-27 in the colleges affiliated to Dr.\", \"title\": \"MPT MOP-UP Round counselling Web options Notification 2026-27\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-24T16:49:54+05:30"
   }
  },
  "auto": {
@@ -1817,7 +1843,10 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798111194.1419134,
+   1798111194.1458075
+  ],
   "target_since": {
    "app": 1795534573.20719
   },
