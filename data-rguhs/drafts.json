@@ -1,5 +1,56 @@
 [
   {
+    "title": "Medical Post Graduate MD/MS (Degree) Fee notification and Timetable for March-27 examination",
+    "summary": "Medical Post Graduate MD/MS (Degree) Fee notification and Timetable for March-27 examination",
+    "points": [],
+    "stream": "mdms",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "18d4a5fc_1798015527224_304783170.pdf",
+    "pages": 4,
+    "meta": {
+      "source_url": "https://rguhs.ac.in/uploads/notifications/1798015527224-304783170.pdf",
+      "published": "2026-12-23T14:15:27+05:30",
+      "confidence": 1.0,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-24T23:22:00+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/18d4a5fc_1798015527224_304783170.pdf"
+    }
+  },
+  {
+    "title": "Publication of dates for submission of Exam Application, Internal Assessment, Fee payment and timetable for conduct of MBBS RS3 Scheme (First to Final",
+    "summary": "The Under Graduate Medical - MBBS RS3 Scheme (First to Final Year) Examinations are scheduled to be held from 16th March 2027. The timeline for submission of examination application form, Internal Assessment Marks and fee payment are notified as follows.",
+    "points": [
+      "RGU/Auth/Notification/174th(1)/161/2022-23 dated 31.12.2022 By Order, (Dr Sandeep V H)",
+      "Last date for Online Entry of Internal Assessment Marks of both regular & repeater students into Examination IA marks entry portal without fine…",
+      "Last date for online entry with fine of Rs.10,000/- 12.03.2027 III.",
+      "Marks to the tappal@rguhs.ac.in 16.03.2027 for which the Principal is solely held responsible, as per the RGUHS Circular No."
+    ],
+    "stream": "mbbs",
+    "type": "exam",
+    "urgent": true,
+    "early": 0,
+    "deadline": 1804098540000,
+    "ref": "",
+    "pdf": "5b9871ea_1798015919886_381533005.pdf",
+    "pages": 6,
+    "meta": {
+      "source_url": "https://rguhs.ac.in/uploads/notifications/1798015919886-381533005.pdf",
+      "published": "2026-12-23T14:21:59+05:30",
+      "confidence": 1.0,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-24T23:21:56+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/5b9871ea_1798015919886_381533005.pdf"
+    }
+  },
+  {
     "title": "Publication of dates for submission of Exam Application, Internal Assessment, Fee payment and timetable for conduct of MBBS (CBME) (RS4 AND RS5) 3rd p",
     "summary": "The Under Graduate Medical - MBBS (CBME) (RS4 AND RS5) 3rd Professional Part II Theory Examinations are scheduled to be held from 16th March 2027. The timeline for submission of examination application form, Internal Assessment Marks and fee payment are notified as follows.",
     "points": [
