@@ -883,6 +883,32 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.72, \"deadline\": 0, \"detected_at\": \"2026-12-23T12:05:27+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"017b895865\", \"points\": [], \"posted\": {\"app\": \"2026-12-23T12:05:27+05:30\"}, \"published_at\": \"2026-12-23T12:05:27+05:30\", \"published_day\": \"23 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/ReviewResultList-5.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Review/Scrutiny Result of Bachelor of Pharmacy 6th Semester June \\u2013 July, 2026 Examination\", \"type\": \"result\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-23T12:05:27+05:30"
+  },
+  "cc680375dc": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-24T14:08:38+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"cc680375dc\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"24 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Revised-Schedule-of-M.Sc-MLT-Microbiology-Biochemistry-Pathology-Part-I-January-2027-Exam.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Revised Schedule of M.Sc MLT Microbiology, Biochemistry & Pathology Part-I January, 2027 Examination\", \"title\": \"Revised Schedule of M.Sc MLT Microbiology, Biochemistry & Pathology Part-I January, 2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-24T14:08:38+05:30"
+  },
+  "cb96512a9f": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-24T14:08:38+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-24T14:08:29+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"cb96512a9f\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"24 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Revised-Schedule-of-M.Sc_.-Medical-Microbiology-Part-I-Part-II-January-2027-Exam.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Revised Schedule of M.Sc. Medical Microbiology Part-I & Part-II January, 2027 Examination\", \"title\": \"Revised Schedule of M.Sc. Medical Microbiology Part-I & Part-II January, 2027 Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-24T14:08:38+05:30"
   }
  },
  "auto": {
@@ -894,7 +920,10 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798101518.3289468,
+   1798101518.332503
+  ],
   "target_since": {
    "app": 1795586684.093776
   },
