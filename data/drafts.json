@@ -1,5 +1,51 @@
 [
   {
+    "title": "Admissions into BSC allied and health sciences including BPT and BSC MLT under competent authority quota for the academic year 2026-27 - vacancies for",
+    "summary": "Admissions into BSC allied and health sciences including BPT and BSC MLT under competent authority quota for the academic year 2026-27 - vacancies for",
+    "points": [],
+    "stream": "allied",
+    "type": "admission",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "721b568c_Vacancies_for_P3.pdf",
+    "pages": 5,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Vacancies_for_P3.pdf",
+      "published": "2026-12-24T17:24:30+05:30",
+      "confidence": 1.0,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-24T17:36:09+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/721b568c_Vacancies_for_P3.pdf"
+    }
+  },
+  {
+    "title": "Admissions into BSC allied and health sciences including BPT and BSC MLT under competent authority quota for the academic year 2026-27 - not joined ca",
+    "summary": "Admissions into BSC allied and health sciences including BPT and BSC MLT under competent authority quota for the academic year 2026-27 - not joined ca",
+    "points": [],
+    "stream": "allied",
+    "type": "admission",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "5c4da23b_Allied_HS_2026-_Phase_2_Not_Reported_24-12-2026.pdf",
+    "pages": 10,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Allied_HS_2026-_Phase_2_Not_Reported_24-12-2026.pdf",
+      "published": "2026-12-24T17:26:52+05:30",
+      "confidence": 0.98,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-24T17:36:07+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/5c4da23b_Allied_HS_2026-_Phase_2_Not_Reported_24-12-2026.pdf"
+    }
+  },
+  {
     "title": "Admissions into BSC allied and health sciences including BPT and BSC MLT under competent authority quota for the academic year 2026-27 - notification ",
     "summary": "ALLIED HEALTH SCIENCES COURSES (INCLUDING BPT AND B.Sc. Allied Health Sciences Courses (including BPT and B.Sc.",
     "points": [

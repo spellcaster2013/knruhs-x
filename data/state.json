@@ -7877,6 +7877,66 @@
    "fs_sig": "{\"confidence\": 0.96, \"deadline\": 1798245000000, \"detected_at\": \"2026-12-24T17:06:09+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"8a0e178519\", \"points\": [\"MLS courses) from 5.00 PM on 24.12.2026 to 06.00 AM on 26.12.2026 through website: https://alliedhs.tsche.in.\", \"For eligibility criteria and regulations refer to notifications dated: 17-12-2026 University Fee: Allotted Candidates have to pay University fee\\u2026\", \"MLS courses) for the academic year 2026-27 in affiliated Government and Private colleges after 2nd phase of counselling.\", \"Candidates whose certificates were uploaded at the time of online registration and provisionally verified by staff of concerned departments and\\u2026\"], \"posted\": {\"facebook\": \"2026-12-24T17:09:30+05:30\", \"instagram\": \"2026-12-24T17:10:25+05:30\", \"telegram\": \"2026-12-24T17:09:18+05:30\"}, \"published_at\": \"2026-12-24T17:09:18+05:30\", \"published_day\": \"24 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/8a0e178519/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/8a0e178519/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/8a0e178519/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/8a0e178519/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/8a0e178519/slide-5.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/8a0e178519/slide-6.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BPT-MLS-AHS-Notification-for-Mop-Up-phase-web-options-2026-27.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"ALLIED HEALTH SCIENCES COURSES (INCLUDING BPT AND B.Sc. Allied Health Sciences Courses (including BPT and B.Sc.\", \"title\": \"Admissions into BSC allied and health sciences including BPT and BSC MLT under competent authority quota for the academic year 2026-27 - notification\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "admin_alerted": true,
    "pushed": "2026-12-24T17:10:25+05:30"
+  },
+  "f457e4eef1": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1227,
+      1228,
+      1229,
+      1230,
+      1231
+     ],
+     "at": "2026-12-24T17:40:28+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122119084743554374",
+     "at": "2026-12-24T17:40:39+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18139828252812142",
+     "at": "2026-12-24T17:41:35+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-24T17:36:09+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"f457e4eef1\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-24T17:40:39+05:30\", \"instagram\": \"\", \"telegram\": \"2026-12-24T17:40:28+05:30\"}, \"published_at\": \"2026-12-24T17:40:28+05:30\", \"published_day\": \"24 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f457e4eef1/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f457e4eef1/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f457e4eef1/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f457e4eef1/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f457e4eef1/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Vacancies_for_P3.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Admissions into BSC allied and health sciences including BPT and BSC MLT under competent authority quota for the academic year 2026-27 - vacancies for\", \"title\": \"Admissions into BSC allied and health sciences including BPT and BSC MLT under competent authority quota for the academic year 2026-27 - vacancies for\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-24T17:41:35+05:30"
+  },
+  "4ca86007f2": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1222,
+      1223,
+      1224,
+      1225,
+      1226
+     ],
+     "at": "2026-12-24T17:39:17+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122119084113554374",
+     "at": "2026-12-24T17:39:29+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18025058609734206",
+     "at": "2026-12-24T17:40:26+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.98, \"deadline\": 0, \"detected_at\": \"2026-12-24T17:36:07+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"4ca86007f2\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-24T17:39:29+05:30\", \"instagram\": \"2026-12-24T17:40:26+05:30\", \"telegram\": \"2026-12-24T17:39:17+05:30\"}, \"published_at\": \"2026-12-24T17:39:17+05:30\", \"published_day\": \"24 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/4ca86007f2/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/4ca86007f2/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/4ca86007f2/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/4ca86007f2/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/4ca86007f2/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Allied_HS_2026-_Phase_2_Not_Reported_24-12-2026.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Admissions into BSC allied and health sciences including BPT and BSC MLT under competent authority quota for the academic year 2026-27 - not joined ca\", \"title\": \"Admissions into BSC allied and health sciences including BPT and BSC MLT under competent authority quota for the academic year 2026-27 - not joined ca\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-24T17:41:35+05:30"
   }
  },
  "auto": {
@@ -7891,7 +7951,9 @@
    "instagram"
   ],
   "log": [
-   1798112354.066842
+   1798112354.066842,
+   1798114154.0653632,
+   1798114226.4663036
   ],
   "all": true,
   "target_since": {
