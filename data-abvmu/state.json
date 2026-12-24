@@ -688,6 +688,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-22T18:41:40+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"8a4943acb1\", \"points\": [], \"posted\": {\"app\": \"2026-12-22T18:41:41+05:30\"}, \"published_at\": \"2026-12-22T18:41:41+05:30\", \"published_day\": \"22 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/22567.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Fee Notice for Allied & Healthcare 8th Semester Supplementary Exam (BPT, BOT & B.OPTOM) - Batch 2021-22\", \"title\": \"Fee Notice for Allied & Healthcare 8th Semester Supplementary Exam (BPT, BOT & B.OPTOM) - Batch 2021-22\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-22T18:41:41+05:30"
+  },
+  "d7721764f3": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-24T17:42:39+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-24T17:42:38+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"d7721764f3\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"24 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/22708.pdf\", \"status\": \"published\", \"stream\": \"ss\", \"summary\": \"Scrutiny Fee Notice Regarding DM/M.CH Exam Batch-2023\", \"title\": \"Scrutiny Fee Notice Regarding DM/M.CH Exam Batch-2023\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-24T17:42:39+05:30"
   }
  },
  "auto": {
@@ -699,7 +712,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798114359.004752
+  ],
   "target_since": {
    "app": 1795585000.6786623
   },
