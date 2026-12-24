@@ -1,5 +1,30 @@
 [
   {
+    "title": "Practical Examination Centre for MBBS Second Prof. Session Feb/March 2027",
+    "summary": "Practical Examination Centre for MBBS Second Prof. Session Feb/March 2027",
+    "points": [],
+    "stream": "mbbs",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://bfuhs.ggsmch.org/exam-date-sheet/#bfuhs_datesheet-3771",
+      "published": "2026-12-24T12:00:00+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-24T11:23:11+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
     "title": "PG Physiotherapy 2nd Year result, MJ-26 session",
     "summary": "PG Physiotherapy 2nd Year result, MJ-26 session",
     "points": [],
