@@ -1793,6 +1793,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-22T15:05:24+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"8e3446213b\", \"points\": [], \"posted\": {\"app\": \"2026-12-22T15:05:24+05:30\"}, \"published_at\": \"2026-12-22T15:05:24+05:30\", \"published_day\": \"22 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261222150058133.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"DEGREE EXAMINATION \\u2013 NOVEMBER, 2026 FIRST PROFESSIONAL M.B.B.S. (NS) EXAMINATION (SUPPLEMENTARY) DEGREE EXAMINATION \\u2013 NOVEMBER, 2026 FIRST PROFESSIONAL M.B.B.S. (NS) EXAMINATION (SUPPLEMENTARY)\", \"title\": \"First Professional MBBS (NS) November -2026 Supplementary Examinations - Final Key\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-22T15:05:24+05:30"
+  },
+  "d31e06284a": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-24T11:43:21+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"d31e06284a\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"24 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261224113430457.pdf\", \"status\": \"published\", \"stream\": \"jobs\", \"summary\": \"WEB NOTE for Date of Joining of the Data Entry Operator on Outsourcing basis\", \"title\": \"WEB NOTE for Date of Joining of the Data Entry Operator on Outsourcing basis\", \"type\": \"recruitment\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-24T11:43:21+05:30"
   }
  },
  "auto": {
@@ -1804,7 +1817,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798092801.5995553
+  ],
   "target_since": {
    "app": 1795534573.20719
   },
