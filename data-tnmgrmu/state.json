@@ -162,6 +162,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.0, \"deadline\": 0, \"detected_at\": \"2026-12-09T14:49:46+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\"], \"id\": \"0e1ebd226f\", \"points\": [], \"posted\": {\"app\": \"2026-12-09T14:49:46+05:30\"}, \"published_at\": \"2026-12-09T14:49:46+05:30\", \"published_day\": \"9 Dec 2026\", \"slides\": [], \"source_url\": \"https://www.tnmgrmu.ac.in/wp-content/uploads/2026/12/ALS-BLS-GLP-GCP-TWO-DAYS-TRAINING-PROGRAMME-2025-2026_revised.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"ALS BLS GLP GCP \\u2013TWO DAYS TRAINING PROGRAMME NODAL CENTRES S.No College Name Nodal officer/ AO/Principal/Dean Phone No Email 01 T.N. Dr.Swathandran Hamsavardhini 9444759374 alsbls@tnmgrmu.ac.in ao@tnmgrmu.ac.in 02 Trichy SRM Medical College Hospital and Research Centre, Trichy.\", \"title\": \"ALS/BLS/GLP/GCP training Programme for 2025- 2026\", \"type\": \"circular\", \"university\": \"tnmgrmu\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-09T14:49:46+05:30"
+  },
+  "a68f8245fe": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-24T15:21:28+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\"], \"id\": \"a68f8245fe\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"24 Dec 2026\", \"slides\": [], \"source_url\": \"https://www.tnmgrmu.ac.in/wp-content/uploads/2026/12/39th-convocation-notification.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"The Ph.D. candidates and the recipients of Medals / Awards shall receive their Degrees / Medals \\u201cIn-Person\\u201d during the Convocation. All other candidates will receive their degrees \\u201cIn-Absentia\\u201d.\", \"title\": \"39th convocation notification\", \"type\": \"circular\", \"university\": \"tnmgrmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-24T15:21:28+05:30"
   }
  },
  "auto": {
@@ -173,7 +186,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798105888.911194
+  ],
   "target_since": {
    "app": 1795580191.1864884
   },

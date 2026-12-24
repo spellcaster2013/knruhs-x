@@ -1,5 +1,56 @@
 [
   {
+    "title": "MSc (Phytomedicine) 4th semester result, ND-25 session",
+    "summary": "MSc (Phytomedicine) 4th semester result, ND-25 session",
+    "points": [],
+    "stream": "general",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5138",
+      "published": "2026-12-23T12:00:00+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "stream-unsure",
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-24T15:22:54+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
+    "title": "PG Physiotherapy 2nd Year result, MJ-26 session",
+    "summary": "PG Physiotherapy 2nd Year result, MJ-26 session",
+    "points": [],
+    "stream": "allied",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5137",
+      "published": "2026-12-23T12:00:00+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-24T15:22:54+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
     "title": "Practical Examination Centre for MBBS Second Prof. Session Feb/March 2027",
     "summary": "Practical Examination Centre for MBBS Second Prof. Session Feb/March 2027",
     "points": [],
