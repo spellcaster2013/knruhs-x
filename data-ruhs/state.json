@@ -348,7 +348,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"link-only\"], \"id\": \"02c76ec4d9\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://old.ruhsraj.org/cms/uploads/2026/12/Prayagraj%20University%20VC%20Appointment.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Prayagraj University VC Appointment\", \"title\": \"Prayagraj University VC Appointment\", \"type\": \"circular\", \"university\": \"ruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.0, \"deadline\": 0, \"detected_at\": \"2026-12-24T18:21:07+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"link-only\"], \"id\": \"02c76ec4d9\", \"points\": [], \"posted\": {\"app\": \"2026-12-24T18:21:07+05:30\"}, \"published_at\": \"2026-12-24T18:21:07+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://old.ruhsraj.org/cms/uploads/2026/12/Prayagraj%20University%20VC%20Appointment.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Prayagraj University VC Appointment\", \"title\": \"Prayagraj University VC Appointment\", \"type\": \"circular\", \"university\": \"ruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-24T18:21:07+05:30"
   }
  },

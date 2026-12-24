@@ -1923,6 +1923,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-24T16:16:11+05:30\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"8060371bc7\", \"points\": [], \"posted\": {\"app\": \"2026-12-24T16:16:11+05:30\"}, \"published_at\": \"2026-12-24T16:16:11+05:30\", \"published_day\": \"24 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5139\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"BSc Nursing (Post Basic) 1st Year result, MJ-25 session (notification 14)\", \"title\": \"BSc Nursing (Post Basic) 1st Year result, MJ-25 session (notification 14)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-24T16:16:11+05:30"
+  },
+  "fcd9d2e57f": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-24T18:48:29+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\"], \"id\": \"fcd9d2e57f\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"24 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/wp-content/uploads/2026/12/Result.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result Gazette Notification of Competancy Based Ultra Sonography Test -2026 (CBUST_2026) on behalf of DRME, Mohali\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-24T18:48:29+05:30"
   }
  },
  "auto": {
@@ -1934,7 +1947,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798118309.1294353
+  ],
   "target_since": {
    "app": 1795588135.1644757
   },

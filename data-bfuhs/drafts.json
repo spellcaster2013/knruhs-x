@@ -1,5 +1,30 @@
 [
   {
+    "title": "Result Gazette Notification of Competancy Based Ultra Sonography Test -2026 (CBUST_2026) on behalf of DRME, Mohali",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "general",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "3ed9f337_Result.pdf",
+    "pages": 2,
+    "meta": {
+      "source_url": "https://bfuhs.ggsmch.org/wp-content/uploads/2026/12/Result.pdf",
+      "published": "2026-12-24T16:09:43+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "stream-unsure"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-24T18:48:29+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/3ed9f337_Result.pdf"
+    }
+  },
+  {
     "title": "PG Nursing 2nd Year result, ND-25 session (notification 4)",
     "summary": "PG Nursing 2nd Year result, ND-25 session (notification 4)",
     "points": [],
