@@ -1,5 +1,101 @@
 [
   {
+    "title": "Examinations results of BSC anaesthesia technology first year examinations august 2026 backlog candidates",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "allied",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "988ee607_Examinations_results_of_BSC_anaesthesia_technology_first_year_examinations_august_2026_bac.pdf",
+    "pages": 4,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-BSC-ANAESTHESIA-TECHNOLOGY-FIRST-YEAR-EXAMINATIONS-AUGUST-2026-BACKLOG-CANDIDATES.pdf",
+      "published": "2026-12-24T11:16:03+05:30",
+      "confidence": 0.75,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-24T11:35:42+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/988ee607_Examinations_results_of_BSC_anaesthesia_technology_first_year_examinations_august_2026_bac.pdf"
+    }
+  },
+  {
+    "title": "Examinations results of BSC audiology and speed therapy technology first year examinations august 2026 backlog candidates",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "nursing",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "f02eba0a_Examinations_results_of_BSC_audiology_and_speed_therapy_technology_first_year_examinations.pdf",
+    "pages": 2,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-BSC-AUDIOLOGY-AND-SPEED-THERAPY-TECHNOLOGY-FIRST-YEAR-EXAMINATIONS-AUGUST-2026-BACKLOG-CANDIDATES.pdf",
+      "published": "2026-12-24T11:16:12+05:30",
+      "confidence": 0.78,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-24T11:35:39+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/f02eba0a_Examinations_results_of_BSC_audiology_and_speed_therapy_technology_first_year_examinations.pdf"
+    }
+  },
+  {
+    "title": "Examinations results of BSC cardiac and cardio vascular technology first year examinations august 2026 backlog candidates",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "general",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "0018557d_Examinations_results_of_BSC_cardiac_and_cardio_vascular_technology_first_year_examinations.pdf",
+    "pages": 2,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-BSC-CARDIAC-AND-CARDIO-VASCULAR-TECHNOLOGY-FIRST-YEAR-EXAMINATIONS-AUGUST-2026-BACKLOG-CANDIDATES.pdf",
+      "published": "2026-12-24T11:16:20+05:30",
+      "confidence": 0.28,
+      "flags": [
+        "stream-unsure"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-24T11:35:37+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/0018557d_Examinations_results_of_BSC_cardiac_and_cardio_vascular_technology_first_year_examinations.pdf"
+    }
+  },
+  {
+    "title": "Examinations results of BSC critical care technology first year examinations august 2026 backlog candidates",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "general",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "3a185f1a_Examinations_results_of_BSC_critical_care_technology_first_year_examinations_august_2026_b.pdf",
+    "pages": 3,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-BSC-CRITICAL-CARE-TECHNOLOGY-FIRST-YEAR-EXAMINATIONS-AUGUST-2026-BACKLOG-CANDIDATES.pdf",
+      "published": "2026-12-24T11:16:30+05:30",
+      "confidence": 0.25,
+      "flags": [
+        "stream-unsure"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-24T11:35:35+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/3a185f1a_Examinations_results_of_BSC_critical_care_technology_first_year_examinations_august_2026_b.pdf"
+    }
+  },
+  {
     "title": "MD homoeopathy course admissions under management quota for the academic year 2026-27-college wise allotments in mop up phase of counselling",
     "summary": "List released. Open the PDF and search for your name or roll number.",
     "points": [],
