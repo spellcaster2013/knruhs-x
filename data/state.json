@@ -7994,9 +7994,39 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.98, \"deadline\": 0, \"detected_at\": \"2026-12-25T07:23:57+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"c1a4976351\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-25T07:27:14+05:30\", \"instagram\": \"\", \"telegram\": \"2026-12-25T07:27:04+05:30\"}, \"published_at\": \"2026-12-25T07:27:04+05:30\", \"published_day\": \"25 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c1a4976351/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c1a4976351/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c1a4976351/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c1a4976351/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c1a4976351/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MSC-NURSING-SEAT-MATRIX-FEMALE-2026-27-1.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"MSC nursing seat matrix female 2026 27 1\", \"title\": \"MSC nursing seat matrix female 2026 27 1\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.98, \"deadline\": 0, \"detected_at\": \"2026-12-25T07:23:57+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"c1a4976351\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-25T07:27:14+05:30\", \"instagram\": \"2026-12-25T07:27:55+05:30\", \"telegram\": \"2026-12-25T07:27:04+05:30\"}, \"published_at\": \"2026-12-25T07:27:04+05:30\", \"published_day\": \"25 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c1a4976351/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c1a4976351/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c1a4976351/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c1a4976351/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c1a4976351/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MSC-NURSING-SEAT-MATRIX-FEMALE-2026-27-1.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"MSC nursing seat matrix female 2026 27 1\", \"title\": \"MSC nursing seat matrix female 2026 27 1\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "admin_alerted": true,
    "pushed": "2026-12-25T07:27:55+05:30"
+  },
+  "b17ff38285": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1242,
+      1243,
+      1244,
+      1245,
+      1246
+     ],
+     "at": "2026-12-25T07:40:35+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122119261539554374",
+     "at": "2026-12-25T07:40:45+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "17926472784533481",
+     "at": "2026-12-25T07:41:38+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.88, \"deadline\": 0, \"detected_at\": \"2026-12-25T07:37:28+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"b17ff38285\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-25T07:40:45+05:30\", \"instagram\": \"\", \"telegram\": \"2026-12-25T07:40:35+05:30\"}, \"published_at\": \"2026-12-25T07:40:35+05:30\", \"published_day\": \"25 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/b17ff38285/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/b17ff38285/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/b17ff38285/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/b17ff38285/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/b17ff38285/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/New-Microsoft-Office-Excel-Worksheet-1.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Admissions into BSC allied and health sciences courses including BPT and BSC MLS under competent authority quota for the academic year 2026-27 - seat \", \"title\": \"Admissions into BSC allied and health sciences courses including BPT and BSC MLS under competent authority quota for the academic year 2026-27 - seat\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-25T07:41:38+05:30"
   }
  },
  "auto": {
@@ -8011,7 +8041,8 @@
    "instagram"
   ],
   "log": [
-   1798163822.0417745
+   1798163822.0417745,
+   1798164633.0677447
   ],
   "all": true,
   "target_since": {
