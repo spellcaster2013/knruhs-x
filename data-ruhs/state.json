@@ -361,7 +361,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"992f2f37a0\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://old.ruhsraj.org/cms/uploads/2026/12/college%20letter%20mds_0001.pdf\", \"status\": \"published\", \"stream\": \"mds\", \"summary\": \"Exam Form Submission Letter MDS PART-I & II Jan 2027\", \"title\": \"Exam Form Submission Letter MDS PART-I & II Jan 2027\", \"type\": \"exam\", \"university\": \"ruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-26T11:37:12+05:30\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"992f2f37a0\", \"points\": [], \"posted\": {\"app\": \"2026-12-26T11:37:12+05:30\"}, \"published_at\": \"2026-12-26T11:37:12+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://old.ruhsraj.org/cms/uploads/2026/12/college%20letter%20mds_0001.pdf\", \"status\": \"published\", \"stream\": \"mds\", \"summary\": \"Exam Form Submission Letter MDS PART-I & II Jan 2027\", \"title\": \"Exam Form Submission Letter MDS PART-I & II Jan 2027\", \"type\": \"exam\", \"university\": \"ruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-26T11:37:12+05:30"
   },
   "103b252a51": {
@@ -374,7 +374,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"103b252a51\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://old.ruhsraj.org/cms/uploads/2026/12/Collage%20letter%20Eligibility_0001.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Exam Form Submission Letter First to Final BDS Jan 2027\", \"title\": \"Exam Form Submission Letter First to Final BDS Jan 2027\", \"type\": \"exam\", \"university\": \"ruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-26T11:37:12+05:30\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"103b252a51\", \"points\": [], \"posted\": {\"app\": \"2026-12-26T11:37:12+05:30\"}, \"published_at\": \"2026-12-26T11:37:12+05:30\", \"published_day\": \"1 Dec 2026\", \"slides\": [], \"source_url\": \"https://old.ruhsraj.org/cms/uploads/2026/12/Collage%20letter%20Eligibility_0001.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Exam Form Submission Letter First to Final BDS Jan 2027\", \"title\": \"Exam Form Submission Letter First to Final BDS Jan 2027\", \"type\": \"exam\", \"university\": \"ruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-26T11:37:12+05:30"
   }
  },
