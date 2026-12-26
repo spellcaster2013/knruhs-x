@@ -1622,7 +1622,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.92, \"deadline\": 1798281000000, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"0637778c04\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"26 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Merged-Provisional-Seat-allocation-list-for-PG-PD-MS-Ayurveed-Stray-round-counselling-2026-for-display.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"Merged Provisional Seat allocation list for PG PD MS Ayurveed Stray round counselling 2026 for display\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": true}",
+   "fs_sig": "{\"confidence\": 0.92, \"deadline\": 1798281000000, \"detected_at\": \"2026-12-26T12:39:15+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"0637778c04\", \"points\": [], \"posted\": {\"app\": \"2026-12-26T12:39:15+05:30\"}, \"published_at\": \"2026-12-26T12:39:15+05:30\", \"published_day\": \"26 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Merged-Provisional-Seat-allocation-list-for-PG-PD-MS-Ayurveed-Stray-round-counselling-2026-for-display.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"Merged Provisional Seat allocation list for PG PD MS Ayurveed Stray round counselling 2026 for display\", \"type\": \"counselling\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-26T12:39:15+05:30"
   }
  },
