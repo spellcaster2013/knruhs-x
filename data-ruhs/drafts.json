@@ -1,5 +1,55 @@
 [
   {
+    "title": "Exam Form Submission Letter MDS PART-I & II Jan 2027",
+    "summary": "Exam Form Submission Letter MDS PART-I & II Jan 2027",
+    "points": [],
+    "stream": "mds",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://old.ruhsraj.org/cms/uploads/2026/12/college%20letter%20mds_0001.pdf",
+      "published": "2026-12-01T12:00:00+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-26T11:37:12+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
+    "title": "Exam Form Submission Letter First to Final BDS Jan 2027",
+    "summary": "Exam Form Submission Letter First to Final BDS Jan 2027",
+    "points": [],
+    "stream": "bds",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "",
+    "pages": 0,
+    "meta": {
+      "source_url": "https://old.ruhsraj.org/cms/uploads/2026/12/Collage%20letter%20Eligibility_0001.pdf",
+      "published": "2026-12-01T12:00:00+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "link-only"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-26T11:37:12+05:30",
+      "status": "needs-review",
+      "pdf_path": ""
+    }
+  },
+  {
     "title": "Prayagraj University VC Appointment",
     "summary": "Prayagraj University VC Appointment",
     "points": [],
