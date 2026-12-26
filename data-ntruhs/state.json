@@ -1843,7 +1843,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"9196eab643\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"26 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261226145322843.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"B.Sc (Allied and Healthcare) 1st to 3rd Year Courses Regular Theory Examinations Feb/March, 2027\", \"title\": \"B.Sc (Allied and Healthcare) 1st to 3rd Year Courses Regular Theory Examinations Feb/March, 2027\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-26T15:06:47+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"9196eab643\", \"points\": [], \"posted\": {\"app\": \"2026-12-26T15:06:47+05:30\"}, \"published_at\": \"2026-12-26T15:06:47+05:30\", \"published_day\": \"26 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261226145322843.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"B.Sc (Allied and Healthcare) 1st to 3rd Year Courses Regular Theory Examinations Feb/March, 2027\", \"title\": \"B.Sc (Allied and Healthcare) 1st to 3rd Year Courses Regular Theory Examinations Feb/March, 2027\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-26T15:06:47+05:30"
   },
   "2159f72cd6": {
@@ -1856,7 +1856,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-26T15:06:45+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"2159f72cd6\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"26 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261226145432333.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"B.Sc(MLT) Courses 1st to 3rd Year Regular Theory Examinations Feb/March, 2027\", \"title\": \"B.Sc(MLT) Courses 1st to 3rd Year Regular Theory Examinations Feb/March, 2027\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-26T15:06:45+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"2159f72cd6\", \"points\": [], \"posted\": {\"app\": \"2026-12-26T15:06:47+05:30\"}, \"published_at\": \"2026-12-26T15:06:47+05:30\", \"published_day\": \"26 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261226145432333.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"B.Sc(MLT) Courses 1st to 3rd Year Regular Theory Examinations Feb/March, 2027\", \"title\": \"B.Sc(MLT) Courses 1st to 3rd Year Regular Theory Examinations Feb/March, 2027\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-26T15:06:47+05:30"
   },
   "d0bf3da49f": {
@@ -1869,7 +1869,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-26T15:06:42+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"d0bf3da49f\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"26 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261226145525770.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"BPT 1st to 4th year Regular Theory Examinations Feb/March, 2027\", \"title\": \"BPT 1st to 4th year Regular Theory Examinations Feb/March, 2027\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-26T15:06:42+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"d0bf3da49f\", \"points\": [], \"posted\": {\"app\": \"2026-12-26T15:06:47+05:30\"}, \"published_at\": \"2026-12-26T15:06:47+05:30\", \"published_day\": \"26 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261226145525770.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"BPT 1st to 4th year Regular Theory Examinations Feb/March, 2027\", \"title\": \"BPT 1st to 4th year Regular Theory Examinations Feb/March, 2027\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-26T15:06:47+05:30"
   }
  },
