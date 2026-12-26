@@ -1832,6 +1832,45 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1798309740000, \"detected_at\": \"2026-12-24T16:49:51+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"40b4c5fba4\", \"points\": [\"Date of issue of Notification for exercising web options 24.12.2026 Exercising of web options\\u2026\", \"Who are eligible to Participate in MOP-UP Round Counselling:- The candidates who were not allotted a seat either in Phase-I or Phase-II/Final\\u2026\", \"Who are not eligible to Participate in MOP-UP Round Counselling:- The candidates who are allotted seat in any Phase of counsellings are not\\u2026\", \"Fresh options will be obtained from all the eligible candidates. 3.\"], \"posted\": {\"app\": \"2026-12-24T16:49:54+05:30\"}, \"published_at\": \"2026-12-24T16:49:54+05:30\", \"published_day\": \"24 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261224164854607.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"\\u012c\\u0082. \\u0c2f\\u0234.\\u0c1f\\u008f.\\u0c06\\u023b. \\u0c06\\u0138\\u0106\\u0c17\\u016a \\u0207\\u0c1c\\u0087\\u015a \\u0c28 \\u0207\\u0c36\\u0175\\u0207\\u0130\\u0082\\u016a\\u0c32\\u0c2f\\u0c02, \\u0207\\u0c1c\\u0c2f\\u013a\\u0c3e\\u0c21 Dr. In continuation to the earlier notifications, dated 08.12.2026 & 18.12.2026, this University hereby notify the MOP-UP Round of web-based counselling for MPT courses for the academic year 2026-27 in the colleges affiliated to Dr.\", \"title\": \"MPT MOP-UP Round counselling Web options Notification 2026-27\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-24T16:49:54+05:30"
+  },
+  "9196eab643": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-26T15:06:47+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"9196eab643\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"26 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261226145322843.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"B.Sc (Allied and Healthcare) 1st to 3rd Year Courses Regular Theory Examinations Feb/March, 2027\", \"title\": \"B.Sc (Allied and Healthcare) 1st to 3rd Year Courses Regular Theory Examinations Feb/March, 2027\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-26T15:06:47+05:30"
+  },
+  "2159f72cd6": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-26T15:06:47+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-26T15:06:45+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"2159f72cd6\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"26 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261226145432333.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"B.Sc(MLT) Courses 1st to 3rd Year Regular Theory Examinations Feb/March, 2027\", \"title\": \"B.Sc(MLT) Courses 1st to 3rd Year Regular Theory Examinations Feb/March, 2027\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-26T15:06:47+05:30"
+  },
+  "d0bf3da49f": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-26T15:06:47+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-26T15:06:42+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"d0bf3da49f\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"26 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261226145525770.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"BPT 1st to 4th year Regular Theory Examinations Feb/March, 2027\", \"title\": \"BPT 1st to 4th year Regular Theory Examinations Feb/March, 2027\", \"type\": \"exam\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-26T15:06:47+05:30"
   }
  },
  "auto": {
@@ -1843,7 +1882,11 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798277807.5878994,
+   1798277807.5942683,
+   1798277807.600577
+  ],
   "target_since": {
    "app": 1795534573.20719
   },
