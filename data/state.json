@@ -8054,9 +8054,38 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.93, \"deadline\": 1798453800000, \"detected_at\": \"2026-12-26T12:53:29+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"07b5dc5822\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-26T12:56:51+05:30\", \"instagram\": \"\", \"telegram\": \"2026-12-26T12:56:37+05:30\"}, \"published_at\": \"2026-12-26T12:56:37+05:30\", \"published_day\": \"26 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/07b5dc5822/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/07b5dc5822/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/07b5dc5822/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/07b5dc5822/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/07b5dc5822/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/College_Wise_P3-1.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Admissions into BSC allied and health sciences including BPT and BSC MLT under competent authority quota for the academic year 2026-27 - college wise \", \"title\": \"Admissions into BSC allied and health sciences including BPT and BSC MLT under competent authority quota for the academic year 2026-27 - college wise\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "fs_sig": "{\"confidence\": 0.93, \"deadline\": 1798453800000, \"detected_at\": \"2026-12-26T12:53:29+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"07b5dc5822\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-26T12:56:51+05:30\", \"instagram\": \"2026-12-26T12:57:49+05:30\", \"telegram\": \"2026-12-26T12:56:37+05:30\"}, \"published_at\": \"2026-12-26T12:56:37+05:30\", \"published_day\": \"26 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/07b5dc5822/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/07b5dc5822/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/07b5dc5822/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/07b5dc5822/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/07b5dc5822/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/College_Wise_P3-1.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Admissions into BSC allied and health sciences including BPT and BSC MLT under competent authority quota for the academic year 2026-27 - college wise \", \"title\": \"Admissions into BSC allied and health sciences including BPT and BSC MLT under competent authority quota for the academic year 2026-27 - college wise\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "admin_alerted": true,
    "pushed": "2026-12-26T12:57:49+05:30"
+  },
+  "c90a0fad0d": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1252,
+      1253,
+      1254,
+      1255
+     ],
+     "at": "2026-12-26T13:10:20+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122119622319554374",
+     "at": "2026-12-26T13:10:29+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18177257488462476",
+     "at": "2026-12-26T13:11:09+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.94, \"deadline\": 1798525800000, \"detected_at\": \"2026-12-26T13:07:11+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"c90a0fad0d\", \"points\": [\"All the Principals of BPT, B.Sc MLS and B.Sc AHS colleges are hereby informed that they can relieve any candidate who wants to discontinue the\\u2026\", \"Principals are directed to upload the data on to the admission portal by 12:00 NOON on 29-12-2026 without fail.\", \"Candidates are not permitted to withdraw from the seat after 11.00 A.M. on 29-12-2026 onwards.\", \"They are also informed to return the Original Certificates, Bonds and Tuition fee to the candidate.\"], \"posted\": {\"facebook\": \"2026-12-26T13:10:29+05:30\", \"instagram\": \"\", \"telegram\": \"2026-12-26T13:10:20+05:30\"}, \"published_at\": \"2026-12-26T13:10:20+05:30\", \"published_day\": \"26 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c90a0fad0d/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c90a0fad0d/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c90a0fad0d/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c90a0fad0d/slide-4.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BPT-MLT-AND-AHS-FREE-EXIT-NOTIFICATION-2026-27.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Candidates are also informed that they will not be relieved after the last date of free exit under any circumstances. Principals are hereby informed that candidates admitted under Competent Authority Quota shall not be relieved after the last date for free exit.\", \"title\": \"Admissions into BSC allied and health sciences including BPT and BSC MLT under competent authority quota for the academic year 2026-27 - free exit not\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2026-12-26T13:11:09+05:30"
   }
  },
  "auto": {
@@ -8071,7 +8100,8 @@
    "instagram"
   ],
   "log": [
-   1798269994.046568
+   1798269994.046568,
+   1798270816.0423257
   ],
   "all": true,
   "target_since": {
