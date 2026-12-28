@@ -8148,6 +8148,65 @@
    "fs_sig": "{\"confidence\": 0.94, \"deadline\": 1798450200000, \"detected_at\": \"2026-12-28T14:49:54+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"8e20a89c98\", \"points\": [\"Candidates who are admitted into PG AYUSH courses under All India Quota and are notified as ineligible for state counseling by AACCC are not\\u2026\", \"Candidates who were allotted seats in PG AYUSH courses under the Competent Authority Quota (CQ), All India Quota (AIQ), Management Quota (MQ)\\u2026\", \"Candidates who have already paid the University fee need not to pay again.\", \"The University fee once paid shall not be refunded under any circumstances.\"], \"posted\": {\"facebook\": \"2026-12-28T14:53:17+05:30\", \"instagram\": \"2026-12-28T14:54:19+05:30\", \"telegram\": \"2026-12-28T14:53:04+05:30\"}, \"published_at\": \"2026-12-28T14:53:04+05:30\", \"published_day\": \"28 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/8e20a89c98/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/8e20a89c98/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/8e20a89c98/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/8e20a89c98/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/8e20a89c98/slide-5.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/8e20a89c98/slide-6.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AYUSH-CQ-Stray-Vacancy-phase-web-options-notification-2026-27-1.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"NOTE: There are no vacant seats available in MD Ayurveda and MD Unani courses for the Stray Vacancy Phase of counselling for the Academic Year 2026\\u201327. Candidates who have registered online and whose names are notified in the course wise final merit list on the KNRUHS website are informed to\\u2026\", \"title\": \"PG ayush admissions under competent authority quota for the A.Y. 2026-27 - notification for exercising web options for stray vacancy phase of counseli\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "admin_alerted": true,
    "pushed": "2026-12-28T14:54:20+05:30"
+  },
+  "0a9b65acc4": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1271,
+      1272,
+      1273,
+      1274,
+      1275,
+      1276
+     ],
+     "at": "2026-12-28T15:09:51+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122120250249554374",
+     "at": "2026-12-28T15:10:03+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18144319501623649",
+     "at": "2026-12-28T15:10:54+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.86, \"deadline\": 1798525800000, \"detected_at\": \"2026-12-28T15:06:01+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"0a9b65acc4\", \"points\": [\"Candidates shall submit an undertaking in the form of affidavit at the time of admission stating that the submitted certificates are genuine and\\u2026\", \"MQ 1 Management Quota sub category 1: Rs.25,000/- MQ2 (NRI) & MQ3 (Institutional Quota) : Rs.40,000/- The University fee once paid shall not be\\u2026\", \"Candidates who have already paid the fee in the previous phases need not to pay again.\", \"Candidates are informed that they have to exercise web options to the course and colleges in which they are interested to join.\"], \"posted\": {\"facebook\": \"2026-12-28T15:10:03+05:30\", \"instagram\": \"2026-12-28T15:10:54+05:30\", \"telegram\": \"2026-12-28T15:09:51+05:30\"}, \"published_at\": \"2026-12-28T15:09:51+05:30\", \"published_day\": \"28 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0a9b65acc4/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0a9b65acc4/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0a9b65acc4/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0a9b65acc4/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0a9b65acc4/slide-5.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0a9b65acc4/slide-6.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-HOMOEO-MQ-PHASE-4-NOTIFICATION-2026-27.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Candidates who were allotted seats under Management Quota (MQ) during the previous phases of counselling, have joined the allotted course and are continuing their studies, shall not be eligible to exercise web options in the Stray Vacancy Phase of counselling. 2. Candidates who were allotted\\u2026\", \"title\": \"MD homoeopathy course admissions under management quota for the A.Y. 2026-27 - notification for exercising web options for stray vacancy phase of coun\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2026-12-28T15:10:55+05:30"
+  },
+  "d08be0b74c": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1268,
+      1269,
+      1270
+     ],
+     "at": "2026-12-28T15:09:08+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122120249619554374",
+     "at": "2026-12-28T15:09:16+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18133334593877987",
+     "at": "2026-12-28T15:09:48+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.58, \"deadline\": 0, \"detected_at\": \"2026-12-28T15:05:59+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"d08be0b74c\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-28T15:09:16+05:30\", \"instagram\": \"2026-12-28T15:09:48+05:30\", \"telegram\": \"2026-12-28T15:09:08+05:30\"}, \"published_at\": \"2026-12-28T15:09:08+05:30\", \"published_day\": \"28 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/d08be0b74c/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/d08be0b74c/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/d08be0b74c/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Vacancies_for_P4.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"MD homoeopathy course admissions under management quota for the A.Y. 2026-27 -list of vacant seats for stray vacancy phase of counseling\", \"title\": \"MD homoeopathy course admissions under management quota for the A.Y. 2026-27 -list of vacant seats for stray vacancy phase of counseling\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-28T15:10:55+05:30"
   }
  },
  "auto": {
@@ -8163,7 +8222,9 @@
   ],
   "log": [
    1798447975.0501392,
-   1798449779.0490973
+   1798449779.0490973,
+   1798450746.0494835,
+   1798450788.9094324
   ],
   "all": true,
   "target_since": {
