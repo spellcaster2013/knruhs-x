@@ -8207,6 +8207,34 @@
    "fs_sig": "{\"confidence\": 0.58, \"deadline\": 0, \"detected_at\": \"2026-12-28T15:05:59+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"d08be0b74c\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-28T15:09:16+05:30\", \"instagram\": \"2026-12-28T15:09:48+05:30\", \"telegram\": \"2026-12-28T15:09:08+05:30\"}, \"published_at\": \"2026-12-28T15:09:08+05:30\", \"published_day\": \"28 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/d08be0b74c/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/d08be0b74c/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/d08be0b74c/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Vacancies_for_P4.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"MD homoeopathy course admissions under management quota for the A.Y. 2026-27 -list of vacant seats for stray vacancy phase of counseling\", \"title\": \"MD homoeopathy course admissions under management quota for the A.Y. 2026-27 -list of vacant seats for stray vacancy phase of counseling\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "admin_alerted": true,
    "pushed": "2026-12-28T15:10:55+05:30"
+  },
+  "06674a32fc": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1277,
+      1278,
+      1279
+     ],
+     "at": "2026-12-28T15:25:44+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122120253897554374",
+     "at": "2026-12-28T15:25:53+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18125705774061848",
+     "at": "2026-12-28T15:26:26+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.69, \"deadline\": 0, \"detected_at\": \"2026-12-28T15:22:36+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"06674a32fc\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-28T15:25:53+05:30\", \"instagram\": \"2026-12-28T15:26:26+05:30\", \"telegram\": \"2026-12-28T15:25:44+05:30\"}, \"published_at\": \"2026-12-28T15:25:44+05:30\", \"published_day\": \"28 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/06674a32fc/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/06674a32fc/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/06674a32fc/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/pg-ayush-p4-vacant-seats-DEC-28-2026.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"PG ayush admissions under competent authority quota for the A.Y. 2026-27 -list of vacant seats for stray vacancy phase of counseling\", \"title\": \"PG ayush admissions under competent authority quota for the A.Y. 2026-27 -list of vacant seats for stray vacancy phase of counseling\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-28T15:26:27+05:30"
   }
  },
  "auto": {
@@ -8221,10 +8249,10 @@
    "instagram"
   ],
   "log": [
-   1798447975.0501392,
    1798449779.0490973,
    1798450746.0494835,
-   1798450788.9094324
+   1798450788.9094324,
+   1798451741.041535
   ],
   "all": true,
   "target_since": {
