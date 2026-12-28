@@ -8086,6 +8086,37 @@
    "fs_sig": "{\"confidence\": 0.94, \"deadline\": 1798525800000, \"detected_at\": \"2026-12-26T13:07:11+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"c90a0fad0d\", \"points\": [\"All the Principals of BPT, B.Sc MLS and B.Sc AHS colleges are hereby informed that they can relieve any candidate who wants to discontinue the\\u2026\", \"Principals are directed to upload the data on to the admission portal by 12:00 NOON on 29-12-2026 without fail.\", \"Candidates are not permitted to withdraw from the seat after 11.00 A.M. on 29-12-2026 onwards.\", \"They are also informed to return the Original Certificates, Bonds and Tuition fee to the candidate.\"], \"posted\": {\"facebook\": \"2026-12-26T13:10:29+05:30\", \"instagram\": \"2026-12-26T13:11:09+05:30\", \"telegram\": \"2026-12-26T13:10:20+05:30\"}, \"published_at\": \"2026-12-26T13:10:20+05:30\", \"published_day\": \"26 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c90a0fad0d/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c90a0fad0d/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c90a0fad0d/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/c90a0fad0d/slide-4.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BPT-MLT-AND-AHS-FREE-EXIT-NOTIFICATION-2026-27.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Candidates are also informed that they will not be relieved after the last date of free exit under any circumstances. Principals are hereby informed that candidates admitted under Competent Authority Quota shall not be relieved after the last date for free exit.\", \"title\": \"Admissions into BSC allied and health sciences including BPT and BSC MLT under competent authority quota for the academic year 2026-27 - free exit not\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "admin_alerted": true,
    "pushed": "2026-12-26T13:11:09+05:30"
+  },
+  "e0747ccdaa": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1256,
+      1257,
+      1258,
+      1259,
+      1260,
+      1261
+     ],
+     "at": "2026-12-28T14:22:59+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122120240013554374",
+     "at": "2026-12-28T14:23:17+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18385848616240199",
+     "at": "2026-12-28T14:24:28+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.94, \"deadline\": 1798450200000, \"detected_at\": \"2026-12-28T14:19:50+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"e0747ccdaa\", \"points\": [\"Candidates who were allotted seats in PG AYUSH courses under the Competent Authority Quota (CQ), All India Quota (AIQ), Management Quota (MQ)\\u2026\", \"Candidates who have already paid the University fee need not to pay again.\", \"The University fee once paid shall not be refunded under any circumstances.\", \"The pass word consists of SIX letter code with English capital A to Z. (For details read instructions to the candidates before exercising web\\u2026\"], \"posted\": {\"facebook\": \"2026-12-28T14:23:17+05:30\", \"instagram\": \"\", \"telegram\": \"2026-12-28T14:22:59+05:30\"}, \"published_at\": \"2026-12-28T14:22:59+05:30\", \"published_day\": \"28 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/e0747ccdaa/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/e0747ccdaa/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/e0747ccdaa/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/e0747ccdaa/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/e0747ccdaa/slide-5.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/e0747ccdaa/slide-6.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AYUSH-CQ-Stray-Vacancy-phase-web-options-notification-2026-27.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Candidates who have registered online and whose names are notified in the course wise final merit list on the KNRUHS website are informed to exercise web- options online from computer with internet connection subject to the following conditions: 1. Candidates who are admitted into PG AYUSH\\u2026\", \"title\": \"PG ayush admissions under competent authority quota for the A.Y. 2026-27 - notification for exercising web options for stray vacancy phase of counseli\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2026-12-28T14:24:28+05:30"
   }
  },
  "auto": {
@@ -8099,7 +8130,9 @@
    "facebook",
    "instagram"
   ],
-  "log": [],
+  "log": [
+   1798447975.0501392
+  ],
   "all": true,
   "target_since": {
    "telegram": 0,
