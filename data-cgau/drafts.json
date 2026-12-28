@@ -9,6 +9,31 @@
     "early": 0,
     "deadline": null,
     "ref": "",
+    "pdf": "91e44a5c_1798455986_CRxhheaq.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://results.ddumhsaucg.ac.in/storage/files/result/1798455986_CRxhheaq.pdf",
+      "published": "2026-12-28T16:36:26+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-28T16:43:14+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/91e44a5c_1798455986_CRxhheaq.pdf"
+    }
+  },
+  {
+    "title": "Result of MD/MS Ayurved Final Year Exam Nov-2026",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "mdms",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
     "pdf": "e6b394ff_1798452192_Dfc57BIk.pdf",
     "pages": 1,
     "meta": {
