@@ -1,5 +1,30 @@
 [
   {
+    "title": "Result of MD/MS Ayurved Final Year Exam Nov-2026",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "mdms",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "e6b394ff_1798452192_Dfc57BIk.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://results.ddumhsaucg.ac.in/storage/files/result/1798452192_Dfc57BIk.pdf",
+      "published": "2026-12-28T15:33:12+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-28T15:42:32+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/e6b394ff_1798452192_Dfc57BIk.pdf"
+    }
+  },
+  {
     "title": "Result of MBBS 1st Year Exam Oct-2026 (S)",
     "summary": "Result list released. Open the PDF and search for your register number.",
     "points": [],

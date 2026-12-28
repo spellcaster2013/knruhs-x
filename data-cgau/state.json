@@ -714,6 +714,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-24T16:52:10+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"e5a5fdee88\", \"points\": [], \"posted\": {\"app\": \"2026-12-24T16:52:10+05:30\"}, \"published_at\": \"2026-12-24T16:52:10+05:30\", \"published_day\": \"24 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1798111260_q9X25EXw.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result of MBBS 1st Year Exam Oct-2026 (S)\", \"type\": \"result\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-24T16:52:10+05:30"
+  },
+  "6bc6983a96": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-28T15:42:32+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"6bc6983a96\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"28 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1798452192_Dfc57BIk.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result of MD/MS Ayurved Final Year Exam Nov-2026\", \"type\": \"result\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-28T15:42:32+05:30"
   }
  },
  "auto": {
@@ -725,7 +738,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798452752.5045004
+  ],
   "target_since": {
    "app": 1795589751.5500526
   },
