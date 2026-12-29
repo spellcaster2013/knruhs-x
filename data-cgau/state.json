@@ -818,6 +818,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-28T17:24:48+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"90eb0394fd\", \"points\": [], \"posted\": {\"app\": \"2026-12-28T17:24:48+05:30\"}, \"published_at\": \"2026-12-28T17:24:48+05:30\", \"published_day\": \"28 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1798458036_Di75yKq5.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Revaluation Result of BSC (N) 1st Sem Exam Aug/Sep - 2026\", \"type\": \"result\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-28T17:24:48+05:30"
+  },
+  "c479e1c75e": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-29T16:09:28+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"c479e1c75e\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"29 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/timetable/1798540358_GAC8Ktw3.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"MD/MS AYURVED 1st and 2nd Semester January - February 2027 Time Table\", \"title\": \"MD/MS AYURVED 1st and 2nd Semester January - February 2027 Time Table\", \"type\": \"exam\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-29T16:09:28+05:30"
   }
  },
  "auto": {
@@ -829,7 +842,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798540768.6829941
+  ],
   "target_since": {
    "app": 1795589751.5500526
   },
