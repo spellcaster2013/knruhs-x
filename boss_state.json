@@ -1,12 +1,12 @@
 {
- "digest_day": "2026-12-27",
+ "digest_day": "2026-12-29",
  "page_alerted": {
   "page-ruhs-0ef476ffd7": "the website is not responding (timed out) - down or overloaded"
  },
  "sent": {
   "page-bfuhs-5dcdd90ba9": 1798017084.5964494,
   "page-ruhs-0ef476ffd7": 1798538759.7444448,
-  "quiet-buhs": 1798511856.7029812,
+  "quiet-buhs": 1798567651.7397125,
   "quiet-tnmgrmu": 1798061889.771492,
   "run-52016640447": 1798326460.6115797,
   "run-52040329103": 1798339123.3866117,
