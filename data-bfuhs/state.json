@@ -1947,8 +1947,34 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"3206019089\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"29 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5145\", \"status\": \"published\", \"stream\": \"mds\", \"summary\": \"PG Dental 2nd Year result, MJ-26 session\", \"title\": \"PG Dental 2nd Year result, MJ-26 session\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-29T16:26:02+05:30\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"3206019089\", \"points\": [], \"posted\": {\"app\": \"2026-12-29T16:26:02+05:30\"}, \"published_at\": \"2026-12-29T16:26:02+05:30\", \"published_day\": \"29 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5145\", \"status\": \"published\", \"stream\": \"mds\", \"summary\": \"PG Dental 2nd Year result, MJ-26 session\", \"title\": \"PG Dental 2nd Year result, MJ-26 session\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-29T16:26:02+05:30"
+  },
+  "1ac0ec7182": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-29T16:51:38+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"1ac0ec7182\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"29 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5147\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"MBBS 2nd Prof result, ND-26 session (notification 5)\", \"title\": \"MBBS 2nd Prof result, ND-26 session (notification 5)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-29T16:51:38+05:30"
+  },
+  "d89869eb39": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-29T16:51:38+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"link-only\"], \"id\": \"d89869eb39\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"29 Dec 2026\", \"slides\": [], \"source_url\": \"https://bfuhs.ggsmch.org/university-regular-exam/#bfuhs_result-5146\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"BDS 1st Prof result, MJ-25 session (notification 4)\", \"title\": \"BDS 1st Prof result, MJ-25 session (notification 4)\", \"type\": \"result\", \"university\": \"bfuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-29T16:51:38+05:30"
   }
  },
  "auto": {
@@ -1961,7 +1987,9 @@
    "app"
   ],
   "log": [
-   1798541762.4991014
+   1798541762.4991014,
+   1798543298.0614228,
+   1798543298.065291
   ],
   "target_since": {
    "app": 1795588135.1644757
