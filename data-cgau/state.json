@@ -831,6 +831,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-29T16:09:28+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"c479e1c75e\", \"points\": [], \"posted\": {\"app\": \"2026-12-29T16:09:28+05:30\"}, \"published_at\": \"2026-12-29T16:09:28+05:30\", \"published_day\": \"29 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/timetable/1798540358_GAC8Ktw3.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"MD/MS AYURVED 1st and 2nd Semester January - February 2027 Time Table\", \"title\": \"MD/MS AYURVED 1st and 2nd Semester January - February 2027 Time Table\", \"type\": \"exam\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-29T16:09:28+05:30"
+  },
+  "4a8871ec56": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-29T17:17:10+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"4a8871ec56\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"29 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1798544655_R6NZy0eu.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Not Eligible For Revaluation BSC (N) 1st Sem Exam Aug-2026\", \"title\": \"Not Eligible For Revaluation BSC (N) 1st Sem Exam Aug-2026\", \"type\": \"exam\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-29T17:17:10+05:30"
   }
  },
  "auto": {
@@ -843,7 +856,7 @@
    "app"
   ],
   "log": [
-   1798540768.6829941
+   1798544830.5231028
   ],
   "target_since": {
    "app": 1795589751.5500526
