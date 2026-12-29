@@ -987,6 +987,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.83, \"deadline\": 1798540200000, \"detected_at\": \"2026-12-28T14:30:05+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"094b3cfb3d\", \"points\": [\"College Authorities are advised to upload the status of resigned candidates (if any) on Admission Web-Portal within stipulated time schedule.\"], \"posted\": {\"app\": \"2026-12-28T14:30:05+05:30\"}, \"published_at\": \"2026-12-28T14:30:05+05:30\", \"published_day\": \"28 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/public-notice-for-resignation-after-round-3.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"UHSR/Acad./A-II/2026/11946 Dated: 28.12.2026 PUBLIC NOTICE (RESIGNATION AFTER ROUND-3) NURSING, PHYSIOTHERAPY AND ALLIED & HEALTHCARE COURSES All the concerned candidate who have joined the allotted institute for admission to Nursing (B.Sc.\", \"title\": \"Public Notice for Resignation after Round-3 of CET-2026\", \"type\": \"counselling\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-28T14:30:05+05:30"
+  },
+  "e96ffb3456": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-29T09:21:05+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"deadline-words-but-no-date\"], \"id\": \"e96ffb3456\", \"points\": [\"N-U013(21)/1/2026-UGMEB-NMC(E-8429927) dated 15.10.2026.\", \"The schedule for filling up of online examination forms is as under:- Date of commencement of online filling up of examination forms 30.12.2026\\u2026\", \"Without late fees 04.01.2027 (Monday)\", \"Last date for submission of Internal marks/ attendance/ Verification 06.01.2027 (Wednesday)\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"29 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/portal-28.12.26.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Examinations, January-2026 (Mercy attempt from academic year 2019-20 and onwards students). The students of MBBS 1st Prof. admitted in medical colleges during academic year 2019-20 and onwards and couldn\\u2019t pass has been to allowed one additional attempt (mercy attempt) as per NMC circular No.\", \"title\": \"Schedule for filling up of examination forms for MBBS 1st Prof. Examinations, January-2026 (Mercy attempt from academic year 2019-20 and onwards stude\", \"type\": \"exam\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-29T09:21:05+05:30"
   }
  },
  "auto": {
@@ -998,7 +1011,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798516265.6538918
+  ],
   "target_since": {
    "app": 1795588683.4377007
   },
