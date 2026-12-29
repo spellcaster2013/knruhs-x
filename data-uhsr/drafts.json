@@ -1,6 +1,36 @@
 [
   {
     "title": "Schedule for filling up of examination forms for MBBS 1st Prof. Examinations, January-2026 (Mercy attempt from academic year 2019-20 and onwards stude",
+    "summary": "Examinations, January-2027 (Mercy attempt from academic year 2019-20 and onwards students). The students of MBBS 1st Prof. admitted in medical colleges during academic year 2019-20 and onwards and couldn’t pass has been to allowed one additional attempt (mercy attempt) as per NMC circular No.",
+    "points": [
+      "N-U013(21)/1/2026-UGMEB-NMC(E-8429927) dated 15.10.2026.",
+      "The schedule for filling up of online examination forms is as under:- Date of commencement of online filling up of examination forms 30.12.2026…",
+      "Without late fees 04.01.2027 (Monday)",
+      "Last date for submission of Internal marks/ attendance/ Verification 06.01.2027 (Wednesday)"
+    ],
+    "stream": "mbbs",
+    "type": "exam",
+    "urgent": true,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "7b5157bd_portal_mbbs_mercy_28.12.26.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://uhsr.ac.in/sites/default/files/2026-12/portal-mbbs-mercy-28.12.26.pdf",
+      "published": "2026-12-29T11:09:25+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "deadline-words-but-no-date"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-29T11:11:13+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/7b5157bd_portal_mbbs_mercy_28.12.26.pdf"
+    }
+  },
+  {
+    "title": "Schedule for filling up of examination forms for MBBS 1st Prof. Examinations, January-2026 (Mercy attempt from academic year 2019-20 and onwards stude",
     "summary": "Examinations, January-2026 (Mercy attempt from academic year 2019-20 and onwards students). The students of MBBS 1st Prof. admitted in medical colleges during academic year 2019-20 and onwards and couldn’t pass has been to allowed one additional attempt (mercy attempt) as per NMC circular No.",
     "points": [
       "N-U013(21)/1/2026-UGMEB-NMC(E-8429927) dated 15.10.2026.",

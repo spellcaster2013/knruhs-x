@@ -333,6 +333,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-28T17:50:29+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"58ccc607f4\", \"points\": [], \"posted\": {\"app\": \"2026-12-28T17:50:29+05:30\"}, \"published_at\": \"2026-12-28T17:50:29+05:30\", \"published_day\": \"22 Dec 2026\", \"slides\": [], \"source_url\": \"https://rguhs.ac.in/uploads/notifications/1797927066144-662902222.pdf\", \"status\": \"published\", \"stream\": \"ss\", \"summary\": \"Ifddao$od oo&6dood aoo$rdbrrlg.r, uo?iddd, zJorlg.@dJ-550 oot. . droFdd uoodrrdDrrlg:, oJ.,d68(o$ atreo eeroaS, a)dJ dJdA dAl\\\"id, dorldodr- soo oo1. 3. dtod, $erd3dgl / $ofre3ddr / $e)iz3ddJ (dtoe)sdrddd) / 6caEo-^r) (,Q tDorl g erdiooo$ dOrl, qo.no.er.'3. \\\"f , ajo rl dodt. 4. Ari\\\"idf er uoO6\\u2026\", \"title\": \"1797927066144 662902222\", \"type\": \"circular\", \"university\": \"rguhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-28T17:50:29+05:30"
+  },
+  "946e0973d5": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-29T11:06:06+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.83, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"946e0973d5\", \"points\": [\"Any delay or failure in facilitating a college's inspection will be viewed seriously in accordance with RGUHS norms, and such institutions will be\\u2026\", \"Otherwise they will not be considered for further LIC inspections.\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"28 Dec 2026\", \"slides\": [], \"source_url\": \"https://rguhs.ac.in/uploads/notifications/1798459435562-814671491.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"To facilitate this, LIC inspections of all affiliated nursing colleges will take place from 15th December 2026 to 15th January 2027. All Senate Members, AC Members, and Principals of affiliated nursing colleges are requested to ensure complete readiness for the smooth conduct of these inspections.\", \"title\": \"LIC Inspection for the academic year 2027-28 Ref: University Notification No.RGU/AFF/Cont/38/2026-27 dated: 18.09.2026 ****** Pursuant to the directio\", \"type\": \"counselling\", \"university\": \"rguhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-29T11:06:06+05:30"
   }
  },
  "auto": {
@@ -344,7 +357,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798522566.8810596
+  ],
   "target_since": {
    "app": 1795550743.5431905
   },
