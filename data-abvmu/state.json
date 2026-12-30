@@ -714,6 +714,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.0, \"deadline\": 0, \"detected_at\": \"2026-12-29T10:36:03+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"e58932a42b\", \"points\": [], \"posted\": {\"app\": \"2026-12-29T10:36:03+05:30\"}, \"published_at\": \"2026-12-29T10:36:03+05:30\", \"published_day\": \"29 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/22710.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"\\u0938\\u0942\\u091a\\u0928\\u093e: \\u0907\\u0928\\u0930\\u094b\\u0932\\u092e\\u0947\\u0928\\u094d\\u091f \\u0936\\u0941\\u0932\\u094d\\u0915 \\u091c\\u092e\\u093e \\u0915\\u0930\\u0928\\u0947 \\u0915\\u0947 \\u0938\\u092e\\u094d\\u092c\\u0928\\u094d\\u0927 \\u092e\\u0947\\u0902\", \"title\": \"\\u0938\\u0942\\u091a\\u0928\\u093e: \\u0907\\u0928\\u0930\\u094b\\u0932\\u092e\\u0947\\u0928\\u094d\\u091f \\u0936\\u0941\\u0932\\u094d\\u0915 \\u091c\\u092e\\u093e \\u0915\\u0930\\u0928\\u0947 \\u0915\\u0947 \\u0938\\u092e\\u094d\\u092c\\u0928\\u094d\\u0927 \\u092e\\u0947\\u0902\", \"type\": \"circular\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-29T10:36:03+05:30"
+  },
+  "d1c1d888c7": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-30T17:10:59+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"d1c1d888c7\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"30 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/22735.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Scrutiny Fee Notice Regarding MBBS 3\\\" Prof. Part-I (Supplementary Exam) Dec 2026 Batch 2023, 2022, 2021 & 2020\", \"title\": \"Scrutiny Fee Notice Regarding MBBS 3\\\" Prof. Part-I (Supplementary Exam) Dec 2026 Batch 2023, 2022, 2021 & 2020\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-30T17:10:59+05:30"
   }
  },
  "auto": {
@@ -725,7 +738,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798630859.5439193
+  ],
   "target_since": {
    "app": 1795585000.6786623
   },
