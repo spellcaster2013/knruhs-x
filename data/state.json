@@ -8357,6 +8357,125 @@
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-29T17:22:22+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"3893efe427\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-29T17:25:39+05:30\", \"instagram\": \"2026-12-29T17:26:37+05:30\", \"telegram\": \"2026-12-29T17:25:30+05:30\"}, \"published_at\": \"2026-12-29T17:25:30+05:30\", \"published_day\": \"29 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/3893efe427/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/3893efe427/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/3893efe427/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/3893efe427/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/3893efe427/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Vacancies_for_P4-1.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Admissions into BSC allied and health sciences including BPT and BSC MLS under competent authority quota for the academic year 2026-27 - vacancies for\", \"title\": \"Admissions into BSC allied and health sciences including BPT and BSC MLS under competent authority quota for the academic year 2026-27 - vacancies for\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "admin_alerted": true,
    "pushed": "2026-12-29T17:26:37+05:30"
+  },
+  "380e2f0993": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1316,
+      1317,
+      1318,
+      1319,
+      1320
+     ],
+     "at": "2026-12-30T16:41:18+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122120861523554374",
+     "at": "2026-12-30T16:41:28+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18450701224196921",
+     "at": "2026-12-30T16:42:10+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-30T16:35:34+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"380e2f0993\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-30T16:41:28+05:30\", \"instagram\": \"2026-12-30T16:42:10+05:30\", \"telegram\": \"2026-12-30T16:41:18+05:30\"}, \"published_at\": \"2026-12-30T16:41:18+05:30\", \"published_day\": \"30 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/380e2f0993/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/380e2f0993/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/380e2f0993/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/380e2f0993/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/380e2f0993/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-BDS-FIRST-YEAR-EXAMINATIONS-OCTOBER-2026-REGULAR-CANDIATES.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Examinations results of BDS first year examinations october 2026 regular candiates\", \"type\": \"result\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-30T16:42:12+05:30"
+  },
+  "37374fc06b": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1312,
+      1313,
+      1314,
+      1315
+     ],
+     "at": "2026-12-30T16:40:31+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122120861031554374",
+     "at": "2026-12-30T16:40:39+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18177708040482444",
+     "at": "2026-12-30T16:41:16+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-30T16:35:31+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"37374fc06b\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-30T16:40:39+05:30\", \"instagram\": \"2026-12-30T16:41:16+05:30\", \"telegram\": \"2026-12-30T16:40:31+05:30\"}, \"published_at\": \"2026-12-30T16:40:31+05:30\", \"published_day\": \"30 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/37374fc06b/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/37374fc06b/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/37374fc06b/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/37374fc06b/slide-4.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-BDS-FIRST-YEAR-EXAMINATIONS-OCTOBER-2026-BACKLOG-CANDIATES.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Examinations results of BDS first year examinations october 2026 backlog candiates\", \"type\": \"result\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-30T16:42:12+05:30"
+  },
+  "a17bae4290": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1307,
+      1308,
+      1309,
+      1310,
+      1311
+     ],
+     "at": "2026-12-30T16:39:37+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122120860521554374",
+     "at": "2026-12-30T16:39:47+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18218401069365452",
+     "at": "2026-12-30T16:40:29+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-30T16:35:29+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"a17bae4290\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-30T16:39:47+05:30\", \"instagram\": \"2026-12-30T16:40:29+05:30\", \"telegram\": \"2026-12-30T16:39:37+05:30\"}, \"published_at\": \"2026-12-30T16:39:37+05:30\", \"published_day\": \"30 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a17bae4290/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a17bae4290/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a17bae4290/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a17bae4290/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/a17bae4290/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-BDS-SECOND-YEAR-EXAMINATIONS-OCTOBER-2026-REGULAR-CANDIATES.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Examinations results of BDS second year examinations october 2026 regular candiates\", \"type\": \"result\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-30T16:42:12+05:30"
+  },
+  "0659970718": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1302,
+      1303,
+      1304,
+      1305,
+      1306
+     ],
+     "at": "2026-12-30T16:38:41+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122120859813554374",
+     "at": "2026-12-30T16:38:52+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18120976697180164",
+     "at": "2026-12-30T16:39:34+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-30T16:35:27+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"0659970718\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-30T16:38:52+05:30\", \"instagram\": \"2026-12-30T16:39:34+05:30\", \"telegram\": \"2026-12-30T16:38:41+05:30\"}, \"published_at\": \"2026-12-30T16:38:41+05:30\", \"published_day\": \"30 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0659970718/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0659970718/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0659970718/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0659970718/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0659970718/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-BDS-SECOND-YEAR-EXAMINATIONS-OCTOBER-2026-BACKLOG-CANDIATES.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Examinations results of BDS second year examinations october 2026 backlog candiates\", \"type\": \"result\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-30T16:42:12+05:30"
   }
  },
  "auto": {
@@ -8370,7 +8489,12 @@
    "facebook",
    "instagram"
   ],
-  "log": [],
+  "log": [
+   1798628919.0620008,
+   1798628974.645639,
+   1798629029.286134,
+   1798629076.2721324
+  ],
   "all": true,
   "target_since": {
    "telegram": 0,

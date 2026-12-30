@@ -1,5 +1,97 @@
 [
   {
+    "title": "Examinations results of BDS first year examinations october 2026 regular candiates",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "bds",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "c84a3d14_Examinations_results_of_BDS_first_year_examinations_october_2026_regular_candiates.pdf",
+    "pages": 7,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-BDS-FIRST-YEAR-EXAMINATIONS-OCTOBER-2026-REGULAR-CANDIATES.pdf",
+      "published": "2026-12-30T16:30:40+05:30",
+      "confidence": 0.75,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-30T16:35:34+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/c84a3d14_Examinations_results_of_BDS_first_year_examinations_october_2026_regular_candiates.pdf"
+    }
+  },
+  {
+    "title": "Examinations results of BDS first year examinations october 2026 backlog candiates",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "bds",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "d1de7414_Examinations_results_of_BDS_first_year_examinations_october_2026_backlog_candiates.pdf",
+    "pages": 2,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-BDS-FIRST-YEAR-EXAMINATIONS-OCTOBER-2026-BACKLOG-CANDIATES.pdf",
+      "published": "2026-12-30T16:30:50+05:30",
+      "confidence": 0.75,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-30T16:35:31+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/d1de7414_Examinations_results_of_BDS_first_year_examinations_october_2026_backlog_candiates.pdf"
+    }
+  },
+  {
+    "title": "Examinations results of BDS second year examinations october 2026 regular candiates",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "bds",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "2603559e_Examinations_results_of_BDS_second_year_examinations_october_2026_regular_candiates.pdf",
+    "pages": 7,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-BDS-SECOND-YEAR-EXAMINATIONS-OCTOBER-2026-REGULAR-CANDIATES.pdf",
+      "published": "2026-12-30T16:31:32+05:30",
+      "confidence": 0.75,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-30T16:35:29+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/2603559e_Examinations_results_of_BDS_second_year_examinations_october_2026_regular_candiates.pdf"
+    }
+  },
+  {
+    "title": "Examinations results of BDS second year examinations october 2026 backlog candiates",
+    "summary": "Result list released. Open the PDF and search for your register number.",
+    "points": [],
+    "stream": "bds",
+    "type": "result",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "d66c73a0_Examinations_results_of_BDS_second_year_examinations_october_2026_backlog_candiates.pdf",
+    "pages": 3,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-BDS-SECOND-YEAR-EXAMINATIONS-OCTOBER-2026-BACKLOG-CANDIATES.pdf",
+      "published": "2026-12-30T16:31:44+05:30",
+      "confidence": 0.75,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-30T16:35:27+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/d66c73a0_Examinations_results_of_BDS_second_year_examinations_october_2026_backlog_candiates.pdf"
+    }
+  },
+  {
     "title": "Admissions into BSC allied and health sciences including BPT and BSC MLS under competent authority quota for the academic year 2026-27 - vacancies for",
     "summary": "Admissions into BSC allied and health sciences including BPT and BSC MLS under competent authority quota for the academic year 2026-27 - vacancies for",
     "points": [],
