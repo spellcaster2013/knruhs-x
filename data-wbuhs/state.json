@@ -935,6 +935,32 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.72, \"deadline\": 0, \"detected_at\": \"2026-12-30T15:11:35+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"19b4977e17\", \"points\": [], \"posted\": {\"app\": \"2026-12-30T15:11:35+05:30\"}, \"published_at\": \"2026-12-30T15:11:35+05:30\", \"published_day\": \"30 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/ReviewResultList-6.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Review/Scrutiny Result of B.Sc. In Medical Laboratory Technology 2nd Year March \\u2013 April, 2026 Examination\", \"type\": \"result\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-30T15:11:35+05:30"
+  },
+  "f683215313": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-30T16:09:28+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"f683215313\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"30 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-3rd-BHMS-New-Regulation-CBDC-January-February-2027-Theoretical-Examination.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Schedule of 3rd BHMS (New Regulation) (CBDC) January-February, 2027 Theoretical Examination\", \"title\": \"Schedule of 3rd BHMS (New Regulation) (CBDC) January-February, 2027 Theoretical Examination\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-30T16:09:28+05:30"
+  },
+  "070c7630cd": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-30T16:09:28+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1802111340000, \"detected_at\": \"2026-12-30T16:09:26+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"070c7630cd\", \"points\": [\"Oral and Practical Examination will commence on 24.03.2027 and will have to be completed within 10.04.2027.\", \"COE/UHS/ 2167 /1(12)/2026 Date : 30.12.2026 Copy forwarded for favour of information & necessary action to : 1.\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"30 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Schedule-of-MBBS-3rd-Prof-Part-II-ExaminationsMarch-April2027-Old-New-Regulation.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Medical College & Hospital, South 24 PGS/ Rampurhat Govt. Medical College & Hospital, Rampurhat/ Raiganj Govt.\", \"title\": \"Schedule of Examination of 3rd Professional MBBS Part II Examinations March-April,2027 (New & Old Regulation)\", \"type\": \"exam\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-30T16:09:28+05:30"
   }
  },
  "auto": {
@@ -947,7 +973,9 @@
    "app"
   ],
   "log": [
-   1798623695.3938546
+   1798623695.3938546,
+   1798627168.340825,
+   1798627168.3437555
   ],
   "target_since": {
    "app": 1795586684.093776
