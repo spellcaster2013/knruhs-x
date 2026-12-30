@@ -725,7 +725,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"d1c1d888c7\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"30 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/22735.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Scrutiny Fee Notice Regarding MBBS 3\\\" Prof. Part-I (Supplementary Exam) Dec 2026 Batch 2023, 2022, 2021 & 2020\", \"title\": \"Scrutiny Fee Notice Regarding MBBS 3\\\" Prof. Part-I (Supplementary Exam) Dec 2026 Batch 2023, 2022, 2021 & 2020\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-30T17:10:59+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"d1c1d888c7\", \"points\": [], \"posted\": {\"app\": \"2026-12-30T17:10:59+05:30\"}, \"published_at\": \"2026-12-30T17:10:59+05:30\", \"published_day\": \"30 Dec 2026\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/22735.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Scrutiny Fee Notice Regarding MBBS 3\\\" Prof. Part-I (Supplementary Exam) Dec 2026 Batch 2023, 2022, 2021 & 2020\", \"title\": \"Scrutiny Fee Notice Regarding MBBS 3\\\" Prof. Part-I (Supplementary Exam) Dec 2026 Batch 2023, 2022, 2021 & 2020\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-30T17:10:59+05:30"
   }
  },
