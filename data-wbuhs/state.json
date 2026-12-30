@@ -933,7 +933,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.72, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"19b4977e17\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"30 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/ReviewResultList-6.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Review/Scrutiny Result of B.Sc. In Medical Laboratory Technology 2nd Year March \\u2013 April, 2026 Examination\", \"type\": \"result\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "fs_sig": "{\"confidence\": 0.72, \"deadline\": 0, \"detected_at\": \"2026-12-30T15:11:35+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"19b4977e17\", \"points\": [], \"posted\": {\"app\": \"2026-12-30T15:11:35+05:30\"}, \"published_at\": \"2026-12-30T15:11:35+05:30\", \"published_day\": \"30 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/ReviewResultList-6.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Review/Scrutiny Result of B.Sc. In Medical Laboratory Technology 2nd Year March \\u2013 April, 2026 Examination\", \"type\": \"result\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-30T15:11:35+05:30"
   }
  },
