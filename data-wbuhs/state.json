@@ -972,7 +972,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"067a441271\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"30 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Notification-for-Submission-of-MDMS-Dissertation-for-the-Academic-Year-2024-2027.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Notification for Submission of (MD,MS) Dissertation for the Academic Year 2024-2027\", \"title\": \"Notification for Submission of (MD,MS) Dissertation for the Academic Year 2024-2027\", \"type\": \"circular\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-30T16:47:13+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"067a441271\", \"points\": [], \"posted\": {\"app\": \"2026-12-30T16:47:13+05:30\"}, \"published_at\": \"2026-12-30T16:47:13+05:30\", \"published_day\": \"30 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/Notification-for-Submission-of-MDMS-Dissertation-for-the-Academic-Year-2024-2027.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Notification for Submission of (MD,MS) Dissertation for the Academic Year 2024-2027\", \"title\": \"Notification for Submission of (MD,MS) Dissertation for the Academic Year 2024-2027\", \"type\": \"circular\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-30T16:47:13+05:30"
   }
  },
