@@ -922,6 +922,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.3, \"deadline\": 0, \"detected_at\": \"2026-12-24T16:37:59+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\"], \"id\": \"2fe49e873f\", \"points\": [\"Venue: University Premises It is further notified that nobody will be allowed to participate in counselling after 01:30 p.m. sharp.\", \"Candidates appearing for verification of documents are required to bring the following in original: 1.\"], \"posted\": {\"app\": \"2026-12-24T16:37:59+05:30\"}, \"published_at\": \"2026-12-24T16:37:59+05:30\", \"published_day\": \"24 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/COUNSELLING-FOR-ADMISSION-TO-PDF-PDCC-COURSES-2026.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"OG/WBUHS/2026/1924 Date: 24.12.2026 NOTICE COUNSELLING FOR ADMISSION TO PDF / PDCC COURSES 2026 In continuation to the WBUHS Memo No. The names of the candidates are arranged in descending order of the marks obtained in the entrance test they had appeared in.\", \"title\": \"Counselling for admission to PDF / PDCC courses 2026\", \"type\": \"counselling\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-24T16:37:59+05:30"
+  },
+  "19b4977e17": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-30T15:11:35+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.72, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"19b4977e17\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"30 Dec 2026\", \"slides\": [], \"source_url\": \"https://wbuhs.ac.in/wp-content/uploads/2026/12/ReviewResultList-6.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Review/Scrutiny Result of B.Sc. In Medical Laboratory Technology 2nd Year March \\u2013 April, 2026 Examination\", \"type\": \"result\", \"university\": \"wbuhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2026-12-30T15:11:35+05:30"
   }
  },
  "auto": {
@@ -933,7 +946,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798623695.3938546
+  ],
   "target_since": {
    "app": 1795586684.093776
   },
