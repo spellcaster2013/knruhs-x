@@ -8476,6 +8476,36 @@
    "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-30T16:35:27+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"0659970718\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-30T16:38:52+05:30\", \"instagram\": \"2026-12-30T16:39:34+05:30\", \"telegram\": \"2026-12-30T16:38:41+05:30\"}, \"published_at\": \"2026-12-30T16:38:41+05:30\", \"published_day\": \"30 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0659970718/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0659970718/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0659970718/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0659970718/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/0659970718/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-RESULTS-OF-BDS-SECOND-YEAR-EXAMINATIONS-OCTOBER-2026-BACKLOG-CANDIATES.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Examinations results of BDS second year examinations october 2026 backlog candiates\", \"type\": \"result\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "admin_alerted": true,
    "pushed": "2026-12-30T16:42:12+05:30"
+  },
+  "7bc98fd77d": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1321,
+      1322,
+      1323,
+      1324,
+      1325
+     ],
+     "at": "2026-12-30T17:09:03+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122120866389554374",
+     "at": "2026-12-30T17:09:14+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18385255579300183",
+     "at": "2026-12-30T17:09:56+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-30T17:05:55+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"7bc98fd77d\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-30T17:09:14+05:30\", \"instagram\": \"2026-12-30T17:09:56+05:30\", \"telegram\": \"2026-12-30T17:09:03+05:30\"}, \"published_at\": \"2026-12-30T17:09:03+05:30\", \"published_day\": \"30 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/7bc98fd77d/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/7bc98fd77d/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/7bc98fd77d/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/7bc98fd77d/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/7bc98fd77d/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-EXAMINATIONS-NOTIFICATION-FOR-BSC-NURSING-NEW-REGULATIONS-EIGHTH-SEMESTER-REGULAR-EXAMINATIONS-FEBRUARY-2027.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Notification for BSC nursing (new regulations) eighth semester regular examinations - february 2027\", \"title\": \"Notification for BSC nursing (new regulations) eighth semester regular examinations - february 2027\", \"type\": \"exam\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2026-12-30T17:09:57+05:30"
   }
  },
  "auto": {
@@ -8493,7 +8523,8 @@
    1798628919.0620008,
    1798628974.645639,
    1798629029.286134,
-   1798629076.2721324
+   1798629076.2721324,
+   1798630740.0432315
   ],
   "all": true,
   "target_since": {
