@@ -844,6 +844,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-29T17:17:10+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"4a8871ec56\", \"points\": [], \"posted\": {\"app\": \"2026-12-29T17:17:10+05:30\"}, \"published_at\": \"2026-12-29T17:17:10+05:30\", \"published_day\": \"29 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1798544655_R6NZy0eu.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Not Eligible For Revaluation BSC (N) 1st Sem Exam Aug-2026\", \"title\": \"Not Eligible For Revaluation BSC (N) 1st Sem Exam Aug-2026\", \"type\": \"exam\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-29T17:17:10+05:30"
+  },
+  "629cbb59ed": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-30T16:48:24+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"629cbb59ed\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"30 Dec 2026\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1798628083_XlElkTiW.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"B.A.M.S. Second (2nd) Professional Examination Aug/Sep-2026 (18 Month)\", \"title\": \"B.A.M.S. Second (2nd) Professional Examination Aug/Sep-2026 (18 Month)\", \"type\": \"exam\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-30T16:48:24+05:30"
   }
  },
  "auto": {
@@ -855,7 +868,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798629504.6831603
+  ],
   "target_since": {
    "app": 1795589751.5500526
   },
