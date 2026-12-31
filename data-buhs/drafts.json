@@ -1,5 +1,134 @@
 [
   {
+    "title": "Examination Programme for BHM 2nd Year Examination 2025",
+    "summary": "Examination Programme for BHM 2nd Year Examination 2025",
+    "points": [],
+    "stream": "general",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "6e46bea7_31Dec202616131757.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://buhs.ac.in/buhs/BHUEDU/UploadedImage/NewsDoc/31Dec202616131757.pdf",
+      "published": "2026-12-31T16:13:17+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "stream-unsure",
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-31T16:41:11+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/6e46bea7_31Dec202616131757.pdf"
+    }
+  },
+  {
+    "title": "Examination Programme for Bachelor of Yoga 2nd Semester Examination 2024",
+    "summary": "Examination Programme for Bachelor of Yoga 2nd Semester Examination 2024",
+    "points": [],
+    "stream": "general",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "9a32d133_31Dec202616145228.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://buhs.ac.in/buhs/BHUEDU/UploadedImage/NewsDoc/31Dec202616145228.pdf",
+      "published": "2026-12-31T16:14:52+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "stream-unsure",
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-31T16:41:07+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/9a32d133_31Dec202616145228.pdf"
+    }
+  },
+  {
+    "title": "Examination Programme for BASLP 2nd Year Examination 2025",
+    "summary": "Examination Programme for BASLP 2nd Year Examination 2025",
+    "points": [],
+    "stream": "allied",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "6dd616a5_31Dec202616160826.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://buhs.ac.in/buhs/BHUEDU/UploadedImage/NewsDoc/31Dec202616160826.pdf",
+      "published": "2026-12-31T16:16:08+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-31T16:41:05+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/6dd616a5_31Dec202616160826.pdf"
+    }
+  },
+  {
+    "title": "Examination Programme for Bachelor of Bio Technology 2nd Sem. Examination 2024",
+    "summary": "Examination Programme for Bachelor of Bio Technology 2nd Sem. Examination 2024",
+    "points": [],
+    "stream": "general",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "08797eee_31Dec202616180501.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://buhs.ac.in/buhs/BHUEDU/UploadedImage/NewsDoc/31Dec202616180501.pdf",
+      "published": "2026-12-31T16:18:05+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "stream-unsure",
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-31T16:41:02+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/08797eee_31Dec202616180501.pdf"
+    }
+  },
+  {
+    "title": "Examination Programme for Bachelor of ECG Technology 2nd Year Examination 2025",
+    "summary": "Examination Programme for Bachelor of ECG Technology 2nd Year Examination 2025",
+    "points": [],
+    "stream": "general",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "10076f9a_31Dec202616190528.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://buhs.ac.in/buhs/BHUEDU/UploadedImage/NewsDoc/31Dec202616190528.pdf",
+      "published": "2026-12-31T16:19:05+05:30",
+      "confidence": 0.5,
+      "flags": [
+        "stream-unsure",
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-31T16:40:59+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/10076f9a_31Dec202616190528.pdf"
+    }
+  },
+  {
     "title": "Examination Programme for Bachelor of Yoga 2nd Semester Examination 2025 Session 2024-27",
     "summary": "Examination Programme for Bachelor of Yoga 2nd Semester Examination 2025 Session 2024-27",
     "points": [],
