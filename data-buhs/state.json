@@ -218,7 +218,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"3d143c30ff\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"31 Dec 2026\", \"slides\": [], \"source_url\": \"https://buhs.ac.in/buhs/BHUEDU/UploadedImage/NewsDoc/31Dec202614514804.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Examination Programme for Diploma in Pharmacy Part-1 Exam 2024(II) Supply\", \"title\": \"Examination Programme for Diploma in Pharmacy Part-1 Exam 2024(II) Supply\", \"type\": \"exam\", \"university\": \"buhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-31T14:52:04+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"3d143c30ff\", \"points\": [], \"posted\": {\"app\": \"2026-12-31T14:52:04+05:30\"}, \"published_at\": \"2026-12-31T14:52:04+05:30\", \"published_day\": \"31 Dec 2026\", \"slides\": [], \"source_url\": \"https://buhs.ac.in/buhs/BHUEDU/UploadedImage/NewsDoc/31Dec202614514804.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Examination Programme for Diploma in Pharmacy Part-1 Exam 2024(II) Supply\", \"title\": \"Examination Programme for Diploma in Pharmacy Part-1 Exam 2024(II) Supply\", \"type\": \"exam\", \"university\": \"buhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-31T14:52:04+05:30"
   }
  },
