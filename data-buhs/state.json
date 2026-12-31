@@ -231,7 +231,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"52ec9df7e5\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"31 Dec 2026\", \"slides\": [], \"source_url\": \"https://buhs.ac.in/buhs/BHUEDU/UploadedImage/NewsDoc/31Dec202616112746.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Examination Programme for Bachelor of Yoga 2nd Semester Examination 2025 Session 2024-27\", \"title\": \"Examination Programme for Bachelor of Yoga 2nd Semester Examination 2025 Session 2024-27\", \"type\": \"exam\", \"university\": \"buhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-31T16:12:18+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"52ec9df7e5\", \"points\": [], \"posted\": {\"app\": \"2026-12-31T16:12:18+05:30\"}, \"published_at\": \"2026-12-31T16:12:18+05:30\", \"published_day\": \"31 Dec 2026\", \"slides\": [], \"source_url\": \"https://buhs.ac.in/buhs/BHUEDU/UploadedImage/NewsDoc/31Dec202616112746.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Examination Programme for Bachelor of Yoga 2nd Semester Examination 2025 Session 2024-27\", \"title\": \"Examination Programme for Bachelor of Yoga 2nd Semester Examination 2025 Session 2024-27\", \"type\": \"exam\", \"university\": \"buhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-31T16:12:18+05:30"
   }
  },
