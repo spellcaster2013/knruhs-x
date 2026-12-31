@@ -244,7 +244,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"fc5c96035a\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"31 Dec 2026\", \"slides\": [], \"source_url\": \"https://buhs.ac.in/buhs/BHUEDU/UploadedImage/NewsDoc/31Dec202616131757.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Examination Programme for BHM 2nd Year Examination 2025\", \"title\": \"Examination Programme for BHM 2nd Year Examination 2025\", \"type\": \"exam\", \"university\": \"buhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-31T16:41:11+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"fc5c96035a\", \"points\": [], \"posted\": {\"app\": \"2026-12-31T16:41:11+05:30\"}, \"published_at\": \"2026-12-31T16:41:11+05:30\", \"published_day\": \"31 Dec 2026\", \"slides\": [], \"source_url\": \"https://buhs.ac.in/buhs/BHUEDU/UploadedImage/NewsDoc/31Dec202616131757.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Examination Programme for BHM 2nd Year Examination 2025\", \"title\": \"Examination Programme for BHM 2nd Year Examination 2025\", \"type\": \"exam\", \"university\": \"buhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-31T16:41:11+05:30"
   },
   "c061157d63": {
@@ -257,7 +257,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-31T16:41:07+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"c061157d63\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"31 Dec 2026\", \"slides\": [], \"source_url\": \"https://buhs.ac.in/buhs/BHUEDU/UploadedImage/NewsDoc/31Dec202616145228.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Examination Programme for Bachelor of Yoga 2nd Semester Examination 2024\", \"title\": \"Examination Programme for Bachelor of Yoga 2nd Semester Examination 2024\", \"type\": \"exam\", \"university\": \"buhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-31T16:41:07+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"c061157d63\", \"points\": [], \"posted\": {\"app\": \"2026-12-31T16:41:11+05:30\"}, \"published_at\": \"2026-12-31T16:41:11+05:30\", \"published_day\": \"31 Dec 2026\", \"slides\": [], \"source_url\": \"https://buhs.ac.in/buhs/BHUEDU/UploadedImage/NewsDoc/31Dec202616145228.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Examination Programme for Bachelor of Yoga 2nd Semester Examination 2024\", \"title\": \"Examination Programme for Bachelor of Yoga 2nd Semester Examination 2024\", \"type\": \"exam\", \"university\": \"buhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-31T16:41:11+05:30"
   },
   "8cd0c45102": {
@@ -270,7 +270,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-31T16:41:05+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"8cd0c45102\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"31 Dec 2026\", \"slides\": [], \"source_url\": \"https://buhs.ac.in/buhs/BHUEDU/UploadedImage/NewsDoc/31Dec202616160826.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Examination Programme for BASLP 2nd Year Examination 2025\", \"title\": \"Examination Programme for BASLP 2nd Year Examination 2025\", \"type\": \"exam\", \"university\": \"buhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-31T16:41:05+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"8cd0c45102\", \"points\": [], \"posted\": {\"app\": \"2026-12-31T16:41:11+05:30\"}, \"published_at\": \"2026-12-31T16:41:11+05:30\", \"published_day\": \"31 Dec 2026\", \"slides\": [], \"source_url\": \"https://buhs.ac.in/buhs/BHUEDU/UploadedImage/NewsDoc/31Dec202616160826.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Examination Programme for BASLP 2nd Year Examination 2025\", \"title\": \"Examination Programme for BASLP 2nd Year Examination 2025\", \"type\": \"exam\", \"university\": \"buhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-31T16:41:11+05:30"
   },
   "69e04f00f5": {
@@ -283,7 +283,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-31T16:41:02+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"69e04f00f5\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"31 Dec 2026\", \"slides\": [], \"source_url\": \"https://buhs.ac.in/buhs/BHUEDU/UploadedImage/NewsDoc/31Dec202616180501.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Examination Programme for Bachelor of Bio Technology 2nd Sem. Examination 2024\", \"title\": \"Examination Programme for Bachelor of Bio Technology 2nd Sem. Examination 2024\", \"type\": \"exam\", \"university\": \"buhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-31T16:41:02+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"69e04f00f5\", \"points\": [], \"posted\": {\"app\": \"2026-12-31T16:41:11+05:30\"}, \"published_at\": \"2026-12-31T16:41:11+05:30\", \"published_day\": \"31 Dec 2026\", \"slides\": [], \"source_url\": \"https://buhs.ac.in/buhs/BHUEDU/UploadedImage/NewsDoc/31Dec202616180501.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Examination Programme for Bachelor of Bio Technology 2nd Sem. Examination 2024\", \"title\": \"Examination Programme for Bachelor of Bio Technology 2nd Sem. Examination 2024\", \"type\": \"exam\", \"university\": \"buhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-31T16:41:11+05:30"
   },
   "3d9fcaf321": {
@@ -296,7 +296,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-31T16:40:59+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"3d9fcaf321\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"31 Dec 2026\", \"slides\": [], \"source_url\": \"https://buhs.ac.in/buhs/BHUEDU/UploadedImage/NewsDoc/31Dec202616190528.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Examination Programme for Bachelor of ECG Technology 2nd Year Examination 2025\", \"title\": \"Examination Programme for Bachelor of ECG Technology 2nd Year Examination 2025\", \"type\": \"exam\", \"university\": \"buhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.5, \"deadline\": 0, \"detected_at\": \"2026-12-31T16:40:59+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\", \"no-text-scanned-pdf\"], \"id\": \"3d9fcaf321\", \"points\": [], \"posted\": {\"app\": \"2026-12-31T16:41:11+05:30\"}, \"published_at\": \"2026-12-31T16:41:11+05:30\", \"published_day\": \"31 Dec 2026\", \"slides\": [], \"source_url\": \"https://buhs.ac.in/buhs/BHUEDU/UploadedImage/NewsDoc/31Dec202616190528.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"Examination Programme for Bachelor of ECG Technology 2nd Year Examination 2025\", \"title\": \"Examination Programme for Bachelor of ECG Technology 2nd Year Examination 2025\", \"type\": \"exam\", \"university\": \"buhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-31T16:41:11+05:30"
   }
  },
