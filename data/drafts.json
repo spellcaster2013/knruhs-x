@@ -1,5 +1,28 @@
 [
   {
+    "title": "Admissions into BSC allied and health sciences including BPT and BSC MLS under competent authority quota for the academic year 2026-27 - extension of ",
+    "summary": "Admissions into BSC allied and health sciences including BPT and BSC MLS under competent authority quota for the academic year 2026-27 - extension of ",
+    "points": [],
+    "stream": "allied",
+    "type": "admission",
+    "urgent": true,
+    "early": 0,
+    "deadline": 1798889400000,
+    "ref": "",
+    "pdf": "40619989_Allied_extension_stray.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Allied-extension-stray.pdf",
+      "published": "2026-12-31T11:55:55+05:30",
+      "confidence": 0.93,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2026-12-31T12:06:14+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/40619989_Allied_extension_stray.pdf"
+    }
+  },
+  {
     "title": "Admissions into BSC allied and health sciences including BPT and BSC MLS under competent authority quota for the academic year 2026-27 - college wise ",
     "summary": "Admissions into BSC allied and health sciences including BPT and BSC MLS under competent authority quota for the academic year 2026-27 - college wise ",
     "points": [],
