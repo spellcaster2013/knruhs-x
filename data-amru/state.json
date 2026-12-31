@@ -1663,6 +1663,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2026-12-30T11:56:52+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"66809ed781\", \"points\": [], \"posted\": {\"app\": \"2026-12-30T11:56:52+05:30\"}, \"published_at\": \"2026-12-30T11:56:52+05:30\", \"published_day\": \"30 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/retotalling-result-notification-of-Post-basic-Nursing-.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Retotaling Result Notification of Post Basic B.Sc Nursing 2nd Year University Annual & Supplementary Examination held in the month of September ,2026\", \"type\": \"result\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2026-12-30T11:56:52+05:30"
+  },
+  "90c0f98bd4": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2026-12-31T15:42:18+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.78, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"90c0f98bd4\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"31 Dec 2026\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2026/12/Result-notification-of-BDS-3rd-year-.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result Notification of BDS 3rd Year University Annual & Supplementary Examination held in the month of August ,2026 [Date of Result -31-12-2026]\", \"type\": \"result\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2026-12-31T15:42:18+05:30"
   }
  },
  "auto": {
@@ -1674,7 +1687,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798711938.2830615
+  ],
   "target_since": {
    "app": 1795589839.0614133
   },
