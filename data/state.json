@@ -8739,6 +8739,67 @@
    "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2027-01-01T13:17:43+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"f649fb5dbc\", \"points\": [], \"posted\": {\"facebook\": \"2027-01-01T13:21:00+05:30\", \"instagram\": \"2027-01-01T13:21:38+05:30\", \"telegram\": \"2027-01-01T13:20:50+05:30\"}, \"published_at\": \"2027-01-01T13:20:50+05:30\", \"published_day\": \"1 Jan 2027\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f649fb5dbc/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f649fb5dbc/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f649fb5dbc/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f649fb5dbc/slide-4.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MSC-NURSING-SERVICE-SEAT-MATRIX-2026-27-P2-1.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"MEDICAL SURGICAL NURSING CAT OBSTETRIC NURSING OC ST CAT COMMUNITY HEALTH NURSING OC SC3 OC - 2 SEATS EWS - 1 SEAT BC - 1 SEAT (BC-A or BC-B or BC-E By Merit)\", \"title\": \"Admissions into MSC nursing course under competent authority quota for the academic year 2026-27 - service seat matrix for second phase of web counsel\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "admin_alerted": true,
    "pushed": "2027-01-01T13:21:38+05:30"
+  },
+  "05b6a0e2a4": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1364,
+      1365,
+      1366,
+      1367,
+      1368,
+      1369
+     ],
+     "at": "2027-01-01T17:21:01+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122121427557554374",
+     "at": "2027-01-01T17:21:13+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "17984685245920707",
+     "at": "2027-01-01T17:21:59+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1799235000000, \"detected_at\": \"2027-01-01T17:16:27+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"05b6a0e2a4\", \"points\": [\"Ms No. l63, HM&FW (C) Dept., Dt.06.11.2026.\", \"Candidates can register through online and upload scanned certificates on the University website https://tspgmed.tsche.in from 06:00 AM on\\u2026\", \"This notification is for online registration of candidates for Competent Authority Quota seats only.\", \"Candidates desirous of applying for Management Quota seats shall register separately under the respective notification issued by the University.\"], \"posted\": {\"facebook\": \"2027-01-01T17:21:13+05:30\", \"instagram\": \"2027-01-01T17:21:59+05:30\", \"telegram\": \"2027-01-01T17:21:01+05:30\"}, \"published_at\": \"2027-01-01T17:21:01+05:30\", \"published_day\": \"1 Jan 2027\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/05b6a0e2a4/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/05b6a0e2a4/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/05b6a0e2a4/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/05b6a0e2a4/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/05b6a0e2a4/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MEDICAL-PG-DEGREE-DIPLOMA-ADMISSIONS-UNDER-COMPETENT-AUTHORITY-QUOTA-FOR-THE-AY-2026-27-NOTIFICATION-FOR-REGISTRATION-OF-CANDIDATES-FOR-ADMISSION-AFTER-REVISION-OF-NEET-PG-2026-CUT-OFF-SCORE.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Notification is issued for online registration to determine the merit position of newly eligible candidates for web-based counselling for admission under Competent Authority Quota seats. An updated Provisional Merit List will be notified after scrutiny of all certificates uploaded at the time of\\u2026\", \"title\": \"Medical PG degree diploma admissions under competent authority quota for the AY 2026-27 - notification for registration of candidates for admission af\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2027-01-01T17:22:00+05:30"
+  },
+  "29dab270db": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1359,
+      1360,
+      1361,
+      1362,
+      1363
+     ],
+     "at": "2027-01-01T17:19:35+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122121426735554374",
+     "at": "2027-01-01T17:19:48+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18365002411170807",
+     "at": "2027-01-01T17:20:53+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1799235000000, \"detected_at\": \"2027-01-01T17:16:25+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"29dab270db\", \"points\": [\"Ms No. l63, HM&FW (C) Dept., Dt.06.11.2026.\", \"U110011/02/2026- MEC (FTS- 8436819) DATED: 30.12.2026)\", \"This notification is for online registration of candidates for Management Quota seats only.\", \"For eligibility criteria and other details of the application process, candidates shall refer to the detailed notification and prospectus\\u2026\"], \"posted\": {\"facebook\": \"2027-01-01T17:19:48+05:30\", \"instagram\": \"2027-01-01T17:20:53+05:30\", \"telegram\": \"2027-01-01T17:19:35+05:30\"}, \"published_at\": \"2027-01-01T17:19:35+05:30\", \"published_day\": \"1 Jan 2027\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/29dab270db/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/29dab270db/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/29dab270db/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/29dab270db/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/29dab270db/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MEDICAL-PG-DEGREE-DIPLOMA-ADMISSIONS-UNDER-MANAGEMENT-QUOTA-FOR-THE-AY-2026-27-NOTIFICATION-FOR-REGISTRATION-OF-CANDIDATES-FOR-ADMISSION-AFTER-REVISION-OF-NEET-PG-2026-CUT-OFF-SCORE.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Notification is issued for online registration to determine merit position for web-based counselling for admission under Management Quota seats. Updated Provisional Merit List will be notified after scrutiny of all certificates uploaded at the time of online registration.\", \"title\": \"Medical PG degree diploma admissions under management quota for the AY 2026-27 - notification for registration of candidates for admission after revis\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2027-01-01T17:22:00+05:30"
   }
  },
  "auto": {
@@ -8752,7 +8813,10 @@
    "facebook",
    "instagram"
   ],
-  "log": [],
+  "log": [
+   1798804172.0715933,
+   1798804253.4201748
+  ],
   "all": true,
   "target_since": {
    "telegram": 0,
