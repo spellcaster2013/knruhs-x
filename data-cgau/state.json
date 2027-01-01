@@ -868,7 +868,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.81, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"1203da7e54\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Jan 2027\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1798804202_Na9pxIir.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result of B.D.S. First (1st) Year Examination Sep/Oct-2026\", \"type\": \"result\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.81, \"deadline\": 0, \"detected_at\": \"2027-01-01T17:28:30+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"1203da7e54\", \"points\": [], \"posted\": {\"app\": \"2027-01-01T17:28:30+05:30\"}, \"published_at\": \"2027-01-01T17:28:30+05:30\", \"published_day\": \"1 Jan 2027\", \"slides\": [], \"source_url\": \"https://results.ddumhsaucg.ac.in/storage/files/result/1798804202_Na9pxIir.pdf\", \"status\": \"published\", \"stream\": \"ayush\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result of B.D.S. First (1st) Year Examination Sep/Oct-2026\", \"type\": \"result\", \"university\": \"cgau\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2027-01-01T17:28:30+05:30"
   }
  },
