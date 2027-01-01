@@ -346,6 +346,32 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.83, \"deadline\": 0, \"detected_at\": \"2026-12-29T11:06:06+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"946e0973d5\", \"points\": [\"Any delay or failure in facilitating a college's inspection will be viewed seriously in accordance with RGUHS norms, and such institutions will be\\u2026\", \"Otherwise they will not be considered for further LIC inspections.\"], \"posted\": {\"app\": \"2026-12-29T11:06:06+05:30\"}, \"published_at\": \"2026-12-29T11:06:06+05:30\", \"published_day\": \"28 Dec 2026\", \"slides\": [], \"source_url\": \"https://rguhs.ac.in/uploads/notifications/1798459435562-814671491.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"To facilitate this, LIC inspections of all affiliated nursing colleges will take place from 15th December 2026 to 15th January 2027. All Senate Members, AC Members, and Principals of affiliated nursing colleges are requested to ensure complete readiness for the smooth conduct of these inspections.\", \"title\": \"LIC Inspection for the academic year 2027-28 Ref: University Notification No.RGU/AFF/Cont/38/2026-27 dated: 18.09.2026 ****** Pursuant to the directio\", \"type\": \"counselling\", \"university\": \"rguhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-29T11:06:06+05:30"
+  },
+  "28e4dc6379": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2027-01-01T20:51:03+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"28e4dc6379\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Jan 2027\", \"slides\": [], \"source_url\": \"https://rguhs.ac.in/uploads/notifications/1798815236060-409920479.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Functioning of examination centres on Saturday and Sunday (2nd and 3rd of Jan) in view of GNM examination scheduled from 4th of January 2027\", \"title\": \"Functioning of examination centres on Saturday and Sunday (2nd and 3rd of Jan) in view of GNM examination scheduled from 4th of January 2027\", \"type\": \"exam\", \"university\": \"rguhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2027-01-01T20:51:03+05:30"
+  },
+  "b480b0ae18": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2027-01-01T20:51:03+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.95, \"deadline\": 0, \"detected_at\": \"2027-01-01T20:51:01+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"b480b0ae18\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Jan 2027\", \"slides\": [], \"source_url\": \"https://rguhs.ac.in/uploads/notifications/1798815328697-795808854.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Sl Center District Code Center Name Contact Seats Used / Capacity Max Students per Session School Code Name of the School School District Remarks 1 BAGALKOT H201 B V V S Homoepathy Medical Colege DR. HOOLI 9008654352 8354295352 drarunhooli@gmail.com hmcbgk@gmail.com 307/310 100 439 B.V.V.S.\", \"title\": \"GNM Theory Exam Centres and attached schools for January 2027 examination\", \"type\": \"exam\", \"university\": \"rguhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2027-01-01T20:51:03+05:30"
   }
  },
  "auto": {
@@ -357,7 +383,10 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798816863.6258883,
+   1798816863.6273117
+  ],
   "target_since": {
    "app": 1795550743.5431905
   },

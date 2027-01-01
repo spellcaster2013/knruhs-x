@@ -1,5 +1,53 @@
 [
   {
+    "title": "Functioning of examination centres on Saturday and Sunday (2nd and 3rd of Jan) in view of GNM examination scheduled from 4th of January 2027",
+    "summary": "Functioning of examination centres on Saturday and Sunday (2nd and 3rd of Jan) in view of GNM examination scheduled from 4th of January 2027",
+    "points": [],
+    "stream": "nursing",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "672e0484_1798815236060_409920479.pdf",
+    "pages": 2,
+    "meta": {
+      "source_url": "https://rguhs.ac.in/uploads/notifications/1798815236060-409920479.pdf",
+      "published": "2027-01-01T20:23:56+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2027-01-01T20:51:03+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/672e0484_1798815236060_409920479.pdf"
+    }
+  },
+  {
+    "title": "GNM Theory Exam Centres and attached schools for January 2027 examination",
+    "summary": "Sl Center District Code Center Name Contact Seats Used / Capacity Max Students per Session School Code Name of the School School District Remarks 1 BAGALKOT H201 B V V S Homoepathy Medical Colege DR. HOOLI 9008654352 8354295352 drarunhooli@gmail.com hmcbgk@gmail.com 307/310 100 439 B.V.V.S.",
+    "points": [],
+    "stream": "nursing",
+    "type": "exam",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "00097b9a_1798815328697_795808854.pdf",
+    "pages": 51,
+    "meta": {
+      "source_url": "https://rguhs.ac.in/uploads/notifications/1798815328697-795808854.pdf",
+      "published": "2027-01-01T20:25:28+05:30",
+      "confidence": 0.95,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2027-01-01T20:51:01+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/00097b9a_1798815328697_795808854.pdf"
+    }
+  },
+  {
     "title": "LIC Inspection for the academic year 2027-28 Ref: University Notification No.RGU/AFF/Cont/38/2026-27 dated: 18.09.2026 ****** Pursuant to the directio",
     "summary": "To facilitate this, LIC inspections of all affiliated nursing colleges will take place from 15th December 2026 to 15th January 2027. All Senate Members, AC Members, and Principals of affiliated nursing colleges are requested to ensure complete readiness for the smooth conduct of these inspections.",
     "points": [
