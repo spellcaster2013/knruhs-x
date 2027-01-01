@@ -8620,6 +8620,66 @@
    "fs_sig": "{\"confidence\": 0.93, \"deadline\": 1798889400000, \"detected_at\": \"2026-12-31T12:06:14+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"377f78446a\", \"points\": [], \"posted\": {\"facebook\": \"2026-12-31T12:09:32+05:30\", \"instagram\": \"2026-12-31T12:10:12+05:30\", \"telegram\": \"2026-12-31T12:09:21+05:30\"}, \"published_at\": \"2026-12-31T12:09:21+05:30\", \"published_day\": \"31 Dec 2026\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/377f78446a/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/377f78446a/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/377f78446a/slide-3.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Allied-extension-stray.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Admissions into BSC allied and health sciences including BPT and BSC MLS under competent authority quota for the academic year 2026-27 - extension of \", \"title\": \"Admissions into BSC allied and health sciences including BPT and BSC MLS under competent authority quota for the academic year 2026-27 - extension of\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "admin_alerted": true,
    "pushed": "2026-12-31T12:10:12+05:30"
+  },
+  "63136b669a": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1344,
+      1345,
+      1346,
+      1347,
+      1348,
+      1349
+     ],
+     "at": "2027-01-01T12:35:48+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122121368415554374",
+     "at": "2027-01-01T12:35:59+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "17922862725262677",
+     "at": "2027-01-01T12:37:06+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.98, \"deadline\": 1798914540000, \"detected_at\": \"2027-01-01T12:31:34+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"63136b669a\", \"points\": [\"All the eligible candidates whose names are displayed in the Final merit list notified in KNRUHS website on 22-12-2026 can exercise web options\\u2026\", \"Nursing Course from 01.00 P.M. on 01.01.2027 to 2.00 P.M on 02.01.2027 through web-site: http://tspgparamed.tsche.in.\", \"Candidates who have not joined after allotment in first phase of counselling shall not be permitted to exercise web options in second phase of\\u2026\", \"Candidates who have paid University fee in the first phase need not pay again Tuition Fee: Tuition fee is to be paid at respective colleges.\"], \"posted\": {\"facebook\": \"2027-01-01T12:35:59+05:30\", \"instagram\": \"\", \"telegram\": \"2027-01-01T12:35:48+05:30\"}, \"published_at\": \"2027-01-01T12:35:48+05:30\", \"published_day\": \"1 Jan 2027\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/63136b669a/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/63136b669a/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/63136b669a/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/63136b669a/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/63136b669a/slide-5.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/63136b669a/slide-6.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-ADMISSIONS-INTO-MSC-NURSING-COURSE-SECOND-PHASE-NOTIFICATION-FOR-WEB-OPTIONS-2025-26-1.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Nursing Course for the academic year 2026-27 in affiliated Colleges. Candidates whose names are notified as eligible candidates in the Final merit list for the academic year 2026-27 on the KNRUHS website on 22-12-2026 are eligible to exercise web - options online from computer with internet\\u2026\", \"title\": \"Admissions into MSC nursing course under competent authority quota for the academic year 2026-27 -web option notification for second phase of counsell\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "admin_alerted": true,
+   "pushed": "2027-01-01T12:37:06+05:30"
+  },
+  "e445c7b958": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1340,
+      1341,
+      1342,
+      1343
+     ],
+     "at": "2027-01-01T12:34:42+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122121367803554374",
+     "at": "2027-01-01T12:34:52+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18026708168953679",
+     "at": "2027-01-01T12:35:45+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2027-01-01T12:31:32+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"e445c7b958\", \"points\": [], \"posted\": {\"facebook\": \"2027-01-01T12:34:52+05:30\", \"instagram\": \"2027-01-01T12:35:45+05:30\", \"telegram\": \"2027-01-01T12:34:42+05:30\"}, \"published_at\": \"2027-01-01T12:34:42+05:30\", \"published_day\": \"1 Jan 2027\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/e445c7b958/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/e445c7b958/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/e445c7b958/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/e445c7b958/slide-4.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/TS_PG_Paramedical_2026_M.Sc_Nursing_Phase_1_Not_Reported_29-12-2026.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Admissions into MSC nursing course under competent authority quota for the academic year 2026-27 -list of not reported candidates in first phase\", \"title\": \"Admissions into MSC nursing course under competent authority quota for the academic year 2026-27 -list of not reported candidates in first phase\", \"type\": \"admission\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2027-01-01T12:37:06+05:30"
   }
  },
  "auto": {
@@ -8633,7 +8693,10 @@
    "facebook",
    "instagram"
   ],
-  "log": [],
+  "log": [
+   1798787079.067464,
+   1798787145.626566
+  ],
   "all": true,
   "target_since": {
    "telegram": 0,
