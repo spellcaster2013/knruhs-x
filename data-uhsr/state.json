@@ -1013,6 +1013,84 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2026-12-29T11:11:13+05:30\", \"errors\": {}, \"flags\": [\"deadline-words-but-no-date\"], \"id\": \"e9bf097059\", \"points\": [\"N-U013(21)/1/2026-UGMEB-NMC(E-8429927) dated 15.10.2026.\", \"The schedule for filling up of online examination forms is as under:- Date of commencement of online filling up of examination forms 30.12.2026\\u2026\", \"Without late fees 04.01.2027 (Monday)\", \"Last date for submission of Internal marks/ attendance/ Verification 06.01.2027 (Wednesday)\"], \"posted\": {\"app\": \"2026-12-29T11:11:13+05:30\"}, \"published_at\": \"2026-12-29T11:11:13+05:30\", \"published_day\": \"29 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/portal-mbbs-mercy-28.12.26.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Examinations, January-2027 (Mercy attempt from academic year 2019-20 and onwards students). The students of MBBS 1st Prof. admitted in medical colleges during academic year 2019-20 and onwards and couldn\\u2019t pass has been to allowed one additional attempt (mercy attempt) as per NMC circular No.\", \"title\": \"Schedule for filling up of examination forms for MBBS 1st Prof. Examinations, January-2026 (Mercy attempt from academic year 2019-20 and onwards stude\", \"type\": \"exam\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-29T11:11:13+05:30"
+  },
+  "bdcce6fdc7": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2027-01-01T12:16:57+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"bdcce6fdc7\", \"points\": [\"II 582 --3-- Date Subject Full Nomenclature of Paper Paper S.No. 11.01.2027 Anatomy Neuroanatomy & Genetics III 103 Physiology Systemic Physiology\\u2026\", \"III 583 P.T.O. --4-- Date Subject Full Nomenclature of Paper Paper S.No. 13.01.2027 Anatomy Recent advances and applied Anatomy in medical\\u2026\", \"Students are directed not to write anything on the answer sheet that helps in their identification.\", \"The Roll No. must be entered at the specified place on the title page of the answer sheet.\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"31 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/tentative-theory-date-sheet-of-md-ms.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"Tentative theory date sheet of MD/MS Supple Examinations, Dec-2026. I 221 Radiation Oncology Basic Principles in practice of Radiotherapy (Physics, Biology, Pathology, Equipments & Techniques of Radiotherapy)\", \"title\": \"Tentative theory date sheet of MD/MS Supple Examinations, Dec-2026 MD/MS\", \"type\": \"exam\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2027-01-01T12:16:57+05:30"
+  },
+  "12b97e1a20": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2027-01-01T12:16:57+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2027-01-01T12:16:55+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"12b97e1a20\", \"points\": [\"Before answering the question, the candidates should ensure that they have been supplied the correct question paper.\", \"Complaints in this regards, if any, shall not be entertained after the examination. 4.\", \"Mobile phone or any other electronic device is not allowed in the examination centre at any cost.\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"31 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/311226bptdatesheet.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Time of Exam: 10:00 AM to 01:00 PM Centre of Exam:-As per Roll No Slip Date BPT 1st Year BPT 2nd Year BPT 3rd Year BPT 4th Year Subject Sr. Students are directed not to write anything on the answer sheet that helps in their identification the roll no. must be entered at the specified place on\\u2026\", \"title\": \"Tentative theory Date-sheet for BPT 1st Year Annual Examinations, Sept-2026 and BPT 2nd, 3rd and 4th Year Annual Examinations, Oct-2026 BPT\", \"type\": \"exam\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2027-01-01T12:16:57+05:30"
+  },
+  "d9550a6787": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2027-01-01T12:16:57+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2027-01-01T12:16:53+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"d9550a6787\", \"points\": [\"Before answering the question paper, the candidates should ensure that they have been supplied the correct question paper.\", \"Complaints in this regard, if any, shall not be entertained after the examination. 4.\", \"The Mobile phone or any other electronic devices are not allowed in the examination centre at any cost.\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"31 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/311226mpt1and2.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Time of Exam: 10:00 AM to 01:00 PM Centre of Exam:-As per Roll No Slip Date MPT 1st Year MPT 2nd Year Course Subject Q. Students are directed not to write anything which discloses their identification in the answer book except their roll no. at the specified place on the title page.\", \"title\": \"Tentative Theory Date sheet of MPT 1st and 2nd Year Annual examinations, October-2026\", \"type\": \"exam\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2027-01-01T12:16:57+05:30"
+  },
+  "38dc416cb4": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2027-01-01T12:16:57+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2027-01-01T12:16:50+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"38dc416cb4\", \"points\": [\"Students are directed not to write anything which discloses their identification in the answer book except their roll no. at the specified place\\u2026\", \"Before answering the question paper, the candidates should ensure that they have been supplied the correct question paper.\", \"Complaints in this regard, if any, shall not be entertained after the examination. 4.\", \"The Mobile phone or any other electronic devices are not allowed in the examination centre at any cost.\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"31 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/311226mbbs123.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Time of Exam: 10:00 AM to 01:00 PM Centre of Exam: As per Roll No. No. 07.01.27 Pathology I 1721 Community Medicine I 1743 Pathology (2019 batch onwards)\", \"title\": \"Tentative theory date sheet of MBBS 1st Supple Exams, Nov-2026 and Jan-2027 (Mercy attempt from academic year 2019-20 and onwards students), MBBS 2nd\", \"type\": \"exam\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2027-01-01T12:16:57+05:30"
+  },
+  "74fa4f915a": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2027-01-01T12:16:57+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2027-01-01T12:16:48+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"74fa4f915a\", \"points\": [\"Students are directed not to write anything on the answer sheet that helps in their identification the roll no. must be entered at the specified\\u2026\", \"Before answering the question, the candidates should ensure that they have been supplied the correct question paper.\", \"Complaints in this regards, if any, shall not be entertained after the examination. 4.\", \"Mobile phone or any other electronic device is not allowed in the examination centre at any cost.\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"31 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/311226mdsfinal.pdf\", \"status\": \"published\", \"stream\": \"mds\", \"summary\": \"Time of Exam: 10:00 AM to 01:00 PM Centre of Exam:- As per Roll No. Slip Date Subject Full Nomenclature of Paper Paper Sr.\", \"title\": \"Tentative Theory date sheet of MDS Final Year Supple Examination, Nov-2026\", \"type\": \"exam\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2027-01-01T12:16:57+05:30"
+  },
+  "50a884c145": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2027-01-01T12:16:57+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.95, \"deadline\": 0, \"detected_at\": \"2027-01-01T12:16:46+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"50a884c145\", \"points\": [\"Students are directed not to write anything on the answer sheet that helps in their identification the roll no. must be entered at the specified\\u2026\", \"Before answering the question, the candidates should ensure that they have been supplied the correct question paper.\", \"Complaints in this regards, if any, shall not be entertained after the examination. 4.\", \"Mobile phone or any other electronic device is not allowed in the examination centre at any cost.\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"31 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/311226mds1.pdf\", \"status\": \"published\", \"stream\": \"mds\", \"summary\": \"Time of Exam: 10:00 AM to 01:00 PM Centre of Exam:- As per Roll No. Slip Date Subject Full Nomenclature of Paper Sr.\", \"title\": \"Tentative Theory date sheet of MDS 1st Year Supple Examination, Nov-2026\", \"type\": \"exam\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2027-01-01T12:16:57+05:30"
   }
  },
  "auto": {
@@ -1024,7 +1102,14 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798786017.7407024,
+   1798786017.7432044,
+   1798786017.7457237,
+   1798786017.7481856,
+   1798786017.7506642,
+   1798786017.7531073
+  ],
   "target_since": {
    "app": 1795588683.4377007
   },
