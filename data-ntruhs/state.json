@@ -1884,6 +1884,32 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1798655340000, \"detected_at\": \"2026-12-28T17:36:18+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"9676470fcd\", \"points\": [], \"posted\": {\"app\": \"2026-12-28T17:36:18+05:30\"}, \"published_at\": \"2026-12-28T17:36:18+05:30\", \"published_day\": \"28 Dec 2026\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20261228172102447.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"List released. Open the PDF and search for your name or roll number.\", \"title\": \"MPT MOP-UP Round Counselling College Wise Allotments 2026-27\", \"type\": \"counselling\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2026-12-28T17:36:18+05:30"
+  },
+  "c2ca8ad6c7": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2027-01-01T17:22:59+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1798741740000, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"c2ca8ad6c7\", \"points\": [\"Competent Authority (NRI Category): 15% of the seats shall be Competent Authority (NRI Category). (B) Competent Authority (Self-Financing) and\\u2026\", \"All other application requirements notified in the earlier Notifications/Prospectus, dt.17-10-2026 shall remain unchanged. 4.\", \"Candidates from other States and Union Territories must check their eligibility by reading Prospectus, dt.17-10-2026. 6.\", \"Date of issue of Notification 01-01-2027 2.\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Jan 2027\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20270101170101713.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"In view of Revised Cut-off Scores of NEET PG-2026 after lowering of qualifying percentiles released by NBE, New Delhi, notice dated 31-12-2026, Dr. No. 163, HM & FW (C1) Dept., dated.05.12.2025 the following categorization of seats shall be applicable to the Government Medical Colleges permitted\\u2026\", \"title\": \"PG (Medical) MQ 2026-27 - Notification for inviting Online Applications due to Lowering of Cut-off Percentiles\", \"type\": \"admission\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2027-01-01T17:22:59+05:30"
+  },
+  "613fd660fd": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2027-01-01T17:22:59+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1798741740000, \"detected_at\": \"2027-01-01T17:22:40+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"613fd660fd\", \"points\": [\"Competent Authority (NRI Category): 15% of the seats shall be Competent Authority (NRI Category). (B) Competent Authority (Self-Financing) and\\u2026\", \"All other application requirements notified in the earlier Notifications/Prospectus, dt.14-10-2026 shall remain unchanged. 5.\", \"Date of issue of Notification 01-01-2027 2.\", \"From 11:00 AM on 02-01-2027 up to 10:00 PM on 05-01-2027 3.\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Jan 2027\", \"slides\": [], \"source_url\": \"https://drntr.uhsap.in/index/notification/20270101170101723.pdf\", \"status\": \"published\", \"stream\": \"mdms\", \"summary\": \"In view of Revised Cut-off Scores of NEET PG-2026 after lowering of qualifying percentiles released by NBE, New Delhi notice dated 31-12-2026, Dr. No. 163, HM & FW (C1) Dept., dated.05.12.2025 the following categorization of seats shall be applicable to the Government Medical Colleges permitted\\u2026\", \"title\": \"PG (Medical) CQ 2026-27 - Notification for inviting Online Applications due to Lowering of Cut-off Percentiles\", \"type\": \"admission\", \"university\": \"ntruhs\", \"updated_at\": \"\", \"urgent\": true}",
+   "pushed": "2027-01-01T17:22:59+05:30"
   }
  },
  "auto": {
@@ -1895,7 +1921,10 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798804379.6327558,
+   1798804379.6391969
+  ],
   "target_since": {
    "app": 1795534573.20719
   },
