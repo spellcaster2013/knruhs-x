@@ -8710,6 +8710,35 @@
    "fs_sig": "{\"confidence\": 0.83, \"deadline\": 0, \"detected_at\": \"2027-01-01T12:49:12+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"2db9f2434c\", \"points\": [], \"posted\": {\"facebook\": \"2027-01-01T12:52:30+05:30\", \"instagram\": \"2027-01-01T12:53:26+05:30\", \"telegram\": \"2027-01-01T12:52:20+05:30\"}, \"published_at\": \"2027-01-01T12:52:20+05:30\", \"published_day\": \"1 Jan 2027\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/2db9f2434c/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/2db9f2434c/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/2db9f2434c/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/2db9f2434c/slide-4.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/2db9f2434c/slide-5.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Vacancies_for_P2_NS.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Admissions into MSC nursing course under competent authority quota for the academic year 2026-27 -seat matrix for second phase of web counseling\", \"title\": \"Admissions into MSC nursing course under competent authority quota for the academic year 2026-27 -seat matrix for second phase of web counseling\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
    "admin_alerted": true,
    "pushed": "2027-01-01T12:53:27+05:30"
+  },
+  "f649fb5dbc": {
+   "status": "new",
+   "posted": {
+    "telegram": {
+     "message_ids": [
+      1355,
+      1356,
+      1357,
+      1358
+     ],
+     "at": "2027-01-01T13:20:50+05:30",
+     "by": "auto"
+    },
+    "facebook": {
+     "post_id": "1513327875190364_122121378585554374",
+     "at": "2027-01-01T13:21:00+05:30",
+     "by": "auto"
+    },
+    "instagram": {
+     "media_id": "18117840122579678",
+     "at": "2027-01-01T13:21:38+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.75, \"deadline\": 0, \"detected_at\": \"2027-01-01T13:17:43+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"f649fb5dbc\", \"points\": [], \"posted\": {\"facebook\": \"2027-01-01T13:21:00+05:30\", \"instagram\": \"\", \"telegram\": \"2027-01-01T13:20:50+05:30\"}, \"published_at\": \"2027-01-01T13:20:50+05:30\", \"published_day\": \"1 Jan 2027\", \"slides\": [\"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f649fb5dbc/slide-1.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f649fb5dbc/slide-2.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f649fb5dbc/slide-3.jpg\", \"https://raw.githubusercontent.com/spellcaster2013/knruhs-x/main/site/slides/f649fb5dbc/slide-4.jpg\"], \"source_url\": \"https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MSC-NURSING-SERVICE-SEAT-MATRIX-2026-27-P2-1.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"MEDICAL SURGICAL NURSING CAT OBSTETRIC NURSING OC ST CAT COMMUNITY HEALTH NURSING OC SC3 OC - 2 SEATS EWS - 1 SEAT BC - 1 SEAT (BC-A or BC-B or BC-E By Merit)\", \"title\": \"Admissions into MSC nursing course under competent authority quota for the academic year 2026-27 - service seat matrix for second phase of web counsel\", \"type\": \"counselling\", \"university\": \"knruhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "admin_alerted": true,
+   "pushed": "2027-01-01T13:21:38+05:30"
   }
  },
  "auto": {
@@ -8726,7 +8755,8 @@
   "log": [
    1798787079.067464,
    1798787145.626566,
-   1798788137.0454926
+   1798788137.0454926,
+   1798789848.0913613
   ],
   "all": true,
   "target_since": {
