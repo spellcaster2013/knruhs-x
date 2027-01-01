@@ -1091,6 +1091,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.95, \"deadline\": 0, \"detected_at\": \"2027-01-01T12:16:46+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"50a884c145\", \"points\": [\"Students are directed not to write anything on the answer sheet that helps in their identification the roll no. must be entered at the specified\\u2026\", \"Before answering the question, the candidates should ensure that they have been supplied the correct question paper.\", \"Complaints in this regards, if any, shall not be entertained after the examination. 4.\", \"Mobile phone or any other electronic device is not allowed in the examination centre at any cost.\"], \"posted\": {\"app\": \"2027-01-01T12:16:57+05:30\"}, \"published_at\": \"2027-01-01T12:16:57+05:30\", \"published_day\": \"31 Dec 2026\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2026-12/311226mds1.pdf\", \"status\": \"published\", \"stream\": \"mds\", \"summary\": \"Time of Exam: 10:00 AM to 01:00 PM Centre of Exam:- As per Roll No. Slip Date Subject Full Nomenclature of Paper Sr.\", \"title\": \"Tentative Theory date sheet of MDS 1st Year Supple Examination, Nov-2026\", \"type\": \"exam\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2027-01-01T12:16:57+05:30"
+  },
+  "c90b58f3d8": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2027-01-01T15:24:47+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.7, \"deadline\": 0, \"detected_at\": \"2027-01-01T15:24:46+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"c90b58f3d8\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Jan 2027\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2027-01/010127mpharmaresult.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result gazette of m. pharmacy III semester - end semester (annual) EXAM. may-2026\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2027-01-01T15:24:47+05:30"
   }
  },
  "auto": {
@@ -1102,7 +1115,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798797286.9992926
+  ],
   "target_since": {
    "app": 1795588683.4377007
   },
