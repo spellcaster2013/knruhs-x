@@ -1102,7 +1102,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 0.7, \"deadline\": 0, \"detected_at\": \"2027-01-01T15:24:46+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"c90b58f3d8\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"1 Jan 2027\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2027-01/010127mpharmaresult.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result gazette of m. pharmacy III semester - end semester (annual) EXAM. may-2026\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 0.7, \"deadline\": 0, \"detected_at\": \"2027-01-01T15:24:46+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"c90b58f3d8\", \"points\": [], \"posted\": {\"app\": \"2027-01-01T15:24:47+05:30\"}, \"published_at\": \"2027-01-01T15:24:47+05:30\", \"published_day\": \"1 Jan 2027\", \"slides\": [], \"source_url\": \"https://uhsr.ac.in/sites/default/files/2027-01/010127mpharmaresult.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"Result list released. Open the PDF and search for your register number.\", \"title\": \"Result gazette of m. pharmacy III semester - end semester (annual) EXAM. may-2026\", \"type\": \"result\", \"university\": \"uhsr\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2027-01-01T15:24:47+05:30"
   }
  },
