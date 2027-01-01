@@ -1,5 +1,53 @@
 [
   {
+    "title": "Application for the vacant post of Professor, Associate Professor, Assistant Professor in Various Positions of ABVMUUP on Deputation Basis & Contructu",
+    "summary": "Post Applied for : (A)- Personal Details Applicant`s Name - : Stream - : Medical/Dental/Nursing/Paramedical (B)- Communication Address Communication Address - :",
+    "points": [],
+    "stream": "jobs",
+    "type": "recruitment",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "90edd76f_notice_4292-Dt-19-12-2026.pdf",
+    "pages": 14,
+    "meta": {
+      "source_url": "https://abvmuup.edu.in/downloads/notice_4292-Dt-19-12-2026.pdf",
+      "published": "2027-01-01T14:05:49+05:30",
+      "confidence": 0.8,
+      "flags": [],
+      "drafted_by": "rules",
+      "detected_at": "2027-01-01T17:49:18+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/90edd76f_notice_4292-Dt-19-12-2026.pdf"
+    }
+  },
+  {
+    "title": "Corrigendum Notice - Application for the vacant post of Professor, Associate Professor, Assistant Professor in Various Positions of ABVMUUP on Deputat",
+    "summary": "Corrigendum Notice - Application for the vacant post of Professor, Associate Professor, Assistant Professor in Various Positions of ABVMUUP on Deputat",
+    "points": [],
+    "stream": "jobs",
+    "type": "recruitment",
+    "urgent": false,
+    "early": 0,
+    "deadline": null,
+    "ref": "",
+    "pdf": "df2ecf66_Letter_No-08_dated-01-01-2027.pdf",
+    "pages": 1,
+    "meta": {
+      "source_url": "https://abvmuup.edu.in/downloads/Letter_No-08_dated-01-01-2027.pdf",
+      "published": "2027-01-01T17:42:08+05:30",
+      "confidence": 1.0,
+      "flags": [
+        "no-text-scanned-pdf"
+      ],
+      "drafted_by": "rules",
+      "detected_at": "2027-01-01T17:49:17+05:30",
+      "status": "needs-review",
+      "pdf_path": "pdfs/df2ecf66_Letter_No-08_dated-01-01-2027.pdf"
+    }
+  },
+  {
     "title": "Scrutiny Fee Notice Regarding MBBS 3\" Prof. Part-I (Supplementary Exam) Dec 2026 Batch 2023, 2022, 2021 & 2020",
     "summary": "Scrutiny Fee Notice Regarding MBBS 3\" Prof. Part-I (Supplementary Exam) Dec 2026 Batch 2023, 2022, 2021 & 2020",
     "points": [],
