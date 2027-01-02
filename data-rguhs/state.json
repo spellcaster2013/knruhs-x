@@ -385,6 +385,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.0, \"deadline\": 0, \"detected_at\": \"2027-01-02T15:06:15+05:30\", \"errors\": {}, \"flags\": [\"stream-unsure\"], \"id\": \"b0eb692bae\", \"points\": [], \"posted\": {\"app\": \"2027-01-02T15:06:15+05:30\"}, \"published_at\": \"2027-01-02T15:06:15+05:30\", \"published_day\": \"4 Nov 2026\", \"slides\": [], \"source_url\": \"https://rguhs.ac.in/uploads/notifications/1793777788898-832512034.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"RGUHSB/RRAC/AUTH(RECO)/4/2025 Date: 30.10.2026 NOTIFICATION Sub: Reconstitution of the 10th Syndicate (2024-2027). In reference (1) cited above, it is intimated that Dr.\", \"title\": \"Reconstitution of the 10th Syndicate (2024-2027). Ref: 1. Letter No. IMA/KSB/01/2026-07, dated 27.10.2026 of Honorary State Secretary, Indian Medical\", \"type\": \"circular\", \"university\": \"rguhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2027-01-02T15:06:15+05:30"
+  },
+  "65b7b06261": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2027-01-02T16:31:06+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.96, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"65b7b06261\", \"points\": [\"S R Patil College of Allied Health Sciences, Bilagi Taluk, Bagalkot Dist - 587 116 S S Institute of Allied Health Sciences, Ballari 17 ESIC\\u2026\", \"Please note that no further opportunity shall be given.\", \"You are requested to arrange all the documents candidate wise and present it before the scrutiny members in the order as in the Online Admission\\u2026\", \"Students admission approval which cannot be done on the allotted day for lack of producing documents will be treated as discharged and the\\u2026\"], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Jan 2027\", \"slides\": [], \"source_url\": \"https://rguhs.ac.in/uploads/notifications/1798882578664-957194252.pdf\", \"status\": \"published\", \"stream\": \"allied\", \"summary\": \"RGU/ADM/CIR/01/2026-27 CIRCULAR Sub: Admission approval of Students admitted to AHS UG & PG courses for the year 2026-27. ********* The university desires to complete the approval of admission at the earliest. Accordingly Principal & concerned official of the colleges are instructed to be\\u2026\", \"title\": \"Admission approval of Students admitted to AHS UG & PG courses for the year 2026-27. ********* The university desires to complete the approval of admi\", \"type\": \"admission\", \"university\": \"rguhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2027-01-02T16:31:06+05:30"
   }
  },
  "auto": {
@@ -396,7 +409,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798887666.6992817
+  ],
   "target_since": {
    "app": 1795550743.5431905
   },
