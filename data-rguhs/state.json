@@ -372,6 +372,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 0.95, \"deadline\": 0, \"detected_at\": \"2027-01-01T20:51:01+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"b480b0ae18\", \"points\": [], \"posted\": {\"app\": \"2027-01-01T20:51:03+05:30\"}, \"published_at\": \"2027-01-01T20:51:03+05:30\", \"published_day\": \"1 Jan 2027\", \"slides\": [], \"source_url\": \"https://rguhs.ac.in/uploads/notifications/1798815328697-795808854.pdf\", \"status\": \"published\", \"stream\": \"nursing\", \"summary\": \"Sl Center District Code Center Name Contact Seats Used / Capacity Max Students per Session School Code Name of the School School District Remarks 1 BAGALKOT H201 B V V S Homoepathy Medical Colege DR. HOOLI 9008654352 8354295352 drarunhooli@gmail.com hmcbgk@gmail.com 307/310 100 439 B.V.V.S.\", \"title\": \"GNM Theory Exam Centres and attached schools for January 2027 examination\", \"type\": \"exam\", \"university\": \"rguhs\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2027-01-01T20:51:03+05:30"
+  },
+  "b0eb692bae": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2027-01-02T15:06:15+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 0.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"stream-unsure\"], \"id\": \"b0eb692bae\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"4 Nov 2026\", \"slides\": [], \"source_url\": \"https://rguhs.ac.in/uploads/notifications/1793777788898-832512034.pdf\", \"status\": \"published\", \"stream\": \"general\", \"summary\": \"RGUHSB/RRAC/AUTH(RECO)/4/2025 Date: 30.10.2026 NOTIFICATION Sub: Reconstitution of the 10th Syndicate (2024-2027). In reference (1) cited above, it is intimated that Dr.\", \"title\": \"Reconstitution of the 10th Syndicate (2024-2027). Ref: 1. Letter No. IMA/KSB/01/2026-07, dated 27.10.2026 of Honorary State Secretary, Indian Medical\", \"type\": \"circular\", \"university\": \"rguhs\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2027-01-02T15:06:15+05:30"
   }
  },
  "auto": {
@@ -383,7 +396,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798882575.1003282
+  ],
   "target_since": {
    "app": 1795550743.5431905
   },
