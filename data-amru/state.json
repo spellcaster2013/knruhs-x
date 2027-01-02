@@ -1687,7 +1687,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1799087340000, \"detected_at\": \"\", \"errors\": {}, \"flags\": [], \"id\": \"4617ea7743\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Jan 2027\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2027/01/Retotalling-Notification-of-BDS-3rd-Year-1-1.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Application for Retotalling shall remain open from 02-01-2027 to 04-01-2027. Fee for retotaling is Rs. 600/- per subject. (Dr.\", \"title\": \"Schedule for Retotalling of BDS 3rd Year Annual & Supplementary Examination held in the month of August ,2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": true}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 1799087340000, \"detected_at\": \"2027-01-02T11:12:35+05:30\", \"errors\": {}, \"flags\": [], \"id\": \"4617ea7743\", \"points\": [], \"posted\": {\"app\": \"2027-01-02T11:12:35+05:30\"}, \"published_at\": \"2027-01-02T11:12:35+05:30\", \"published_day\": \"2 Jan 2027\", \"slides\": [], \"source_url\": \"https://amruhp.ac.in/wp-content/uploads/2027/01/Retotalling-Notification-of-BDS-3rd-Year-1-1.pdf\", \"status\": \"published\", \"stream\": \"bds\", \"summary\": \"Application for Retotalling shall remain open from 02-01-2027 to 04-01-2027. Fee for retotaling is Rs. 600/- per subject. (Dr.\", \"title\": \"Schedule for Retotalling of BDS 3rd Year Annual & Supplementary Examination held in the month of August ,2026\", \"type\": \"exam\", \"university\": \"amru\", \"updated_at\": \"\", \"urgent\": true}",
    "pushed": "2027-01-02T11:12:35+05:30"
   }
  },
