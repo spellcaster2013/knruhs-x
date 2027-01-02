@@ -753,6 +753,19 @@
    "errors": {},
    "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2027-01-01T17:49:17+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"bb1bb9b351\", \"points\": [], \"posted\": {\"app\": \"2027-01-01T17:49:18+05:30\"}, \"published_at\": \"2027-01-01T17:49:18+05:30\", \"published_day\": \"1 Jan 2027\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/Letter_No-08_dated-01-01-2027.pdf\", \"status\": \"published\", \"stream\": \"jobs\", \"summary\": \"Corrigendum Notice - Application for the vacant post of Professor, Associate Professor, Assistant Professor in Various Positions of ABVMUUP on Deputat\", \"title\": \"Corrigendum Notice - Application for the vacant post of Professor, Associate Professor, Assistant Professor in Various Positions of ABVMUUP on Deputat\", \"type\": \"recruitment\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2027-01-01T17:49:18+05:30"
+  },
+  "f6fb1d604c": {
+   "status": "new",
+   "posted": {
+    "app": {
+     "to": "app",
+     "at": "2027-01-02T12:15:25+05:30",
+     "by": "auto"
+    }
+   },
+   "errors": {},
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"f6fb1d604c\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Jan 2027\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/notice_04.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Scrutiny Fee Notice Regarding MBBS 2nd Prof. Supplementary Exam Batch 2024, 2023, 2022 & 2021\", \"title\": \"Scrutiny Fee Notice Regarding MBBS 2nd Prof. Supplementary Exam Batch 2024, 2023, 2022 & 2021\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "pushed": "2027-01-02T12:15:25+05:30"
   }
  },
  "auto": {
@@ -764,7 +777,9 @@
   "targets": [
    "app"
   ],
-  "log": [],
+  "log": [
+   1798872325.7763927
+  ],
   "target_since": {
    "app": 1795585000.6786623
   },
