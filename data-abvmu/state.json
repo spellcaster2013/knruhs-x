@@ -764,7 +764,7 @@
     }
    },
    "errors": {},
-   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"f6fb1d604c\", \"points\": [], \"posted\": {\"app\": \"\"}, \"published_at\": \"\", \"published_day\": \"2 Jan 2027\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/notice_04.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Scrutiny Fee Notice Regarding MBBS 2nd Prof. Supplementary Exam Batch 2024, 2023, 2022 & 2021\", \"title\": \"Scrutiny Fee Notice Regarding MBBS 2nd Prof. Supplementary Exam Batch 2024, 2023, 2022 & 2021\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
+   "fs_sig": "{\"confidence\": 1.0, \"deadline\": 0, \"detected_at\": \"2027-01-02T12:15:25+05:30\", \"errors\": {}, \"flags\": [\"no-text-scanned-pdf\"], \"id\": \"f6fb1d604c\", \"points\": [], \"posted\": {\"app\": \"2027-01-02T12:15:25+05:30\"}, \"published_at\": \"2027-01-02T12:15:25+05:30\", \"published_day\": \"2 Jan 2027\", \"slides\": [], \"source_url\": \"https://abvmuup.edu.in/downloads/notice_04.pdf\", \"status\": \"published\", \"stream\": \"mbbs\", \"summary\": \"Scrutiny Fee Notice Regarding MBBS 2nd Prof. Supplementary Exam Batch 2024, 2023, 2022 & 2021\", \"title\": \"Scrutiny Fee Notice Regarding MBBS 2nd Prof. Supplementary Exam Batch 2024, 2023, 2022 & 2021\", \"type\": \"exam\", \"university\": \"abvmu\", \"updated_at\": \"\", \"urgent\": false}",
    "pushed": "2027-01-02T12:15:25+05:30"
   }
  },
